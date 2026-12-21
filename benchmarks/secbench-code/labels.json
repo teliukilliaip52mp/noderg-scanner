@@ -1,0 +1,16 @@
+{
+  "unit": "One independently identified target vulnerability in one released package version. At most one positive prediction per target and variant. These are target-level metrics, not precision of every emitted alert.",
+  "matching": "A finding must have a compatible CWE family and overlap the annotated sink/function region in the original or patched file. Generic variable-property access (ESLint CWE-915) is not sufficient evidence of prototype pollution. Findings elsewhere remain unscored, not assumed false.",
+  "scope": "Eight CVEs, each vulnerable and fixed. Labels reviewed against upstream patches before interpreting CodeQL/Snyk output. Exploratory pilot reused from the dependency experiment, not a held-out test. No detector changes made using these cases.",
+  "excluded": [{ "package": "ajv", "id": "CVE-2020-15366", "reason": "SecBench redos label/sink inconsistent with the GitHub-reviewed CVE, which is prototype pollution. Excluded from SAST scoring, retained as an auditable exclusion.", "reference": "https://github.com/advisories/GHSA-v88g-cgmw-v5xw" }],
+  "targets": [
+    { "package": "djv", "id": "CVE-2020-28464", "cwes": [94,95], "file": "lib/utils/template.js", "vulnerable": [108,122], "fixed": [141,155], "rationale": "Untrusted generated source reaches restore/new Function; patch sanitizes construction upstream while retaining the sink." },
+    { "package": "hot-formula-parser", "id": "CVE-2020-6836", "cwes": [94,95], "file": "lib/grammar-parser/grammar-parser.js", "vulnerable": [255,265], "fixed": [255,259], "rationale": "Grammar case 39 eval replaced with trimEdges/split." },
+    { "package": "apex-publish-static-files", "id": "CVE-2018-16462", "cwes": [78,77,88], "file": "index.js", "vulnerable": [54,69], "fixed": [65,80], "rationale": "Shell string execSync replaced with spawnSync and a separate argument array." },
+    { "package": "async-git", "id": "CVE-2020-28490", "cwes": [78,77,88], "file": "lib/reset/index.js", "vulnerable": [9,20], "fixed": [9,25], "rationale": "async-execute shell call replaced by spawn helper with reference validation." },
+    { "package": "crud-file-server", "id": "CVE-2018-3733", "cwes": [22,23,36,73], "file": "crud-file-server.js", "vulnerable": [170,176], "fixed": [172,178], "rationale": "readFile target remains; cleanUrl parent-traversal rejection fixed upstream." },
+    { "package": "algoliasearch-helper", "id": "CVE-2021-23433", "cwes": [1321,471], "file": "src/functions/merge.js", "vulnerable": [18,42], "fixed": [18,48], "rationale": "Recursive _merge adds explicit __proto__ rejection." },
+    { "package": "asciitable.js", "id": "CVE-2020-7771", "cwes": [1321,471], "file": "asciitable.umd.js", "vulnerable": [48,53], "fixed": [48,59], "rationale": "defaults changes from iteration over untrusted option keys to iteration over default keys." },
+    { "package": "axios", "id": "CVE-2021-3749", "cwes": [1333,400], "file": "lib/utils.js", "vulnerable": [189,191], "fixed": [187,189], "rationale": "trim regular expression with trailing whitespace matching replaced with native trim when available." }
+  ]
+}

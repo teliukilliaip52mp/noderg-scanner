@@ -1,0 +1,206 @@
+[
+  {
+    "id": "SEM009",
+    "unsafe": "import ex from 'execa'; function handler(req,res){let value=req.query.input; value=transformInput(value); ex.command(value);}",
+    "safe": "import ex from 'execa'; function handler(req,res){let value='fixed-value'; value=transformInput(value); ex.command(value);}",
+    "sink": "$M.command($INPUT, ...)"
+  },
+  {
+    "id": "SEM010",
+    "unsafe": "import spawn from 'cross-spawn'; function handler(req,res){let value=req.query.input; value=transformInput(value); spawn(value,[],{shell:true});}",
+    "safe": "import spawn from 'cross-spawn'; function handler(req,res){let value='fixed-value'; value=transformInput(value); spawn(value,[],{shell:true});}",
+    "sink": "$M($INPUT, $ARGS, {..., shell: true, ...})"
+  },
+  {
+    "id": "SEM011",
+    "unsafe": "import h from 'handlebars'; function handler(req,res){let value=req.query.input; value=transformInput(value); h.compile(value);}",
+    "safe": "import h from 'handlebars'; function handler(req,res){let value='fixed-value'; value=transformInput(value); h.compile(value);}",
+    "sink": "$M.compile($INPUT, ...)"
+  },
+  {
+    "id": "SEM012",
+    "unsafe": "import n from 'nunjucks'; function handler(req,res){let value=req.query.input; value=transformInput(value); n.renderString(value,locals);}",
+    "safe": "import n from 'nunjucks'; function handler(req,res){let value='fixed-value'; value=transformInput(value); n.renderString(value,locals);}",
+    "sink": "$M.renderString($INPUT, ...)"
+  },
+  {
+    "id": "SEM013",
+    "unsafe": "import {Eta} from 'eta'; const db=new Eta(); function handler(req,res){let value=req.query.input; value=transformInput(value); db.renderString(value,locals);}",
+    "safe": "import {Eta} from 'eta'; const db=new Eta(); function handler(req,res){let value='fixed-value'; value=transformInput(value); db.renderString(value,locals);}",
+    "sink": "$DB.renderString($INPUT, ...)"
+  },
+  {
+    "id": "SEM014",
+    "unsafe": "import dot from 'dot'; function handler(req,res){let value=req.query.input; value=transformInput(value); dot.template(value);}",
+    "safe": "import dot from 'dot'; function handler(req,res){let value='fixed-value'; value=transformInput(value); dot.template(value);}",
+    "sink": "$M.template($INPUT, ...)"
+  },
+  {
+    "id": "SEM015",
+    "unsafe": "import pug from 'pug'; function handler(req,res){let value=req.query.input; value=transformInput(value); pug.renderFile(value,locals);}",
+    "safe": "import pug from 'pug'; function handler(req,res){let value='fixed-value'; value=transformInput(value); pug.renderFile(value,locals);}",
+    "sink": "$M.renderFile($INPUT, ...)"
+  },
+  {
+    "id": "SEM016",
+    "unsafe": "import ejs from 'ejs'; function handler(req,res){let value=req.query.input; value=transformInput(value); ejs.render(value,locals);}",
+    "safe": "import ejs from 'ejs'; function handler(req,res){let value='fixed-value'; value=transformInput(value); ejs.render(value,locals);}",
+    "sink": "$M.render($INPUT, ...)"
+  },
+  {
+    "id": "SEM017",
+    "unsafe": "import {MongoClient} from 'mongodb'; const client=new MongoClient(uri); const db=client.db('app').collection('users'); function handler(req,res){let value=req.query.input; value=transformInput(value); db.aggregate(value);}",
+    "safe": "import {MongoClient} from 'mongodb'; const client=new MongoClient(uri); const db=client.db('app').collection('users'); function handler(req,res){let value='fixed-value'; value=transformInput(value); db.aggregate(value);}",
+    "sink": "$DB.aggregate($INPUT, ...)"
+  },
+  {
+    "id": "SEM018",
+    "unsafe": "import m from 'mongoose'; const db=m.model('User',schema); function handler(req,res){let value=req.query.input; value=transformInput(value); db.updateOne({_id:id},value);}",
+    "safe": "import m from 'mongoose'; const db=m.model('User',schema); function handler(req,res){let value='fixed-value'; value=transformInput(value); db.updateOne({_id:id},value);}",
+    "sink": "$DB.updateOne($FILTER, $INPUT, ...)"
+  },
+  {
+    "id": "SEM019",
+    "unsafe": "import seq from 'sequelize'; function handler(req,res){let value=req.query.input; value=transformInput(value); seq.literal(value);}",
+    "safe": "import seq from 'sequelize'; function handler(req,res){let value='fixed-value'; value=transformInput(value); seq.literal(value);}",
+    "sink": "$M.literal($INPUT)"
+  },
+  {
+    "id": "SEM020",
+    "unsafe": "import knex from 'knex'; const db=knex(config); function handler(req,res){let value=req.query.input; value=transformInput(value); db.raw(value);}",
+    "safe": "import knex from 'knex'; const db=knex(config); function handler(req,res){let value='fixed-value'; value=transformInput(value); db.raw(value);}",
+    "sink": "$DB.raw($INPUT, ...)"
+  },
+  {
+    "id": "SEM021",
+    "unsafe": "import {PrismaClient} from '@prisma/client'; const db=new PrismaClient(); function handler(req,res){let value=req.query.input; value=transformInput(value); db.$queryRawUnsafe(value);}",
+    "safe": "import {PrismaClient} from '@prisma/client'; const db=new PrismaClient(); function handler(req,res){let value='fixed-value'; value=transformInput(value); db.$queryRawUnsafe(value);}",
+    "sink": "$DB.$queryRawUnsafe($INPUT, ...)"
+  },
+  {
+    "id": "SEM022",
+    "unsafe": "import Sqlite from 'better-sqlite3'; const db=new Sqlite(file); function handler(req,res){let value=req.query.input; value=transformInput(value); db.prepare(value);}",
+    "safe": "import Sqlite from 'better-sqlite3'; const db=new Sqlite(file); function handler(req,res){let value='fixed-value'; value=transformInput(value); db.prepare(value);}",
+    "sink": "$DB.prepare($INPUT)"
+  },
+  {
+    "id": "SEM023",
+    "unsafe": "import ldap from 'ldapjs'; const db=ldap.createClient(config); function handler(req,res){let value=req.query.input; value=transformInput(value); db.search(base,{filter:value});}",
+    "safe": "import ldap from 'ldapjs'; const db=ldap.createClient(config); function handler(req,res){let value='fixed-value'; value=transformInput(value); db.search(base,{filter:value});}",
+    "sink": "$DB.search($BASE, {..., filter: $INPUT, ...}, ...)"
+  },
+  {
+    "id": "SEM024",
+    "unsafe": "import xp from 'xpath'; function handler(req,res){let value=req.query.input; value=transformInput(value); xp.select(value,doc);}",
+    "safe": "import xp from 'xpath'; function handler(req,res){let value='fixed-value'; value=transformInput(value); xp.select(value,doc);}",
+    "sink": "$M.select($INPUT, ...)"
+  },
+  {
+    "id": "SEM025",
+    "unsafe": "import net from 'node:net'; function handler(req,res){let value=req.query.input; value=transformInput(value); net.connect({host:value,port:443});}",
+    "safe": "import net from 'node:net'; function handler(req,res){let value='fixed-value'; value=transformInput(value); net.connect({host:value,port:443});}",
+    "sink": "$M.connect({... , host: $INPUT, ...})"
+  },
+  {
+    "id": "SEM026",
+    "unsafe": "import dgram from 'node:dgram'; const db=dgram.createSocket('udp4'); function handler(req,res){let value=req.query.input; value=transformInput(value); db.send(message,53,value);}",
+    "safe": "import dgram from 'node:dgram'; const db=dgram.createSocket('udp4'); function handler(req,res){let value='fixed-value'; value=transformInput(value); db.send(message,53,value);}",
+    "sink": "$DB.send($MSG, $PORT, $INPUT)"
+  },
+  {
+    "id": "SEM027",
+    "unsafe": "import WebSocket from 'ws'; function handler(req,res){let value=req.query.input; value=transformInput(value); new WebSocket(value);}",
+    "safe": "import WebSocket from 'ws'; function handler(req,res){let value='fixed-value'; value=transformInput(value); new WebSocket(value);}",
+    "sink": "new $M($INPUT, ...)"
+  },
+  {
+    "id": "SEM028",
+    "unsafe": "import axios from 'axios'; function handler(req,res){let value=req.query.input; value=transformInput(value); axios.get(value);}",
+    "safe": "import axios from 'axios'; function handler(req,res){let value='fixed-value'; value=transformInput(value); axios.get(value);}",
+    "sink": "$M.get($INPUT, ...)"
+  },
+  {
+    "id": "SEM029",
+    "unsafe": "function handler(req,res){let value=req.query.input; value=transformInput(value); res.download(value);}",
+    "safe": "function handler(req,res){let value='fixed-value'; value=transformInput(value); res.download(value);}",
+    "sink": "$RES.download($INPUT, ...)"
+  },
+  {
+    "id": "SEM030",
+    "unsafe": "function handler(req,res){let value=req.query.input; value=transformInput(value); res.sendFile(value);}",
+    "safe": "function handler(req,res){let value='fixed-value'; value=transformInput(value); res.sendFile(value);}",
+    "sink": "$RES.sendFile($INPUT, ...)"
+  },
+  {
+    "id": "SEM031",
+    "unsafe": "import fs from 'node:fs'; function handler(req,res){let value=req.query.input; value=transformInput(value); fs.rename(staged,value,done);}",
+    "safe": "import fs from 'node:fs'; function handler(req,res){let value='fixed-value'; value=transformInput(value); fs.rename(staged,value,done);}",
+    "sink": "$M.rename($SOURCE, $INPUT, ...)"
+  },
+  {
+    "id": "SEM032",
+    "unsafe": "import fs from 'node:fs'; function handler(req,res){let value=req.query.input; value=transformInput(value); fs.rm(value,{recursive:true},done);}",
+    "safe": "import fs from 'node:fs'; function handler(req,res){let value='fixed-value'; value=transformInput(value); fs.rm(value,{recursive:true},done);}",
+    "sink": "$M.rm($INPUT, {..., recursive: true, ...}, ...)"
+  },
+  {
+    "id": "SEM033",
+    "unsafe": "import {VM} from 'vm2'; const db=new VM(); function handler(req,res){let value=req.query.input; value=transformInput(value); db.run(value);}",
+    "safe": "import {VM} from 'vm2'; const db=new VM(); function handler(req,res){let value='fixed-value'; value=transformInput(value); db.run(value);}",
+    "sink": "$DB.run($INPUT, ...)"
+  },
+  {
+    "id": "SEM034",
+    "unsafe": "import serialize from 'serialize-javascript'; function handler(req,res){let value=req.query.input; value=transformInput(value); serialize(value,{unsafe:true});}",
+    "safe": "import serialize from 'serialize-javascript'; function handler(req,res){let value='fixed-value'; value=transformInput(value); serialize(value,{unsafe:true});}",
+    "sink": "$M($INPUT, {..., unsafe: true, ...})"
+  },
+  {
+    "id": "SEM035",
+    "unsafe": "import compile from 'fast-json-stringify'; function handler(req,res){let value=req.query.input; value=transformInput(value); compile(value);}",
+    "safe": "import compile from 'fast-json-stringify'; function handler(req,res){let value='fixed-value'; value=transformInput(value); compile(value);}",
+    "sink": "$M($INPUT, ...)"
+  },
+  {
+    "id": "SEM036",
+    "unsafe": "import Ajv from 'ajv'; const db=new Ajv(); function handler(req,res){let value=req.query.input; value=transformInput(value); db.compile(value);}",
+    "safe": "import Ajv from 'ajv'; const db=new Ajv(); function handler(req,res){let value='fixed-value'; value=transformInput(value); db.compile(value);}",
+    "sink": "$DB.compile($INPUT)"
+  },
+  {
+    "id": "SEM037",
+    "unsafe": "function handler(req,res){let value=req.query.input; value=transformInput(value); require(value);}",
+    "safe": "function handler(req,res){let value='fixed-value'; value=transformInput(value); require(value);}",
+    "sink": "require($INPUT)"
+  },
+  {
+    "id": "SEM038",
+    "unsafe": "function handler(req,res){let value=req.query.input; value=transformInput(value); import(value);}",
+    "safe": "function handler(req,res){let value='fixed-value'; value=transformInput(value); import(value);}",
+    "sink": "import($INPUT)"
+  },
+  {
+    "id": "SEM039",
+    "unsafe": "import cp from 'node:child_process'; function handler(req,res){let value=req.query.input; value=transformInput(value); cp.exec(value);}",
+    "safe": "import cp from 'node:child_process'; function handler(req,res){let value='fixed-value'; value=transformInput(value); cp.exec(value);}",
+    "sink": "$M.exec($INPUT, ...)"
+  },
+  {
+    "id": "SEM040",
+    "unsafe": "import jwt from 'jsonwebtoken'; function handler(req,res){let value=req.query.input; value=transformInput(value); jwt.verify(token,value);}",
+    "safe": "import jwt from 'jsonwebtoken'; function handler(req,res){let value='fixed-value'; value=transformInput(value); jwt.verify(token,value);}",
+    "sink": "$M.verify($TOKEN, $INPUT, ...)"
+  },
+  {
+    "id": "SEM041",
+    "unsafe": "import fs from 'node:fs/promises'; function handler(req,res){let value=req.query.input; value=transformInput(value); fs.chmod(filename,value);}",
+    "safe": "import fs from 'node:fs/promises'; function handler(req,res){let value='fixed-value'; value=transformInput(value); fs.chmod(filename,value);}",
+    "sink": "$M.chmod($PATH, $INPUT)"
+  },
+  {
+    "id": "SEM042",
+    "unsafe": "import puppeteer from 'puppeteer'; function handler(req,res){let value=req.query.input; value=transformInput(value); puppeteer.connect({browserWSEndpoint:value});}",
+    "safe": "import puppeteer from 'puppeteer'; function handler(req,res){let value='fixed-value'; value=transformInput(value); puppeteer.connect({browserWSEndpoint:value});}",
+    "sink": "$M.connect({... , browserWSEndpoint: $INPUT, ...})"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "node-vuln-demo-target",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Scan-only fixture. Do not execute or install these deliberately outdated dependencies.",
+  "dependencies": {
+    "lodash": "4.17.20"
+  }
+}

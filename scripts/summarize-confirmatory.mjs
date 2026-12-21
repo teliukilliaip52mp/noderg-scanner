@@ -1,0 +1,26 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {counts,compareBootstrap} from './expanded-evaluation.mjs';
+const read=async p=>JSON.parse(await readFile(p,'utf8'));
+const old0=await read('reports/code-comparison-expanded/metrics.json'),old1=await read('reports/secbench-js020/metrics.json'),new0=await read('reports/jsvul-baseline/metrics.json'),new1=await read('reports/jsvul-js020/metrics.json');
+const l0=await read('benchmarks/secbench-expanded/labels.json'),l1=await read('benchmarks/jsvul-confirmatory/labels.json');
+const prior=new Set(l0.targets.flatMap(t=>t.aliases));if(l1.targets.some(t=>t.aliases.some(a=>prior.has(a))))throw Error('Advisory leakage across cohorts');
+if(new Set(l1.targets.map(t=>t.package+'@'+t.fixedVersion)).size!==l1.targets.length)throw Error('Duplicate fixing commit');
+const keys=['NodeRG integrated','External union'];
+const summary={generatedAt:new Date().toISOString(),development:{targets:l0.targets.length,old:old0.metrics['NodeRG integrated'],revised:old1.metrics['NodeRG integrated'],external:old1.metrics['External union'],difference:old1.comparison.differencePercentagePoints},confirmation:{targets:l1.targets.length,projects:new Set(l1.targets.map(t=>t.package)).size,old:new0.metrics['NodeRG integrated'],revised:new1.metrics['NodeRG integrated'],external:new1.metrics['External union'],comparison:new1.comparison,byFamily:new1.byFamily,macroF1:new1.macroF1},pooled:{targets:l0.targets.length+l1.targets.length,observations:old1.rows.length+new1.rows.length,scope:'Descriptive aggregation of development and confirmation cohorts with differing context; not an independent holdout score or population estimate.',metrics:{}}};
+for(const k of keys)summary.pooled.metrics[k]=counts([...old1.rows,...new1.rows].map(r=>({expected:r.expected,prediction:r.predictions[k],available:r.available[k]})));
+summary.pooled.differencePercentagePoints=(summary.pooled.metrics['NodeRG integrated'].f1-summary.pooled.metrics['External union'].f1)*100;
+const baselineRows=new Map(new0.rows.map(r=>[r.caseKey+'|'+r.variant,r]));
+const paired=new1.rows.map(r=>({...r,predictions:{old:baselineRows.get(r.caseKey+'|'+r.variant).predictions['NodeRG integrated'],revised:r.predictions['NodeRG integrated']}}));
+summary.confirmation.revisionDifferencePercentagePoints=(new1.metrics['NodeRG integrated'].f1-new0.metrics['NodeRG integrated'].f1)*100;
+summary.confirmation.revisionBootstrap=compareBootstrap(paired,'old','revised',20000,20261204);
+summary.validation={advisoryIdentityDisjoint:true,oneFixingCommitPerNewTarget:true,rootTests:376,newJS020Tests:15,targetCodeExecuted:false};
+const dir='reports/final-304';await mkdir(dir,{recursive:true});
+await writeFile(dir+'/summary.json',JSON.stringify(summary,null,2));
+const quote=s=>'"'+String(s??'').replaceAll('"','""')+'"';
+const csv=async(name,rows)=>writeFile(dir+'/'+name,'\uFEFF'+rows.map(r=>r.map(quote).join(',')).join('\r\n')+'\r\n');
+await csv('corpus-304.csv',[['cohort','case','advisory','CVE','project_or_package','family','file','vulnerable_release_or_commit','fixed_release_or_commit'],...[['development',l0],['confirmation',l1]].flatMap(([c,l])=>l.targets.map(t=>[c,t.caseKey,t.canonicalId,t.aliases.filter(a=>a.startsWith('CVE-')).join(';'),t.package,t.family,t.file,t.vulnerableVersion,t.fixedVersion]))]);
+await csv('all-608-decisions.csv',[['cohort','case','advisory','project_or_package','variant','expected','external_OR','NodeRG_original','NodeRG_revised'],...[['development',old0,old1],['confirmation',new0,new1]].flatMap(([c,a,b])=>{const index=new Map(a.rows.map(r=>[r.caseKey+'|'+r.variant,r]));return b.rows.map(r=>[c,r.caseKey,r.canonicalId,r.package,r.variant,Number(r.expected),Number(r.predictions['External union']),Number(index.get(r.caseKey+'|'+r.variant).predictions['NodeRG integrated']),Number(r.predictions['NodeRG integrated'])]);})]);
+const checks=[];for(const f of ['raw/eslint-standalone.json','raw/semgrep-community.stdout','raw/semgrep-noderg.stdout','raw/codeql.sarif','raw/snyk.sarif']){const h=async p=>createHash('sha256').update(await readFile(p)).digest('hex');const a=await h('reports/jsvul-baseline/'+f),b=await h('reports/jsvul-js020/'+f);if(a!==b)throw Error('External output changed: '+f);checks.push({file:f,sha256:a});}
+await writeFile(dir+'/unchanged-external-outputs.json',JSON.stringify(checks,null,2));
+console.log(JSON.stringify({developmentDifference:summary.development.difference,confirmationDifference:summary.confirmation.comparison.differencePercentagePoints,pooledDifference:summary.pooled.differencePercentagePoints,targets:summary.pooled.targets,observations:summary.pooled.observations,revisionBootstrap:summary.confirmation.revisionBootstrap},null,2));

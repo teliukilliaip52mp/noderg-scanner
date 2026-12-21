@@ -1,0 +1,2585 @@
+[
+  {
+    "id": "GHSA-pxcc-hj8w-fmm7",
+    "project": "prisma/prisma",
+    "file": "src/packages/sdk/src/getPackedPackage.ts",
+    "family": "command-injection",
+    "before": "prisma/prisma::7829289fd71d9e4f28bc45431765e63da12cd278::src/packages/sdk/src/getPackedPackage.ts::19::7",
+    "after": "prisma/prisma::05e8c867aa20204d36e776c82a0cc0fcca25c83b::src/packages/sdk/src/getPackedPackage.ts::20::7",
+    "key": "022dff3196377a647841caaa9819f7f968cc34bca72c726add7376a2c2e124db"
+  },
+  {
+    "id": "GHSA-p2fh-2h23-6grg",
+    "project": "antfu/utils",
+    "file": "src/object.ts",
+    "family": "prototype-pollution",
+    "before": "antfu/utils::110687261d08608f22148bf5485e8fa58b90ceb9::src/object.ts::78::7",
+    "after": "antfu/utils::7f8b16c6181c988bdb96613fbb2533b345f68682::src/object.ts::78::7",
+    "key": "0273e426eb8e564b7a38742b05d90bfd5ffe4894cf356a1d2cdd792d0f48a7d8"
+  },
+  {
+    "id": "GHSA-4x6g-3cmx-w76r",
+    "project": "snyk/snyk-gradle-plugin",
+    "file": "lib/sub-process.ts",
+    "family": "command-injection",
+    "before": "snyk/snyk-gradle-plugin::f115e10c069f3bf404f164e9f88ba20a2a09a185::lib/sub-process.ts::7::7",
+    "after": "snyk/snyk-gradle-plugin::bb1c1c72a75e97723a76b14d2d73f70744ed5009::lib/sub-process.ts::8::7",
+    "key": "0273f74ac38558def7a67339ed20e5cc775cfad5e0eb74ba9bb9af55f786cccb"
+  },
+  {
+    "id": "GHSA-4x6g-3cmx-w76r",
+    "project": "snyk/snyk-docker-plugin",
+    "file": "lib/sub-process.ts",
+    "family": "command-injection",
+    "before": "snyk/snyk-docker-plugin::2b999b81b4a9541801d2935546600b181f17abd3::lib/sub-process.ts::9::0",
+    "after": "snyk/snyk-docker-plugin::d730d7630691a61587b120bb11daaaf4b58a8357::lib/sub-process.ts::10::0",
+    "key": "029fe7d7afc041b97982937a4d6e7370024f6b5fc0f9f867b3a57b969f2ee88f"
+  },
+  {
+    "id": "GHSA-j383-35pm-c5h4",
+    "project": "gruntjs/grunt",
+    "file": "lib/grunt/file.js",
+    "family": "path-traversal",
+    "before": "gruntjs/grunt::fdc7056b9ad12c09b9a8d31d96ab18aa3b75edb1::lib/grunt/file.js::319::12",
+    "after": "gruntjs/grunt::aad3d4521c3098fb255fb2db8f2e1d691a033665::lib/grunt/file.js::320::12",
+    "key": "02bdb8eee480f1d667b0c8f902c52fc99ba3f5f5ec01cae0f0d77689ae35181a"
+  },
+  {
+    "id": "GHSA-8cv5-p934-3hwp",
+    "project": "c2fo/fast-csv",
+    "file": "packages/parse/src/parser/Parser.ts",
+    "family": "redos",
+    "before": "c2fo/fast-csv::1d18b894236687a5865ea70647010c1697a61d6d::packages/parse/src/parser/Parser.ts::73::2",
+    "after": "c2fo/fast-csv::4bbd39f26a8cd7382151ab4f5fb102234b2f829e::packages/parse/src/parser/Parser.ts::71::2",
+    "key": "02e75d2be2e9105a186a236187549c3286b0822172b3fa6e7acd9ec1ce8c1dab"
+  },
+  {
+    "id": "GHSA-w868-4576-rv24",
+    "project": "taoyuan/ntesseract",
+    "file": "lib/tesseract.js",
+    "family": "command-injection",
+    "before": "taoyuan/ntesseract::a3ffac95b322b7460d04b9fea10529725a635305::lib/tesseract.js::37::11",
+    "after": "taoyuan/ntesseract::fcbc36f381798b4362179c0cdf9961b437c7b619::lib/tesseract.js::37::11",
+    "key": "03d8bc7783944e203de12391fd79c8222c2caabc6a4e6fa4be74f97b8aa939e3"
+  },
+  {
+    "id": "GHSA-4228-7qvx-f4rq",
+    "project": "davewasmer/devcert",
+    "file": "src/index.ts",
+    "family": "command-injection",
+    "before": "davewasmer/devcert::2b1b8d40eda251616bf74fd69f00ae8222ca1171::src/index.ts::59::7",
+    "after": "davewasmer/devcert::e0e8ae31c7a5f2371f091f27ced65ed43e7752c2::src/index.ts::68::7",
+    "key": "03f7ad92b516fe89ee79dd7d8249146db448bcfc18b3a77569c97778207035e7"
+  },
+  {
+    "id": "GHSA-r5cq-9537-9rpf",
+    "project": "adaltas/node-mixme",
+    "file": "lib/index.js",
+    "family": "prototype-pollution",
+    "before": "adaltas/node-mixme::fdeddcd96ab8b5a87b953e257731bd5f76a41074::lib/index.js::27::9",
+    "after": "adaltas/node-mixme::cfd5fbfc32368bcf7e06d1c5985ea60e34cd4028::lib/index.js::27::9",
+    "key": "043e7a29a92cdfe9bfd5446cd97cf78ef79b115b4ab526e526f4cf89fd375d98"
+  },
+  {
+    "id": "GHSA-m2fc-9h5m-29cm",
+    "project": "acrontum/filesystem-template",
+    "file": "src/lib/file-utils.ts",
+    "family": "command-injection",
+    "before": "acrontum/filesystem-template::7883cb4e87c1bd2bf276f741fa8eeaa2af7565c7::src/lib/file-utils.ts::244::25",
+    "after": "acrontum/filesystem-template::baeb727b60991ad82d9e63ac660883793abc0acc::src/lib/file-utils.ts::244::25",
+    "key": "05d6c1522cef160db70469a823a4990739ee181bc06c3c0056971764b4958590"
+  },
+  {
+    "id": "GHSA-cr6m-62pq-hmqh",
+    "project": "ljharb/npm-lockfile",
+    "file": "getLockfile.js",
+    "family": "command-injection",
+    "before": "ljharb/npm-lockfile::38f99c3374ca4e9bd75f3ec34f3edb249eb391cf::getLockfile.js::15::17",
+    "after": "ljharb/npm-lockfile::bfdb84813260f0edbf759f2fde1e8c816c1478b8::getLockfile.js::15::17",
+    "key": "06dd597ff731c8a1318e9cfeeb6d50b5a409454d8cdcb35be5e2a7033bf69f8a"
+  },
+  {
+    "id": "GHSA-3mpf-rcc7-5347",
+    "project": "honojs/hono",
+    "file": "deno_dist/middleware/serve-static/index.ts",
+    "family": "path-traversal",
+    "before": "honojs/hono::b38e40e21ab9fd1330b2b0d17d0e4cac78b37ab7::deno_dist/middleware/serve-static/index.ts::20::27",
+    "after": "honojs/hono::92e65fbb6e5e7372650e7690dbd84938432d9e65::deno_dist/middleware/serve-static/index.ts::20::27",
+    "key": "087b7d0ccab0b524c5c63ccd0bb030110e056dd4cf15769b7a3ba964973cb430"
+  },
+  {
+    "id": "GHSA-8r88-6cj9-9fh5",
+    "project": "supabase/auth-js",
+    "file": "src/GoTrueAdminApi.ts",
+    "family": "path-traversal",
+    "before": "supabase/auth-js::eff5048a41a6af908f752e25a40f29b43dc824b3::src/GoTrueAdminApi.ts::261::2",
+    "after": "supabase/auth-js::1bcb76e479e51cd9bca2d7732d0bf3199e07a693::src/GoTrueAdminApi.ts::271::2",
+    "key": "0b396e95b075e47d85ceefb86dd60b7c2ed58c1430175ac6b2166c243d379bb6"
+  },
+  {
+    "id": "GHSA-45q2-34rf-mr94",
+    "project": "mongoosejs/mquery",
+    "file": "lib/utils.js",
+    "family": "code-injection",
+    "before": "mongoosejs/mquery::34344fa6b54a306b5fd8bc246aef9957646a0e14::lib/utils.js::152::21",
+    "after": "mongoosejs/mquery::158f059e058579d2d08c2f1380689f5f69336778::lib/utils.js::152::21",
+    "key": "0b6fa9a5d015078de7abce86f2b41337eac97d72da167923ece9fa18f0beda45"
+  },
+  {
+    "id": "GHSA-wrvr-8mpx-r7pp",
+    "project": "broofa/mime",
+    "file": "Mime.js",
+    "family": "redos",
+    "before": "broofa/mime::4a375abebfa3900921217daa270302e01a1c67ae::Mime.js::50::2",
+    "after": "broofa/mime::1df903fdeb9ae7eaa048795b8d580ce2c98f40b0::Mime.js::50::2",
+    "key": "0b7248aa2ac8d7d2398870fc00d216cf096a17df682bff4df20d47fb1566d5f9"
+  },
+  {
+    "id": "GHSA-4rvg-955w-h68q",
+    "project": "simonh1000/angular-http-server",
+    "file": "angular-http-server.js",
+    "family": "path-traversal",
+    "before": "simonh1000/angular-http-server::d171a771a92e4685b24fb77cb894a7b7b8024c5c::angular-http-server.js::43::0",
+    "after": "simonh1000/angular-http-server::8bafc9577161469f5dea01e0b98ea9c525d063e9::angular-http-server.js::43::0",
+    "key": "0c88c6ce3b2bec033c1a6232e7181d36f9fad8da5c3938341be90373bbd5b932"
+  },
+  {
+    "id": "GHSA-fwr7-v2mv-hh25",
+    "project": "caolan/async",
+    "file": "lib/internal/iterator.js",
+    "family": "prototype-pollution",
+    "before": "caolan/async::fc9ba651341af5ab974aade6b1640e345912be83::lib/internal/iterator.js::22::0",
+    "after": "caolan/async::e1ecdbf79264f9ab488c7799f4c76996d5dca66d::lib/internal/iterator.js::22::0",
+    "key": "0c96f8a9a62154a7f26b75782bf912c5caf95806469c2d8d00716b4b1fd87f1a"
+  },
+  {
+    "id": "GHSA-f2jv-r9rf-7988",
+    "project": "handlebars-lang/handlebars.js",
+    "file": "lib/handlebars/runtime.js",
+    "family": "code-injection",
+    "before": "handlebars-lang/handlebars.js::f0589701698268578199be25285b2ebea1c1e427::lib/handlebars/runtime.js::38::7",
+    "after": "handlebars-lang/handlebars.js::b6d3de7123eebba603e321f04afdbae608e8fea8::lib/handlebars/runtime.js::38::7",
+    "key": "0ca2dfd2298988de75f61351d80990a39d037ac301561aaa71643daf4ba62b46"
+  },
+  {
+    "id": "GHSA-x67x-98x7-wv26",
+    "project": "yuanqing/gulp-tape",
+    "file": "index.js",
+    "family": "command-injection",
+    "before": "yuanqing/gulp-tape::84830d193efc2ba36c18d720c1a38a0fded5c2a2::index.js::10::0",
+    "after": "yuanqing/gulp-tape::a6e93a92a4785c1d693f74ca3bbe928993b4166e::index.js::10::0",
+    "key": "0d5d098a231bbc051e0394dcaddff7f85da73887c34e1197ff041091b27ec3dc"
+  },
+  {
+    "id": "GHSA-qm92-93fv-vh7m",
+    "project": "oakserver/oak",
+    "file": "send.ts",
+    "family": "path-traversal",
+    "before": "oakserver/oak::3896fe568b25ac0b4c5afbf822ff8344c3d1712a::send.ts::162::7",
+    "after": "oakserver/oak::4b2f27efd5cba5a45b2c3982e610da3af0869209::send.ts::162::7",
+    "key": "0d82db4a20dc18050c2fd0e470403d52476cbad9d03215d8f78bb9fd0cfe53c3"
+  },
+  {
+    "id": "GHSA-5f47-rcg5-9m24",
+    "project": "neocotic/convert-svg",
+    "file": "packages/convert-svg-core/src/Converter.js",
+    "family": "path-traversal",
+    "before": "neocotic/convert-svg::faef02a13d61cc511d23689902f33edba00cae5b::packages/convert-svg-core/src/Converter.js::259::2",
+    "after": "neocotic/convert-svg::2bbc498c5029238637206661dbac9e44d37d17c5::packages/convert-svg-core/src/Converter.js::259::2",
+    "key": "0e97f42eafd86ae9b4b27fc8893736fd864d6541702e5b912edd8b4fc2cdf027"
+  },
+  {
+    "id": "GHSA-3x62-x456-q2vm",
+    "project": "feross/git-pull-or-clone",
+    "file": "index.js",
+    "family": "command-injection",
+    "before": "feross/git-pull-or-clone::4f8b9baf295e6d2e5dd987abca820987afb7643c::index.js::8::0",
+    "after": "feross/git-pull-or-clone::f9ce092be13cc32e685dfa26e7705e9c6e3108a3::index.js::8::0",
+    "key": "105ce427124d9b869bb43daa5fc0d7c6b6bdf2b4dcdef68718f4e6c55c52d9d4"
+  },
+  {
+    "id": "GHSA-rc47-6667-2j5j",
+    "project": "kornelski/http-cache-semantics",
+    "file": "index.js",
+    "family": "redos",
+    "before": "kornelski/http-cache-semantics::b1bdb92638426fab978f31e1330b6833015cabf0::index.js::44::0",
+    "after": "kornelski/http-cache-semantics::560b2d8ef452bbba20ffed69dc155d63ac757b74::index.js::44::0",
+    "key": "105f2bdadff3bf2f1222b40754fd70a1cfc66fa1fadd1199e6af773f5e6dd36c"
+  },
+  {
+    "id": "GHSA-3fwq-qv5v-2wxf",
+    "project": "youngerheart/nodeserver",
+    "file": "nodeserver.js",
+    "family": "path-traversal",
+    "before": "youngerheart/nodeserver::56b51bd4bdff640a4eb2e16e8558ce7b709a95b6::nodeserver.js::23::0",
+    "after": "youngerheart/nodeserver::4a2828f2138455c7e445ba158541d2acd60eac5c::nodeserver.js::23::0",
+    "key": "14e0d2b2765080a1cdf0f7eeb552da303b7868c0e99f662a89db2690a426925c"
+  },
+  {
+    "id": "GHSA-88qf-5f3v-pm6m",
+    "project": "rona-dinihari/node-tesseract",
+    "file": "lib/tesseract.js",
+    "family": "command-injection",
+    "before": "rona-dinihari/node-tesseract::f72e97bf56869a3e7e64d05fb16903520ab479ee::lib/tesseract.js::41::11",
+    "after": "rona-dinihari/node-tesseract::81d1664f0b9fe521534acfae1d5b9c40127b36c1::lib/tesseract.js::41::11",
+    "key": "153054a6d1e0e8373b0200ff4413b7b4d7473bf77e84da28d2cc9e12e6bee548"
+  },
+  {
+    "id": "GHSA-2g4c-8fpm-c46v",
+    "project": "web3/web3.js",
+    "file": "packages/web3-utils/src/objects.ts",
+    "family": "prototype-pollution",
+    "before": "web3/web3.js::bd6cc71cda1b6660bd28f9dd35064b7cd49003bc::packages/web3-utils/src/objects.ts::32::25",
+    "after": "web3/web3.js::8ed041c6635d807b3da8960ad49e125e3d1b0e80::packages/web3-utils/src/objects.ts::32::25",
+    "key": "162f9e4fe2cb2d8f426247945f96a56364eda52dd84c7c51d16878e19c434529"
+  },
+  {
+    "id": "GHSA-95rp-6gqp-6622",
+    "project": "shime/find-exec",
+    "file": "index.js",
+    "family": "command-injection",
+    "before": "shime/find-exec::934ae934713bcb7bb9d6264030672d0c974cb541::index.js::18::0",
+    "after": "shime/find-exec::74fb108097c229b03d6dba4cce81e36aa364b51c::index.js::19::0",
+    "key": "16c1180c14c19fbf6a984e1f14d72aaed0ff746adfaa56a1b61ee6885e45f2d8"
+  },
+  {
+    "id": "GHSA-jff2-qjw8-5476",
+    "project": "sebhildebrandt/systeminformation",
+    "file": "lib/processes.js",
+    "family": "command-injection",
+    "before": "sebhildebrandt/systeminformation::7922366d707de7f20995fc8e30ac3153636bf35f::lib/processes.js::109::0",
+    "after": "sebhildebrandt/systeminformation::0be6fcd575c05687d1076d5cd6d75af2ebae5a46::lib/processes.js::109::0",
+    "key": "189f4b464e86f9818a0ded6fd372c3422dcfb87472990f7795fbad29bcde298b"
+  },
+  {
+    "id": "GHSA-566m-qj78-rww5",
+    "project": "postcss/postcss",
+    "file": "lib/previous-map.js",
+    "family": "redos",
+    "before": "postcss/postcss::dc6cff1d7f9e0d6cba440d1b4f797a0f57b13595::lib/previous-map.js::47::2",
+    "after": "postcss/postcss::2b1d04c867995e55124e0a165b7c6622c1735956::lib/previous-map.js::47::2",
+    "key": "18a14ddb16b39381ed04e654f1e86dde8d1f2580116c50faa58fb98f95ea7e19"
+  },
+  {
+    "id": "GHSA-3xq5-wjfh-ppjc",
+    "project": "moment/luxon",
+    "file": "src/impl/regexParser.js",
+    "family": "redos",
+    "before": "moment/luxon::806467adac60b7194c00d6957a76927c47129a4e::src/impl/regexParser.js::214::0",
+    "after": "moment/luxon::5ab3bf64a10da929a437629cdb2f059bb83212bf::src/impl/regexParser.js::214::0",
+    "key": "19f1d3545abf784019d489622982304ca17a442ee62b397b317cf78bde154d66"
+  },
+  {
+    "id": "GHSA-jqfw-vq24-v9c3",
+    "project": "vitejs/vite",
+    "file": "packages/vite/src/node/preview.ts",
+    "family": "path-traversal",
+    "before": "vitejs/vite::7d9922972b62329d37a71d4da5a4a382d0bf8a79::packages/vite/src/node/preview.ts::104::7",
+    "after": "vitejs/vite::0ab19ea9fcb66f544328f442cf6e70f7c0528d5f::packages/vite/src/node/preview.ts::105::7",
+    "key": "1b2e0ab1dbfde4c43d72f3a6ae840b1ff55eed0ca5f3707d225a6ecb797e3610"
+  },
+  {
+    "id": "GHSA-3xgq-45jj-v275",
+    "project": "moxystudio/node-cross-spawn",
+    "file": "lib/util/escape.js",
+    "family": "redos",
+    "before": "moxystudio/node-cross-spawn::bff0c87c8b627c4e6d04ec2449e733048bebb464::lib/util/escape.js::13::0",
+    "after": "moxystudio/node-cross-spawn::640d391fde65388548601d95abedccc12943374f::lib/util/escape.js::13::0",
+    "key": "1c0ee72d0831a8d95694faaa8dc26beacd88233647f9a18ea273ad37147f9b41"
+  },
+  {
+    "id": "GHSA-x5m8-2r8v-8f97",
+    "project": "dominictarr/libnested",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "dominictarr/libnested::49d19b0c1ed2d6468bbb5a75af7479ec0b876be5::index.js::22::0",
+    "after": "dominictarr/libnested::c1129865d75fbe52b5a4f755ad3110ca5420f2e1::index.js::22::0",
+    "key": "1c9fa3e04381d3d1fdd339ef7ab72c7c8b4feed494003c83de1fd558110c3929"
+  },
+  {
+    "id": "GHSA-2r7f-4h2c-5x73",
+    "project": "apiaryio/fury-adapter-swagger",
+    "file": "src/parser.js",
+    "family": "path-traversal",
+    "before": "apiaryio/fury-adapter-swagger::0b8e00a8dc4977488289adaf939703a66db869d8::src/parser.js::57::2",
+    "after": "apiaryio/fury-adapter-swagger::777e2d68f03546a88f3203bbd4725df8b1f662a7::src/parser.js::57::2",
+    "key": "1e4fc83ce1e56c1ec2517046c7ab1ea43e8a18f48070a58e6cb453c36452c253"
+  },
+  {
+    "id": "GHSA-mjjj-6p43-vhhv",
+    "project": "acstll/deep-get-set",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "acstll/deep-get-set::5a6d8b4792e60b6278d0d0498fe6b89e07ef7daf::index.js::14::0",
+    "after": "acstll/deep-get-set::410ebb7dc50229c317c5b31ed39b19d0a38f4b9e::index.js::6::7",
+    "key": "1ffca0aa1b9a120764766819093d7d9a2ec5110067b4811b1e2e73aaa7d4a6e3"
+  },
+  {
+    "id": "GHSA-f5xg-cfpj-2mw6",
+    "project": "nervjs/taro",
+    "file": "packages/css-to-react-native/src/index.js",
+    "family": "redos",
+    "before": "nervjs/taro::490770c203fcf646e6d1310666a426dd270af923::packages/css-to-react-native/src/index.js::19::23",
+    "after": "nervjs/taro::c2e321a8b6fc873427c466c69f41ed0b5e8814bf::packages/css-to-react-native/src/index.js::19::23",
+    "key": "2150bec99c1a5fa8c0078bfea08b019c1d96f1df9f3a105404b259d0f498481b"
+  },
+  {
+    "id": "GHSA-m3f4-957x-m785",
+    "project": "dbartholomae/lambda-middleware",
+    "file": "packages/json-deserializer/src/JsonDeserializer.ts",
+    "family": "redos",
+    "before": "dbartholomae/lambda-middleware::c9b14ba0ab958357bb9c23e9894acaff5cb1351c::packages/json-deserializer/src/JsonDeserializer.ts::39::23",
+    "after": "dbartholomae/lambda-middleware::f689404d830cbc1edd6a1018d3334ff5f44dc6a6::packages/json-deserializer/src/JsonDeserializer.ts::36::23",
+    "key": "25f19a7416ca45bbd789c02f605e54ef68ec4d6f3f02455a0e2bf4ab482fa359"
+  },
+  {
+    "id": "GHSA-vh25-5764-9wcr",
+    "project": "conventional-changelog/conventional-changelog",
+    "file": "packages/git-client/src/GitClient.ts",
+    "family": "command-injection",
+    "before": "conventional-changelog/conventional-changelog::373d330c76c54de7b6214a27e5b1577b243ed029::packages/git-client/src/GitClient.ts::131::2",
+    "after": "conventional-changelog/conventional-changelog::d95c9ffac05af58228bd89fa0ba37ad65741c6a2::packages/git-client/src/GitClient.ts::130::2",
+    "key": "27528f8283f4c0c83c1dbf23d0db3e3e28b798282603abdff45b184b4f5aee28"
+  },
+  {
+    "id": "GHSA-29gp-92wp-94q8",
+    "project": "facebook/create-react-app",
+    "file": "packages/react-dev-utils/launchEditor.js",
+    "family": "command-injection",
+    "before": "facebook/create-react-app::69c3d4b04c233ba9fb9d16691056bd09076177b1::packages/react-dev-utils/launchEditor.js::237::0",
+    "after": "facebook/create-react-app::577a274d8cf829941d848ce10f69d2a4935a9f2a::packages/react-dev-utils/launchEditor.js::243::0",
+    "key": "280832937e16dd1e1f906fbce6eba5af08a6b880ea7fe3565ad2239a0f33fbc3"
+  },
+  {
+    "id": "GHSA-w5pw-gmcw-rfc8",
+    "project": "bgub/squirrelly",
+    "file": "src/compile.ts",
+    "family": "code-injection",
+    "before": "bgub/squirrelly::10cd3823d0059fb7a16e62a7fcc6e48f1e7b7e27::src/compile.ts::14::15",
+    "after": "bgub/squirrelly::426f930e5ca1501404cd887071e734ec5feb0bcf::src/compile.ts::14::15",
+    "key": "2b169ff8dbbb4b98f0a37237228887a788f335ae935a33c4a2b717e6843c7879"
+  },
+  {
+    "id": "GHSA-qffw-8wg7-h665",
+    "project": "yarkeev/git-interface",
+    "file": "src/index.ts",
+    "family": "command-injection",
+    "before": "yarkeev/git-interface::eef249da859421e865012f5c5fe47b1bbc979ff0::src/index.ts::74::2",
+    "after": "yarkeev/git-interface::f828aa790016fee3aa667f7b44cf94bf0aa8c60d::src/index.ts::74::2",
+    "key": "2b18b28a782e3b1146793926163ad65e42d0e3d5e8211f1c5088679eed9b0d4e"
+  },
+  {
+    "id": "GHSA-4gp3-p7ph-x2jr",
+    "project": "guybedford/devcert",
+    "file": "src/index.ts",
+    "family": "command-injection",
+    "before": "guybedford/devcert::651bb8ebb97a029be13656c0476d48db85887451::src/index.ts::6::15",
+    "after": "guybedford/devcert::571f4e6d077f7f21c6aed655ae380d85a7a5d3b8::src/index.ts::6::15",
+    "key": "2bb03f20800d0f6627f3d92709a11a3593c6a3a2a887e606a77579556cbd69d9"
+  },
+  {
+    "id": "GHSA-j7cg-h9v9-6vqp",
+    "project": "irrelon/irrelon-path",
+    "file": "src/Path.js",
+    "family": "prototype-pollution",
+    "before": "irrelon/irrelon-path::bfbaddfbefd676a1afb8e5d71b78db28ed050873::src/Path.js::603::16",
+    "after": "irrelon/irrelon-path::8a126b160c1a854ae511659c111413ad9910ebe3::src/Path.js::621::16",
+    "key": "2bf870f18bc985d06fe7bdbc4977e23f9105257bef8747127c853b225a23208d"
+  },
+  {
+    "id": "GHSA-wr3j-pwj9-hqq6",
+    "project": "webpack/webpack-dev-middleware",
+    "file": "src/utils/getFilenameFromUrl.js",
+    "family": "path-traversal",
+    "before": "webpack/webpack-dev-middleware::f3c62b817614e95fd8caa6227ce0fbba8d8eaab3::src/utils/getFilenameFromUrl.js::52::0",
+    "after": "webpack/webpack-dev-middleware::189c4ac7d2344ec132a4689e74dc837ec5be0132::src/utils/getFilenameFromUrl.js::86::0",
+    "key": "2caf940cfaf8b651c0d9b7b33acf4136e6c1e14247d1451e984ea429f887f251"
+  },
+  {
+    "id": "GHSA-jxwx-85vp-gvwm",
+    "project": "jquery-validation/jquery-validation",
+    "file": "src/core.js",
+    "family": "redos",
+    "before": "jquery-validation/jquery-validation::b8d6646ec67c73372dddfbc9aadff45571a96136::src/core.js::1417::9",
+    "after": "jquery-validation/jquery-validation::5d8f29eef363d043a8fec4eb86d42cadb5fa5f7d::src/core.js::1417::9",
+    "key": "2d12ccc3ceb12896ab0ae8462c84958a05055812a7f792dc7dbf13fec8e37d8d"
+  },
+  {
+    "id": "GHSA-79qm-h35f-hr77",
+    "project": "eiskalteschatten/compile-sass",
+    "file": "src/index.ts",
+    "family": "command-injection",
+    "before": "eiskalteschatten/compile-sass::2dc7305ffa6e4230530d7fbbd37c4988df3c34b0::src/index.ts::141::7",
+    "after": "eiskalteschatten/compile-sass::d9ada7797ff93875b6466dea7a78768e90a0f8d2::src/index.ts::141::7",
+    "key": "2d50cc1297bcc9bf6e2ccb752128c02fd958e2d633ff60ead8f4667c0b81bf08"
+  },
+  {
+    "id": "GHSA-44c6-4v22-4mhx",
+    "project": "sindresorhus/semver-regex",
+    "file": "index.js",
+    "family": "redos",
+    "before": "sindresorhus/semver-regex::80cd2f24ea12f55e69b179b633e9c3a133221819::index.js::1::15",
+    "after": "sindresorhus/semver-regex::11c66245f4e1976dccc52977ed183696a21a3fd7::index.js::1::15",
+    "key": "2de7e9ec689ef1cb36cd77211d976096b43ed12ef3d1625d092b153293aa9f43"
+  },
+  {
+    "id": "GHSA-7px2-3c2p-q4v4",
+    "project": "brycebaril/node-flatnest",
+    "file": "nest.js",
+    "family": "prototype-pollution",
+    "before": "brycebaril/node-flatnest::b7d97ec64a04632378db87fcf3577bd51ac3ee39::nest.js::30::0",
+    "after": "brycebaril/node-flatnest::27d569baf9d9d25677640edeaf2d13af165868d6::nest.js::32::0",
+    "key": "2e4a9c990d2889e8ff12729329960ebf149954b3a6b16fb4a16b050d94c4bef3"
+  },
+  {
+    "id": "GHSA-qr4m-jcvc-3382",
+    "project": "whitfin/dot-notes-js",
+    "file": "lib/create.js",
+    "family": "prototype-pollution",
+    "before": "whitfin/dot-notes-js::1c87f5e03b88fad694c62cea06c694a48b003c53::lib/create.js::19::0",
+    "after": "whitfin/dot-notes-js::9eda37e50e442bc36d501e922e59dd7f153722e6::lib/create.js::19::0",
+    "key": "310a8ad967fd6dc9744ed1dce4931a1d1f7e0b39916bd03caf10c65e3068c139"
+  },
+  {
+    "id": "GHSA-2m53-83f3-562j",
+    "project": "bpmn-io/min-dash",
+    "file": "lib/object.js",
+    "family": "prototype-pollution",
+    "before": "bpmn-io/min-dash::59451ec61eb112184e688e802963905e93290169::lib/object.js::26::7",
+    "after": "bpmn-io/min-dash::2c6689e2aa29f4b66a4874a2f3003431e9db48d1::lib/object.js::26::7",
+    "key": "3169956e2c952b8390817c3e0f89c1dbfa501d1aa8d10350779452e921c533b5"
+  },
+  {
+    "id": "GHSA-hgch-jjmr-gp7w",
+    "project": "commenthol/safer-eval",
+    "file": "src/index.js",
+    "family": "code-injection",
+    "before": "commenthol/safer-eval::74e5bb845c3cf1cab4f0a5a8dea08685c20970c7::src/index.js::39::2",
+    "after": "commenthol/safer-eval::1c29f6a6e304fb650c05056e217e457a0d2cc3c5::src/index.js::39::2",
+    "key": "338e9af20a6ac31834b272b404edc0cb6a736ae8cd1b03e40933870649e77af4"
+  },
+  {
+    "id": "GHSA-6g33-8w2q-4hxv",
+    "project": "woorank/robots-txt-guard",
+    "file": "lib/patterns.js",
+    "family": "redos",
+    "before": "woorank/robots-txt-guard::491ecd56bdd81c6c8e2ccd688542af272f9220f1::lib/patterns.js::24::15",
+    "after": "woorank/robots-txt-guard::c03827cd2f9933619c23894ce7c98401ea824020::lib/patterns.js::24::15",
+    "key": "34887ac1797a3d1e0a1f9652fbe4de8b9e63b987fdac151c57cdd8e1c1d78337"
+  },
+  {
+    "id": "GHSA-4rch-2fh8-94vw",
+    "project": "sidorares/node-mysql2",
+    "file": "lib/parsers/binary_parser.js",
+    "family": "code-injection",
+    "before": "sidorares/node-mysql2::2efd6ab397a1af0ae2b198c6761473ccfbcd8da5::lib/parsers/binary_parser.js::14::0",
+    "after": "sidorares/node-mysql2::7d4b098c7e29d5a6cb9eac2633bfcc2f0f1db713::lib/parsers/binary_parser.js::14::0",
+    "key": "3532f21436d852015a0a066185cc80361ff9e4202cf953995d7210a22b31c65d"
+  },
+  {
+    "id": "GHSA-rhx6-c78j-4q9w",
+    "project": "pillarjs/path-to-regexp",
+    "file": "index.js",
+    "family": "redos",
+    "before": "pillarjs/path-to-regexp::0c7119248b7cb528a0aea3ba45ed4e2db007cba4::index.js::28::0",
+    "after": "pillarjs/path-to-regexp::f01c26a013b1889f0c217c643964513acf17f6a4::index.js::28::0",
+    "key": "353bff756c406c2e764e695837f945b1f90b23c19c575ed7d4b2ba4697fb79d9"
+  },
+  {
+    "id": "GHSA-6mvj-2569-3mcm",
+    "project": "codex-team/editor.js",
+    "file": "src/components/modules/paste.ts",
+    "family": "code-injection",
+    "before": "codex-team/editor.js::cd06bfc9c5f0993e03c864e8f804792da6c4b734::src/components/modules/paste.ts::494::2",
+    "after": "codex-team/editor.js::f659015be6de8e6f0c322c5ff4d1a4532d2f29a2::src/components/modules/paste.ts::542::2",
+    "key": "3584f3a0556d3b96d9f82332b67399c52490bfef76f72eb9a01a75efc3fb4e05"
+  },
+  {
+    "id": "GHSA-9w5j-4mwv-2wj8",
+    "project": "steveukx/git-js",
+    "file": "simple-git/src/lib/plugins/block-unsafe-operations-plugin.ts",
+    "family": "code-injection",
+    "before": "steveukx/git-js::b45d08bcd8c68b1a0ac46ed015879811822cc44e::simple-git/src/lib/plugins/block-unsafe-operations-plugin.ts::26::7",
+    "after": "steveukx/git-js::95459310e5b8f96e20bb77ef1a6559036b779e13::simple-git/src/lib/plugins/block-unsafe-operations-plugin.ts::44::7",
+    "key": "359ec1cbaf9ca4f083a406a431a3c27ec61f76f724929f9184517274ad6d5ea2"
+  },
+  {
+    "id": "GHSA-g6ww-v8xp-vmwg",
+    "project": "chaijs/pathval",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "chaijs/pathval::a1230184a33a18f4eb3a92817e9b7492e8082903::index.js::75::0",
+    "after": "chaijs/pathval::51b71e949a9a19ec4b9049e8ca5b2a4561b9ba4a::index.js::75::0",
+    "key": "360e2b47cebdfb6829a968aacb0c9187da34a702bd6f58906fa02722a2045673"
+  },
+  {
+    "id": "GHSA-3f5c-4qxj-vmpf",
+    "project": "vercel/next.js",
+    "file": "server/index.js",
+    "family": "path-traversal",
+    "before": "vercel/next.js::442c611d4956496afc8f32c3bb881f2d37e63960::server/index.js::286::2",
+    "after": "vercel/next.js::02fe7cf63f6265d73bdaf8bc50a4f2fb539dcd00::server/index.js::286::2",
+    "key": "370e30c543454835dca8013631643fa031fadefb938f566d5b26299cd6da5d79"
+  },
+  {
+    "id": "GHSA-5xjx-4xcm-hpcm",
+    "project": "badopcode/nodash",
+    "file": "src/Merge.ts",
+    "family": "prototype-pollution",
+    "before": "badopcode/nodash::78f4ffab4ed76c43f6f7fb91d8b329acb0d6e684::src/Merge.ts::41::30",
+    "after": "badopcode/nodash::b9cc2b3b49f6cd5228e406bc57e17a28b998fea5::src/Merge.ts::41::30",
+    "key": "373649844a68abeb9822133c6fc460cf5004134000e11cef2b933efd9cadf77f"
+  },
+  {
+    "id": "GHSA-p9w8-2mpq-49h9",
+    "project": "segmentio/is-url",
+    "file": "index.js",
+    "family": "redos",
+    "before": "segmentio/is-url::1498b0da8e7b5084de523aada49f4bfc0ca7b391::index.js::20::0",
+    "after": "segmentio/is-url::149550935c63a98c11f27f694a7c4a9479e53794::index.js::25::0",
+    "key": "397042467fe78c21620682662b48e8f8ac2d6d17216a096a924b059dd4ee2a3a"
+  },
+  {
+    "id": "GHSA-3c6g-pvg8-gqw2",
+    "project": "trentm/json",
+    "file": "lib/json.js",
+    "family": "command-injection",
+    "before": "trentm/json::8d3cf253e4c71193d16d9d304685e66ee650dc93::lib/json.js::873::0",
+    "after": "trentm/json::cc4798169f9e0f181f8aa61905b88479badcd483::lib/json.js::882::0",
+    "key": "3a4702166b1542e040276e65726f2d1072b6032ce5a978ab6e2bc7161b07b901"
+  },
+  {
+    "id": "GHSA-33rv-m2gp-mm2r",
+    "project": "jessie-codes/safe-flat",
+    "file": "src/index.js",
+    "family": "prototype-pollution",
+    "before": "jessie-codes/safe-flat::9432b6eef3feca8b87536675283498c558896a34::src/index.js::43::18",
+    "after": "jessie-codes/safe-flat::4b9b7db976bba8c968354f4315f5f9c219b7cbf3::src/index.js::43::18",
+    "key": "3b1abd35574b6bb1a6ca3a50d64f6a6ed70679a2ae1c49cde70935daae855bd9"
+  },
+  {
+    "id": "GHSA-xrx9-gj26-5wx9",
+    "project": "imbrn/v8n",
+    "file": "src/v8n.js",
+    "family": "redos",
+    "before": "imbrn/v8n::472b06bd206c486f2035291e23ca7d4f603d2d13::src/v8n.js::176::13",
+    "after": "imbrn/v8n::92393862156fad190c05ec3f6e2bc73308dcd2f9::src/v8n.js::178::13",
+    "key": "3bfc6688bc6bd30bd2455be90e05b1e8ccdf4e9415ad2c0aa5f506e5ea3aae3d"
+  },
+  {
+    "id": "GHSA-xcg2-9pp4-j82x",
+    "project": "rollbar/rollbar.js",
+    "file": "src/merge.js",
+    "family": "prototype-pollution",
+    "before": "rollbar/rollbar.js::38c175d33e4f397b0578d19b4e9e3f8b32c95b5d::src/merge.js::27::0",
+    "after": "rollbar/rollbar.js::61032fe6c208b71e249514800808a54bcb8cb8bb::src/merge.js::27::0",
+    "key": "3c49cdf5ab219b703302c38045904520daac9a7d5a7fa749e1ca5a870a6f144d"
+  },
+  {
+    "id": "GHSA-mjjj-6p43-vhhv",
+    "project": "acstll/deep-get-set",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "acstll/deep-get-set::5a6d8b4792e60b6278d0d0498fe6b89e07ef7daf::index.js::27::0",
+    "after": "acstll/deep-get-set::410ebb7dc50229c317c5b31ed39b19d0a38f4b9e::index.js::19::7",
+    "key": "3caf459eb75f3cbe727d2cb40853e30b58f8a8735e628a1d0e02f3cd1b30d6d7"
+  },
+  {
+    "id": "GHSA-jfm8-hwhg-r6gg",
+    "project": "natelong/p4",
+    "file": "p4.js",
+    "family": "command-injection",
+    "before": "natelong/p4::d37c2b9ae4c34e42b1debadb2768c267f53565a5::p4.js::6::0",
+    "after": "natelong/p4::ae42e251beabf67c00539ec0e1d7aa149ca445fb::p4.js::6::0",
+    "key": "3d2397aad1070696f095a403415cf896717f09b4ffd477fa4fc4868cf0ab31e8"
+  },
+  {
+    "id": "GHSA-93q8-gq69-wqmw",
+    "project": "chalk/ansi-regex",
+    "file": "index.js",
+    "family": "redos",
+    "before": "chalk/ansi-regex::c1b5e45f7c65a332ffb03ac8e5804ad37c579cdc::index.js::1::15",
+    "after": "chalk/ansi-regex::8d1d7cdb586269882c4bdc1b7325d0c58c8f76f9::index.js::1::15",
+    "key": "3df078c35739030e84c9a7421345a07e6f2483b6976651a9e05733d6e21f1815"
+  },
+  {
+    "id": "GHSA-3xgx-r9j4-qw9w",
+    "project": "dexie/dexie.js",
+    "file": "src/functions/utils.ts",
+    "family": "prototype-pollution",
+    "before": "dexie/dexie.js::b350b8cbc8a926b46c20f3a569555c4660a99ca4::src/functions/utils.ts::142::7",
+    "after": "dexie/dexie.js::1d655a69b9f28c3af6fae10cf5c61df387dc689b::src/functions/utils.ts::142::7",
+    "key": "3ed20c17495eb8e91be34a4a031d28a60392120c3b4872fd2859c353449fdee7"
+  },
+  {
+    "id": "GHSA-jff2-qjw8-5476",
+    "project": "sebhildebrandt/systeminformation",
+    "file": "lib/processes.js",
+    "family": "command-injection",
+    "before": "sebhildebrandt/systeminformation::7922366d707de7f20995fc8e30ac3153636bf35f::lib/processes.js::1011::0",
+    "after": "sebhildebrandt/systeminformation::0be6fcd575c05687d1076d5cd6d75af2ebae5a46::lib/processes.js::1010::0",
+    "key": "3f236d5e9e6fbad1a54b3bd8cbb157688da2a4431f751e16ac145656a291c650"
+  },
+  {
+    "id": "GHSA-m939-vrfp-9v8p",
+    "project": "sdju/js-ini",
+    "file": "src/parse.ts",
+    "family": "prototype-pollution",
+    "before": "sdju/js-ini::c9a8ac6ca9225c56643ff369dd083fa6f04613e8::src/parse.ts::18::7",
+    "after": "sdju/js-ini::fa17efb7e3a7c9464508a254838d4c231784931e::src/parse.ts::20::7",
+    "key": "3f6d2f197b20c7832af3ddabd710786ecdce8f58ecb851f4ed460a4386aeaa06"
+  },
+  {
+    "id": "GHSA-wc69-rhjr-hc9g",
+    "project": "moment/moment",
+    "file": "src/lib/create/from-string.js",
+    "family": "redos",
+    "before": "moment/moment::6374fd860aeff75e6c9d9d11540c6b22bc7ef175::src/lib/create/from-string.js::144::0",
+    "after": "moment/moment::9a3b5894f3d5d602948ac8a02e4ee528a49ca3a3::src/lib/create/from-string.js::144::0",
+    "key": "427cc3dc4117cac13190a502d90712b5e33f9d0ed59070b96f731dce3e03bfd5"
+  },
+  {
+    "id": "GHSA-23wx-cgxq-vpwx",
+    "project": "lukeed/dset",
+    "file": "src/merge.js",
+    "family": "prototype-pollution",
+    "before": "lukeed/dset::56923feb8095e275eb3ef853a53cd9b3476f8260::src/merge.js::1::7",
+    "after": "lukeed/dset::2d156c7f615877ad11d2586f54865ebdc11e4acc::src/merge.js::1::7",
+    "key": "432c5dc5947d7eb666f3fe52d8c90e60eaeadfb602af45748936dbdf7cfff2c7"
+  },
+  {
+    "id": "GHSA-jff2-qjw8-5476",
+    "project": "sebhildebrandt/systeminformation",
+    "file": "lib/internet.js",
+    "family": "command-injection",
+    "before": "sebhildebrandt/systeminformation::0be6fcd575c05687d1076d5cd6d75af2ebae5a46::lib/internet.js::149::0",
+    "after": "sebhildebrandt/systeminformation::01ef56cd5824ed6da1c11b37013a027fdef67524::lib/internet.js::148::0",
+    "key": "4398bc0b1ae65c6fb96843c69e3164550798bb8618c367bf6b81e6e8ce8fd0e6"
+  },
+  {
+    "id": "GHSA-93m4-6634-74q7",
+    "project": "vitejs/vite",
+    "file": "packages/vite/src/node/server/middlewares/static.ts",
+    "family": "path-traversal",
+    "before": "vitejs/vite::5adbc530666531a3dd0ba7e9f64831e74eca78fa::packages/vite/src/node/server/middlewares/static.ts::261::7",
+    "after": "vitejs/vite::f479cc57c425ed41ceb434fecebd63931b1ed4ed::packages/vite/src/node/server/middlewares/static.ts::261::7",
+    "key": "471f276442e34e266bc7a4ce168e812b4a50db93351ccb8bd080bad27401505e"
+  },
+  {
+    "id": "GHSA-jjff-q3q4-5hh8",
+    "project": "andrei-tatar/nora-firebase-common",
+    "file": "src/update-state.ts",
+    "family": "prototype-pollution",
+    "before": "andrei-tatar/nora-firebase-common::80723bafd1246dffe25b7c2544f5453ca408354a::src/update-state.ts::44::0",
+    "after": "andrei-tatar/nora-firebase-common::bf30b75d51be04f6c1f884561a223226c890f01b::src/update-state.ts::47::0",
+    "key": "473b549ebf81d22bf6f759ed6e5b54abe6d4b01af8e8eddba3b8744e1d05c13b"
+  },
+  {
+    "id": "GHSA-h4j5-c7cj-74xg",
+    "project": "mjwwit/node-xmlhttprequest",
+    "file": "lib/XMLHttpRequest.js",
+    "family": "code-injection",
+    "before": "mjwwit/node-xmlhttprequest::bf53329b61ca6afc5d28f6b8d2dc2e3ca740a9b2::lib/XMLHttpRequest.js::37::0",
+    "after": "mjwwit/node-xmlhttprequest::ee1e81fc67729c7c0eba5537ed7fe1e30a6b3291::lib/XMLHttpRequest.js::37::0",
+    "key": "4741db7e5a5022fd1462d9ffce0a3f17ffb2064a8f46b49eadbad7f5dccc3726"
+  },
+  {
+    "id": "GHSA-xcvv-84j5-jw9h",
+    "project": "jonschlinkert/assign-deep",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "jonschlinkert/assign-deep::f6cba02d11a1d293593be0e942aff60bfd5a5711::index.js::37::0",
+    "after": "jonschlinkert/assign-deep::19953a8c089b0328c470acaaaf6accdfcb34da11::index.js::37::0",
+    "key": "48333402c4e43beac4a2c4ad675ec8315f00f8683e2c89f4a042b871d958a112"
+  },
+  {
+    "id": "GHSA-f8q6-p94x-37v3",
+    "project": "isaacs/minimatch",
+    "file": "minimatch.js",
+    "family": "redos",
+    "before": "isaacs/minimatch::bafa295617d984c5863b13a33b2bb601c67e4a8b::minimatch.js::231::0",
+    "after": "isaacs/minimatch::a8763f4388e51956be62dc6025cec1126beeb5e6::minimatch.js::255::0",
+    "key": "49ed956ab7a0dd450519a93e87122ef85e92e65c9fabb58aae158309582f2cc1"
+  },
+  {
+    "id": "GHSA-vxjg-hchx-cc4g",
+    "project": "simonsmith/cypress-image-snapshot",
+    "file": "src/plugin.ts",
+    "family": "path-traversal",
+    "before": "simonsmith/cypress-image-snapshot::b64bdc31943c3eb862efadef32586f96fbf787f5::src/plugin.ts::50::36",
+    "after": "simonsmith/cypress-image-snapshot::ef49519795daf5183f4fac6f3136e194f20f39f4::src/plugin.ts::50::36",
+    "key": "4a37400dcf62edb61a1591b2d6a00674a9b6bbb5810caba873a1e32e197318f8"
+  },
+  {
+    "id": "GHSA-9f2h-7v79-mxw3",
+    "project": "parse-community/parse-sdk-js",
+    "file": "src/decode.ts",
+    "family": "prototype-pollution",
+    "before": "parse-community/parse-sdk-js::9e7c1bad472b1ed2463cbac567b8ec752ae5b4c9::src/decode.ts::7::15",
+    "after": "parse-community/parse-sdk-js::00973987f361368659c0c4dbf669f3897520b132::src/decode.ts::8::15",
+    "key": "4a5a7d54cabf795de2d272411263912c35ed9fd8f14f9efc247ab22003851279"
+  },
+  {
+    "id": "GHSA-4x6g-3cmx-w76r",
+    "project": "snyk/snyk-sbt-plugin",
+    "file": "lib/sub-process.ts",
+    "family": "command-injection",
+    "before": "snyk/snyk-sbt-plugin::63e5c44063b33bd5c06072d192e9d804c5644d75::lib/sub-process.ts::12::23",
+    "after": "snyk/snyk-sbt-plugin::99c09eb12c9f8f2b237aea9627aab1ae3cab6437::lib/sub-process.ts::13::23",
+    "key": "4a85680081675b260f0b4dbd6fdc0515e5818d855c880041739076ec3dd6c1ea"
+  },
+  {
+    "id": "GHSA-79vf-hf9f-j9q8",
+    "project": "vuejs/vue-cli",
+    "file": "packages/@vue/cli-plugin-pwa/lib/HtmlPwaPlugin.js",
+    "family": "redos",
+    "before": "vuejs/vue-cli::f36a4edfbd2bca485e64761d75490e06948abdc9::packages/@vue/cli-plugin-pwa/lib/HtmlPwaPlugin.js::63::2",
+    "after": "vuejs/vue-cli::da5d4434bbddaf8cccf9469e9fef16d3a1111705::packages/@vue/cli-plugin-pwa/lib/HtmlPwaPlugin.js::63::2",
+    "key": "4b61e9335622444996c6a772b3a65ea405e4725311a2086273637fb7352c7cbf"
+  },
+  {
+    "id": "GHSA-gmjw-49p4-pcfm",
+    "project": "mcollina/msgpack5",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "mcollina/msgpack5::438762fd5b3d6fb21b2bc030185d020c1268c36b::index.js::10::0",
+    "after": "mcollina/msgpack5::2f3ade7a0bbb315d467141409bc956fa8742ab3f::index.js::10::0",
+    "key": "4b62a0d2305b2db27b7e7ec084c61e3293b816597d24bcea42033d6ad2eeefb2"
+  },
+  {
+    "id": "GHSA-94xh-2fmc-xf5j",
+    "project": "sebhildebrandt/systeminformation",
+    "file": "lib/internet.js",
+    "family": "command-injection",
+    "before": "sebhildebrandt/systeminformation::443d85e3b880fae640bff3032878eb90566ec852::lib/internet.js::32::0",
+    "after": "sebhildebrandt/systeminformation::931fecaec2c1a7dcc10457bb8cd552d08089da61::lib/internet.js::32::0",
+    "key": "4c10c51cb1b89a8cf72396d79a87f7f854dc2699a1693fa80c2190db04d05884"
+  },
+  {
+    "id": "GHSA-6gp3-h3jj-prx4",
+    "project": "typestack/class-transformer",
+    "file": "src/TransformOperationExecutor.ts",
+    "family": "prototype-pollution",
+    "before": "typestack/class-transformer::94db7dc7543cfd3e546fa947d2676e4833497054::src/TransformOperationExecutor.ts::51::2",
+    "after": "typestack/class-transformer::8f04eb9db02de708f1a20f6f2d2bb309b2fed01e::src/TransformOperationExecutor.ts::51::2",
+    "key": "4cdf5984807b3d804bdc29fafa934003cf6f015c370a1b8f5a741de8a9ae2734"
+  },
+  {
+    "id": "GHSA-84cm-v6jp-gjmr",
+    "project": "kellyselden/git-diff-apply",
+    "file": "src/index.js",
+    "family": "command-injection",
+    "before": "kellyselden/git-diff-apply::bfcc903a961d9f17bde1889cf49745a2dffefd73::src/index.js::32::17",
+    "after": "kellyselden/git-diff-apply::106d61d3ae723b4257c2a13e67b95eb40a27e0b5::src/index.js::33::17",
+    "key": "4f7553de775c8a2ee4df38978d5f27171b8280b1cd72dbffffe0be5a3aa96dfa"
+  },
+  {
+    "id": "GHSA-r6ch-mqf9-qc9w",
+    "project": "nodejs/undici",
+    "file": "lib/fetch/headers.js",
+    "family": "redos",
+    "before": "nodejs/undici::a2eff05401358f6595138df963837c24348f2034::lib/fetch/headers.js::19::0",
+    "after": "nodejs/undici::f2324e549943f0b0937b09fb1c0c16cc7c93abdf::lib/fetch/headers.js::19::0",
+    "key": "4fe5ff7c79c1e7bdd1b99d0e0b049b6d0bb75dfaf50ce5f7997f239b854f80e2"
+  },
+  {
+    "id": "GHSA-gx6r-qc2v-3p3v",
+    "project": "sebhildebrandt/systeminformation",
+    "file": "lib/wifi.js",
+    "family": "command-injection",
+    "before": "sebhildebrandt/systeminformation::d93a0ce510b861b4f65f888a81b12108ddc82db3::lib/wifi.js::587::0",
+    "after": "sebhildebrandt/systeminformation::7972565812ccb2a610a22911c54c3446f4171392::lib/wifi.js::587::0",
+    "key": "5077a2fc54a22d8a85286c3d2c93f5bd5f9c773e9e3a3fe9dec54d2672650fdb"
+  },
+  {
+    "id": "GHSA-8r88-6cj9-9fh5",
+    "project": "supabase/auth-js",
+    "file": "src/GoTrueAdminApi.ts",
+    "family": "path-traversal",
+    "before": "supabase/auth-js::eff5048a41a6af908f752e25a40f29b43dc824b3::src/GoTrueAdminApi.ts::236::2",
+    "after": "supabase/auth-js::1bcb76e479e51cd9bca2d7732d0bf3199e07a693::src/GoTrueAdminApi.ts::244::2",
+    "key": "508a43c03a410bd7fe28ef11a6fc9bb07d34da4979b4df4663aad2f736f3c9e0"
+  },
+  {
+    "id": "GHSA-mv33-9f6j-pfmc",
+    "project": "directus/directus",
+    "file": "api/src/services/files.ts",
+    "family": "path-traversal",
+    "before": "directus/directus::7532b2b8fc8dbb6eeaa9bdd72ec8eefa2eb2a95c::api/src/services/files.ts::36::2",
+    "after": "directus/directus::d84dcc36f75fc5c858d43746b8f9c426c38d696b::api/src/services/files.ts::36::2",
+    "key": "515e0aadd4674d8e7220833378c15823939c783c771ccbad10aac78bb1e2119d"
+  },
+  {
+    "id": "GHSA-qgmg-gppg-76g5",
+    "project": "validatorjs/validator.js",
+    "file": "src/lib/rtrim.js",
+    "family": "redos",
+    "before": "validatorjs/validator.js::45901ec4f1276d192da6d0eb10a60b64722356c1::src/lib/rtrim.js::3::15",
+    "after": "validatorjs/validator.js::496fc8b2a7f5997acaaec33cc44d0b8dba5fb5e1::src/lib/rtrim.js::3::15",
+    "key": "527a1692e70a13418834097d90b7a81cbe36fdf7aec724a57a63404b7edf3e19"
+  },
+  {
+    "id": "GHSA-29xr-v42j-r956",
+    "project": "thenables/thenify",
+    "file": "index.js",
+    "family": "command-injection",
+    "before": "thenables/thenify::aa21cfb64f47238c764d258d0faf7366a8487e36::index.js::14::0",
+    "after": "thenables/thenify::0d94a24eb933bc835d568f3009f4d269c4c4c17a::index.js::14::0",
+    "key": "527faf6d25dba410c1bba74bf2933cd5f78582bfd9d2bc941bc5cb188a398aae"
+  },
+  {
+    "id": "GHSA-4g77-cvgw-grvw",
+    "project": "panates/putil-merge",
+    "file": "lib/merge.js",
+    "family": "prototype-pollution",
+    "before": "panates/putil-merge::4766c34d66e3d1ef6211f18bc80f24198e8b77ff::lib/merge.js::24::0",
+    "after": "panates/putil-merge::476d00078dfb2827d7c9ee0f2392c81b864f7bc5::lib/merge.js::24::0",
+    "key": "52b12fa1caacfd7bbd87744da3d74be45bafc4b77cdfda3ee9c615b659eb6062"
+  },
+  {
+    "id": "GHSA-8r88-6cj9-9fh5",
+    "project": "supabase/auth-js",
+    "file": "src/GoTrueAdminApi.ts",
+    "family": "path-traversal",
+    "before": "supabase/auth-js::eff5048a41a6af908f752e25a40f29b43dc824b3::src/GoTrueAdminApi.ts::214::2",
+    "after": "supabase/auth-js::1bcb76e479e51cd9bca2d7732d0bf3199e07a693::src/GoTrueAdminApi.ts::220::2",
+    "key": "5304f36644414fc514380d572183e3964a81b9f4edf2c2e01297c231b6ff11b2"
+  },
+  {
+    "id": "GHSA-j7cg-h9v9-6vqp",
+    "project": "irrelon/irrelon-path",
+    "file": "src/Path.js",
+    "family": "prototype-pollution",
+    "before": "irrelon/irrelon-path::bfbaddfbefd676a1afb8e5d71b78db28ed050873::src/Path.js::553::16",
+    "after": "irrelon/irrelon-path::8a126b160c1a854ae511659c111413ad9910ebe3::src/Path.js::569::16",
+    "key": "53c740e2112d00fa2c77d9d3ae8f8ad03736a1fbfa2c0ad3766f557119efe536"
+  },
+  {
+    "id": "GHSA-qr4p-c9wr-phr6",
+    "project": "ahdinosaur/set-in",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "ahdinosaur/set-in::a883c871573874037e92f309c270160a754e67be::index.js::12::0",
+    "after": "ahdinosaur/set-in::e431effa00195a6f06b111e09733cd1445a91a88::index.js::12::0",
+    "key": "55176b23cd3ee8d1322601a167bcd193847a0418a41b765f4d53bfb1db814b6e"
+  },
+  {
+    "id": "GHSA-c9j3-wqph-5xx9",
+    "project": "eggjs/scripts",
+    "file": "lib/cmd/start.js",
+    "family": "command-injection",
+    "before": "eggjs/scripts::08f8ea9429ee9727f5047af856d41c67de8ba23c::lib/cmd/start.js::209::2",
+    "after": "eggjs/scripts::b98fd03d1e3aaed68004b881f0b3d42fe47341dd::lib/cmd/start.js::209::2",
+    "key": "56f401c53af579d542b1f648e5e929ab4d592fa50cd66ae3ed9b9c16ddbbc151"
+  },
+  {
+    "id": "GHSA-x949-7cm6-fm6p",
+    "project": "simonhaenisch/md-to-pdf",
+    "file": "src/lib/md-to-pdf.ts",
+    "family": "code-injection",
+    "before": "simonhaenisch/md-to-pdf::a1044e0b6e9064970b6575fe3230d40c72b039ff::src/lib/md-to-pdf.ts::16::30",
+    "after": "simonhaenisch/md-to-pdf::a716259c548c82fa1d3b14a3422e9100619d2d8a::src/lib/md-to-pdf.ts::16::30",
+    "key": "56f5129d22b2acf747683022c7c17c2456945850bcb3aa385f16cdf2379a5c74"
+  },
+  {
+    "id": "GHSA-mmhx-hmjr-r674",
+    "project": "cure53/dompurify",
+    "file": "src/purify.js",
+    "family": "prototype-pollution",
+    "before": "cure53/dompurify::481ff8eb9158c7aca65cf6be9e787cb0e882b297::src/purify.js::66::0",
+    "after": "cure53/dompurify::26e1d69ca7f769f5c558619d644d90dd8bf26ebc::src/purify.js::67::0",
+    "key": "577cf599d69d5e8a165f02fbef8f5511fc84f2e58041edc661cb5d0f351c94f7"
+  },
+  {
+    "id": "GHSA-pjmx-9xr3-82qr",
+    "project": "3rd-eden/useragent",
+    "file": "index.js",
+    "family": "redos",
+    "before": "3rd-eden/useragent::deb4ccc193dab355986f7ab3fbc1fe7a3c487765::index.js::409::16",
+    "after": "3rd-eden/useragent::64b15c9446a24abd9f52ed4ceb970f1a5cf790dd::index.js::430::16",
+    "key": "57bd1bfd7bbb6995e9e6f1b4eab495e3a02ac1bf759991612bdd2a0a6448b467"
+  },
+  {
+    "id": "GHSA-23vf-5g53-hm9q",
+    "project": "korynunn/list-n-stream",
+    "file": "server.js",
+    "family": "path-traversal",
+    "before": "korynunn/list-n-stream::87de3f13465e9d4d21eb75be8143cdc4085a19b3::server.js::94::16",
+    "after": "korynunn/list-n-stream::99b0b40b34aaedfcdf25da46bef0a06b9c47fb59::server.js::94::16",
+    "key": "585aef2e8628fddd0bf76918a5e2e3aa585a458863677bbb7a4aa495febb40e8"
+  },
+  {
+    "id": "GHSA-mc7w-4cjf-c973",
+    "project": "peterbraden/node-opencv",
+    "file": "utils/find-opencv.js",
+    "family": "command-injection",
+    "before": "peterbraden/node-opencv::cfc96ba0af8c13d017d9c72f2c61ec968f1c15fb::utils/find-opencv.js::13::0",
+    "after": "peterbraden/node-opencv::81a4b8620188e89f7e4fc985f3c89b58d4bcc86b::utils/find-opencv.js::13::0",
+    "key": "592cf20bf5961a56ce431dbd26a7cae8639b29e7f1ef0f4d52d5e35fadb04c96"
+  },
+  {
+    "id": "GHSA-m7j4-fhg6-xf5v",
+    "project": "datatables/datatablessrc",
+    "file": "js/core/core.data.js",
+    "family": "prototype-pollution",
+    "before": "datatables/datatablessrc::d878f888142e4811f839ea3e099ad1de64d74698::js/core/core.data.js::307::0",
+    "after": "datatables/datatablessrc::a51cbe99fd3d02aa5582f97d4af1615d11a1ea03::js/core/core.data.js::307::0",
+    "key": "599cca51e0844c26b9f0b1bab04fe04b1814e31ad8b25a27511c163e44f5d591"
+  },
+  {
+    "id": "GHSA-h6pr-c536-6rjg",
+    "project": "skratchdot/object-path-set",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "skratchdot/object-path-set::577f5299fed15bb9edd11c940ff3cf0b9f4748d5::index.js::4::19",
+    "after": "skratchdot/object-path-set::2d67a714159c4099589b6661fa84e6d2adc31761::index.js::4::19",
+    "key": "5b562480cfe339ab391af81051c0e8e45b8aa513c6371ac9beb9a1175f9bfa19"
+  },
+  {
+    "id": "GHSA-p495-jxh2-wrfg",
+    "project": "chbrown/rfc6902",
+    "file": "pointer.ts",
+    "family": "prototype-pollution",
+    "before": "chbrown/rfc6902::90393f9d5ab836c3f00ca988798d218b7d48f06d::pointer.ts::65::2",
+    "after": "chbrown/rfc6902::c006ce9faa43d31edb34924f1df7b79c137096cf::pointer.ts::65::2",
+    "key": "5c3b55cefa910c0827fb0f7893e960da83f29c2758e368388f0cd0559b43febd"
+  },
+  {
+    "id": "GHSA-cvv5-9h9w-qp2m",
+    "project": "sebhildebrandt/systeminformation",
+    "file": "lib/network.js",
+    "family": "code-injection",
+    "before": "sebhildebrandt/systeminformation::51c7698b91789e00d2308c9f95249ca3bb27a176::lib/network.js::367::0",
+    "after": "sebhildebrandt/systeminformation::f7af0a67b78e7894335a6cad510566a25e06ae41::lib/network.js::367::0",
+    "key": "5d625ff2333361646ab92bbc604178b8c3dffec8d8418dff3b01b840b04c06c2"
+  },
+  {
+    "id": "GHSA-4xcx-cwrq-w792",
+    "project": "nasa/openmct",
+    "file": "src/plugins/localStorage/LocalStorageObjectProvider.js",
+    "family": "prototype-pollution",
+    "before": "nasa/openmct::56b98b1fe3f67bc697cbfaad3a1249224edefaed::src/plugins/localStorage/LocalStorageObjectProvider.js::85::2",
+    "after": "nasa/openmct::545a1770c523ecc3410dca884c6809d5ff0f9d52::src/plugins/localStorage/LocalStorageObjectProvider.js::87::2",
+    "key": "5d9e79a03d8264bb7b77813411ff7779e789c25e5cf2c6f8aba54a8b7cff905c"
+  },
+  {
+    "id": "GHSA-xm28-fw2x-fqv2",
+    "project": "strongloop/node-foreman",
+    "file": "forward.js",
+    "family": "redos",
+    "before": "strongloop/node-foreman::cba72760cf4a745110fe61909c0d3b9f23309a77::forward.js::10::0",
+    "after": "strongloop/node-foreman::680ad4067eb2e72d201f1580793d143b850f1b0a::forward.js::10::0",
+    "key": "5eea278382fe0def378b2256ca3e411faebc6d1a7db45c462e3af79d3fde2787"
+  },
+  {
+    "id": "GHSA-8p9r-f949-699g",
+    "project": "browserless/browserless",
+    "file": "src/routes.ts",
+    "family": "path-traversal",
+    "before": "browserless/browserless::6a195ab11d393cefcecf9940b38cf6921e3d38d0::src/routes.ts::77::25",
+    "after": "browserless/browserless::848b87e5bea4f8473eea85261a5ff922d6ebd2b6::src/routes.ts::77::25",
+    "key": "5f66a1cd9078403541fc5a3e1354b09244df373e86a8ee489a1fa78fd7624db9"
+  },
+  {
+    "id": "GHSA-wr3j-pwj9-hqq6",
+    "project": "webpack/webpack-dev-middleware",
+    "file": "src/utils/getFilenameFromUrl.js",
+    "family": "path-traversal",
+    "before": "webpack/webpack-dev-middleware::ab533de933c6684218172b86992f35c3ca6c58a4::src/utils/getFilenameFromUrl.js::59::0",
+    "after": "webpack/webpack-dev-middleware::e10008c762e4d5821ed6990348dabf0d4d93a10e::src/utils/getFilenameFromUrl.js::76::0",
+    "key": "60245d2ed551295e5c134cb33bcfb73e2e3d1b065b53c72fb2e0189a23aa304e"
+  },
+  {
+    "id": "GHSA-gjm5-83cw-p3p2",
+    "project": "eggjs/extend2",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "eggjs/extend2::ddefb57595a369eeec88d001786161389e1ee406::index.js::29::17",
+    "after": "eggjs/extend2::aa332a59116c8398976434b57ea477c6823054f8::index.js::29::17",
+    "key": "61c1589d485ab206f7de37a6af147cf2082c7a90324c508a975ebd0000b0c215"
+  },
+  {
+    "id": "GHSA-hcrg-fc28-fcg5",
+    "project": "jkroso/parse-duration",
+    "file": "index.js",
+    "family": "redos",
+    "before": "jkroso/parse-duration::2c0c072a45dc190b47a0c9da19ce6e4cb9920c63::index.js::14::15",
+    "after": "jkroso/parse-duration::9e88421bfd41806fa4b473bfb28a9ee9dafc27d7::index.js::14::15",
+    "key": "635b57be29825cfc171786167ca4d35d845f9cf089f9f294a41bcff76fc38f8c"
+  },
+  {
+    "id": "GHSA-fwr7-v2mv-hh25",
+    "project": "caolan/async",
+    "file": "lib/internal/iterator.js",
+    "family": "prototype-pollution",
+    "before": "caolan/async::f1d8383bb118366f652f26a5096f106b88344ceb::lib/internal/iterator.js::23::0",
+    "after": "caolan/async::8f7f90342a6571ba1c197d747ebed30c368096d2::lib/internal/iterator.js::23::0",
+    "key": "6426c9b4e41ade3ba7cc6e51d3bd74db2f8e98f3d7702eff6b3ee48714d2dcc9"
+  },
+  {
+    "id": "GHSA-6w63-h3fj-q4vw",
+    "project": "naturalintelligence/fast-xml-parser",
+    "file": "src/xmlparser/DocTypeReader.js",
+    "family": "redos",
+    "before": "naturalintelligence/fast-xml-parser::e7728af371812895f6aacd1a6dd536c0367e5f17::src/xmlparser/DocTypeReader.js::2::0",
+    "after": "naturalintelligence/fast-xml-parser::39b0e050bb909e8499478657f84a3076e39ce76c::src/xmlparser/DocTypeReader.js::2::0",
+    "key": "65d3ca143a460f9e924b8fdf8706f397c22a7cc554ae50970c8edab2da6fffa8"
+  },
+  {
+    "id": "GHSA-h53w-7qw7-vh5c",
+    "project": "snowflakedb/snowflake-connector-nodejs",
+    "file": "lib/connection/result/column.js",
+    "family": "command-injection",
+    "before": "snowflakedb/snowflake-connector-nodejs::ca2f5e6e49caeafb1f882ab873c3dbab5dde67dc::lib/connection/result/column.js::466::0",
+    "after": "snowflakedb/snowflake-connector-nodejs::0c9622ae12cd7d627df404b73a783b4a5f60728a::lib/connection/result/column.js::467::0",
+    "key": "698c86183ab68fc2817975d77a7684b9c54d1ff426edb0d413a59293eb4084f5"
+  },
+  {
+    "id": "GHSA-34q8-jcq6-mc37",
+    "project": "leeoniya/uplot",
+    "file": "src/utils.js",
+    "family": "prototype-pollution",
+    "before": "leeoniya/uplot::b0fd072ea34b845be434841e42bf795ab840e210::src/utils.js::416::7",
+    "after": "leeoniya/uplot::5756e3e9b91270b303157e14bd0174311047d983::src/utils.js::420::7",
+    "key": "6a00b5242b1bd084331caeca3edd6f900b1862a22bc95d028c29cad5ab72603e"
+  },
+  {
+    "id": "GHSA-rmvr-2pp2-xj38",
+    "project": "octokit/request.js",
+    "file": "src/fetch-wrapper.ts",
+    "family": "redos",
+    "before": "octokit/request.js::a0e96b3e417e6fd5053dbf9c7a270c71fa8cdb62::src/fetch-wrapper.ts::8::15",
+    "after": "octokit/request.js::34ff07ee86fc5c20865982d77391bc910ef19c68::src/fetch-wrapper.ts::8::15",
+    "key": "6a0e5a218500dca357857034de208e696f3d41139f6bfbdb900222b80e6e79ff"
+  },
+  {
+    "id": "GHSA-67mm-m3wx-j7fr",
+    "project": "domharrington/node-gitlog",
+    "file": "src/index.ts",
+    "family": "command-injection",
+    "before": "domharrington/node-gitlog::256a9617fcaa04bba7652ef2a20bc0aa6cc5dbe1::src/index.ts::292::0",
+    "after": "domharrington/node-gitlog::ba1bdee27e99a61f3f23a55158b8fda2e42edcd4::src/index.ts::296::0",
+    "key": "6abb6c053723f23628a3a2dafa36c5560fda7413247df9e12885e257d3852064"
+  },
+  {
+    "id": "GHSA-fhv8-fx5f-7fxf",
+    "project": "ecomfe/zrender",
+    "file": "src/core/util.ts",
+    "family": "prototype-pollution",
+    "before": "ecomfe/zrender::bb2ffb1548c3c73a4553bdcbbe8eccee3081d989::src/core/util.ts::74::7",
+    "after": "ecomfe/zrender::4485727e3005ac93b75615fe23d5346e5fd2231c::src/core/util.ts::77::7",
+    "key": "6b2fc893d7e099f809712cd953c2970585c07ba51346b37cf6eccd4f2888380b"
+  },
+  {
+    "id": "GHSA-cmch-296j-wfvw",
+    "project": "iobroker/iobroker.js-controller",
+    "file": "lib/objects/objectsUtils.js",
+    "family": "path-traversal",
+    "before": "iobroker/iobroker.js-controller::fbdbfbdb766490db65cde0b0ca5dd46221c5a912::lib/objects/objectsUtils.js::466::0",
+    "after": "iobroker/iobroker.js-controller::f6e292c6750a491a5000d0f851b2fede4f9e2fda::lib/objects/objectsUtils.js::466::0",
+    "key": "6b9f7c68b364a4203006fdfefbce0176761e3c8ab2498e9f6dbbe29649a5ec2e"
+  },
+  {
+    "id": "GHSA-9pw5-wx67-q964",
+    "project": "sequa-ai/sequa-mcp",
+    "file": "src/helpers/node-oauth-client-provider.ts",
+    "family": "command-injection",
+    "before": "sequa-ai/sequa-mcp::aa343a5013d274c88eca48be703531ea8d621195::src/helpers/node-oauth-client-provider.ts::36::2",
+    "after": "sequa-ai/sequa-mcp::e569815854166db5f71c2e722408f8957fb9e804::src/helpers/node-oauth-client-provider.ts::36::2",
+    "key": "6ca9fc9c13e4f9894635dcbda548109f2bbcccaf1cd0355e0a50d8db2b3ac4c0"
+  },
+  {
+    "id": "GHSA-2qgm-m29m-cj2h",
+    "project": "louislam/uptime-kuma",
+    "file": "server/monitor-types/real-browser-monitor-type.js",
+    "family": "path-traversal",
+    "before": "louislam/uptime-kuma::32dc76a08515c3730ddaa11153004225f8d7e53b::server/monitor-types/real-browser-monitor-type.js::192::2",
+    "after": "louislam/uptime-kuma::6cfae01a0d3727c517afe512fc8fec1d99acf875::server/monitor-types/real-browser-monitor-type.js::192::2",
+    "key": "6cd2dcc21b92fdd8aa39274f7c472a54da1aff603d3cbeb2743b518402b9480f"
+  },
+  {
+    "id": "GHSA-g4hj-r7r3-9rwv",
+    "project": "juanfran/gulp-scss-lint",
+    "file": "src/command.js",
+    "family": "command-injection",
+    "before": "juanfran/gulp-scss-lint::e74f2bc98d5dd3d6b84fe48bdc3a4fee33e90e1d::src/command.js::44::0",
+    "after": "juanfran/gulp-scss-lint::b309fbfe9ed91e64067531c9e860f55e69c22131::src/command.js::44::0",
+    "key": "6ce6b915186429748dc02ec6297bd0462f05c70bf18e4cab8e6807d790060f98"
+  },
+  {
+    "id": "GHSA-p3hc-fv2j-rp68",
+    "project": "nolimits4web/swiper",
+    "file": "src/utils/utils.js",
+    "family": "prototype-pollution",
+    "before": "nolimits4web/swiper::3aad554cb4411d4d810355d701b73480f352fe71::src/utils/utils.js::90::0",
+    "after": "nolimits4web/swiper::9dad2739b7474f383474773d5ab898a0c29ac178::src/utils/utils.js::90::0",
+    "key": "6fb324fb2e467a14d630d098a04f2742d6dbcda0232c7000b3678b38cbebc81a"
+  },
+  {
+    "id": "GHSA-hc5w-c9f8-9cc4",
+    "project": "langchain-ai/langchainjs",
+    "file": "langchain/src/storage/file_system.ts",
+    "family": "path-traversal",
+    "before": "langchain-ai/langchainjs::08092cdd6c2e8a443acf55e650ca0e8a185b02a9::langchain/src/storage/file_system.ts::79::2",
+    "after": "langchain-ai/langchainjs::a0fad77d6b569e5872bd4a9d33be0c0785e538a9::langchain/src/storage/file_system.ts::90::2",
+    "key": "70af4f421bfd809263a84af43f457dea448d55a6310859372fdbaa6bd41edef5"
+  },
+  {
+    "id": "GHSA-399j-vxmf-hjvr",
+    "project": "react-native-community/cli",
+    "file": "packages/cli-server-api/src/openURLMiddleware.ts",
+    "family": "command-injection",
+    "before": "react-native-community/cli::02622969fb8efca3fb2a2bb17ace100ddcad68d4::packages/cli-server-api/src/openURLMiddleware.ts::17::0",
+    "after": "react-native-community/cli::15089907d1f1301b22c72d7f68846a2ef20df547::packages/cli-server-api/src/openURLMiddleware.ts::17::0",
+    "key": "7265478477a1afd9da18f1ee0bf8795540b40fe8bd6ef816d18e353a3677962e"
+  },
+  {
+    "id": "GHSA-c2qf-rxjj-qqgw",
+    "project": "npm/node-semver",
+    "file": "semver.js",
+    "family": "redos",
+    "before": "npm/node-semver::deb5ad51bf58868fa243c1683775305fe9e0e365::semver.js::847::0",
+    "after": "npm/node-semver::2f8fd41487acf380194579ecb6f8b1bbfe116be0::semver.js::889::0",
+    "key": "7357f05926c6dd66b69732d28f4c17228195c365e1249401869c754d85304e4c"
+  },
+  {
+    "id": "GHSA-rjq5-w47x-x359",
+    "project": "honojs/node-server",
+    "file": "src/request.ts",
+    "family": "path-traversal",
+    "before": "honojs/node-server::8cea466fd05e6d2e99c28011fc0e2c2d3f3397c9::src/request.ts::43::2",
+    "after": "honojs/node-server::dd9b9a9b23e3896403c90a740e7f1f0892feb402::src/request.ts::44::2",
+    "key": "73bfa39de3074e688a30685ac9bf7f38157a201bea7be61d295fe22ede0afb35"
+  },
+  {
+    "id": "GHSA-2gqw-q9r9-7f79",
+    "project": "eugeneware/changeset",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "eugeneware/changeset::a2bc9f80b7d7551e11c6212419d658c2d4beb15b::index.js::52::0",
+    "after": "eugeneware/changeset::9e588844edbb9993b32e7366cc799262b4447f99::index.js::52::0",
+    "key": "7445d0e477a5ef35b2a51ccc4fb72acecba3ff63da81136ae502548c7132c759"
+  },
+  {
+    "id": "GHSA-7f53-fmmv-mfjv",
+    "project": "facebook/react-native",
+    "file": "Libraries/Blob/URL.js",
+    "family": "redos",
+    "before": "facebook/react-native::166a5ddf88aca0d0235e48c624681eec095e9ef8::Libraries/Blob/URL.js::105::0",
+    "after": "facebook/react-native::ca09ae82715e33c9ac77b3fa55495cf84ba891c7::Libraries/Blob/URL.js::105::0",
+    "key": "747654868f780c06bd8474fa43fb96408d780fdb87a61d99b050105738bdc7e5"
+  },
+  {
+    "id": "GHSA-4rch-2fh8-94vw",
+    "project": "sidorares/node-mysql2",
+    "file": "lib/parsers/text_parser.js",
+    "family": "code-injection",
+    "before": "sidorares/node-mysql2::2efd6ab397a1af0ae2b198c6761473ccfbcd8da5::lib/parsers/text_parser.js::14::0",
+    "after": "sidorares/node-mysql2::7d4b098c7e29d5a6cb9eac2633bfcc2f0f1db713::lib/parsers/text_parser.js::14::0",
+    "key": "749a41170ae28ddbac63d42324201e451e3302fff6123c87612faa9fb07f9751"
+  },
+  {
+    "id": "GHSA-jxg6-fhwc-9v9c",
+    "project": "jefferyhus/es6-crawler-detect",
+    "file": "src/index.js",
+    "family": "redos",
+    "before": "jefferyhus/es6-crawler-detect::91adf5234f4cff89291a85023eded7032f79867f::src/index.js::6::2",
+    "after": "jefferyhus/es6-crawler-detect::33acc7d201ef42a053edba43c49de6a85a7cba4c::src/index.js::7::2",
+    "key": "74f0081a6d9f7a67367c49bc53c121bcf14634f8765e75849940321a19e85c7e"
+  },
+  {
+    "id": "GHSA-h42j-mrmp-9369",
+    "project": "jpeer264/node-git-commit-info",
+    "file": "index.ts",
+    "family": "command-injection",
+    "before": "jpeer264/node-git-commit-info::8b456acbc919e98a9f04b399c1581bbf213d83bd::index.ts::24::22",
+    "after": "jpeer264/node-git-commit-info::f7c491ede51f886a988af9b266797cb24591d18c::index.ts::25::22",
+    "key": "7518620bd1ae0bf74ac5b55e3a5b7021f2f2a56be36c66471111f07eda92e41b"
+  },
+  {
+    "id": "GHSA-wwg2-2crq-6grr",
+    "project": "strikeentco/set",
+    "file": "main.js",
+    "family": "prototype-pollution",
+    "before": "strikeentco/set::2e246ec3f4515b63bcb5984a99ad5dd57052ac37::main.js::4::12",
+    "after": "strikeentco/set::102cc6b2e1d1e0c928ced87e75df759d5541ff60::main.js::7::12",
+    "key": "75a4bff747f4bf2c9a653c4674483fb8a9592fbee3dc29874a9e3f8c2f6c371a"
+  },
+  {
+    "id": "GHSA-j3v9-6gc7-vf5f",
+    "project": "meteor/meteor",
+    "file": "packages/ddp-server/livedata_server.js",
+    "family": "redos",
+    "before": "meteor/meteor::b155192b39168c86965e65e4bf92022a855773f8::packages/ddp-server/livedata_server.js::786::18",
+    "after": "meteor/meteor::f7ea6817b90952baaea9baace2a3b4366fee6a63::packages/ddp-server/livedata_server.js::786::18",
+    "key": "77ce248d86d95271d0df9e76c66f78151e194e100f53a3029740d8d2fa44ab59"
+  },
+  {
+    "id": "GHSA-6956-83fg-5wc5",
+    "project": "ahdinosaur/set-in",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "ahdinosaur/set-in::dfc226d95cce8129de6708661e06e0c2c06f3490::index.js::5::0",
+    "after": "ahdinosaur/set-in::6bad255961d379e4b1f5fbc52ef9dc8420816f24::index.js::5::0",
+    "key": "793774b4763d861e053e4aefb2aea7b6f69710a5b2df361e665967121cbe66ee"
+  },
+  {
+    "id": "GHSA-f6v4-cf5j-vf3w",
+    "project": "lukeed/dset",
+    "file": "src/index.js",
+    "family": "prototype-pollution",
+    "before": "lukeed/dset::48f14a1a4b2985c30663133e4699ddab69a393ac::src/index.js::1::7",
+    "after": "lukeed/dset::16d6154e085bef01e99f01330e5a421a7f098afa::src/index.js::1::7",
+    "key": "7a4db58cb0beaa8dabda67e1e6290bcba3bccc2d0a33e68a1117dadf1af4ad5f"
+  },
+  {
+    "id": "GHSA-3q9x-w53p-jg53",
+    "project": "nodef/heroku-addonpool",
+    "file": "index.js",
+    "family": "command-injection",
+    "before": "nodef/heroku-addonpool::7bd83e1650d8d6e6b8b436c5367c8cd27c4fcb3c::index.js::5::17",
+    "after": "nodef/heroku-addonpool::b1a5b316473ac92d783f3d54ee048d54082da38d::index.js::7::17",
+    "key": "7ae0c057ac290be9e1786234dc0ad47181b32b943759673bba547d924cf99ac4"
+  },
+  {
+    "id": "GHSA-rrc9-gqf8-8rwg",
+    "project": "aws/aws-sdk-js-v3",
+    "file": "packages/shared-ini-file-loader/src/index.ts",
+    "family": "prototype-pollution",
+    "before": "aws/aws-sdk-js-v3::7e7feb162aa0648b28b0e7a31457a7aedcb1465f::packages/shared-ini-file-loader/src/index.ts::39::7",
+    "after": "aws/aws-sdk-js-v3::a209082dff913939672bb069964b33aa4c5409a9::packages/shared-ini-file-loader/src/index.ts::39::37",
+    "key": "7b4b3b4eece82a366ae31d234a80278acf5e4c4c470c89555bcd8ca33ff0d7fa"
+  },
+  {
+    "id": "GHSA-grjp-4jmr-mjcw",
+    "project": "ahmedadelfahim/express-xss-sanitizer",
+    "file": "lib/sanitize.js",
+    "family": "prototype-pollution",
+    "before": "ahmedadelfahim/express-xss-sanitizer::fe0ebce263341f247b2360a8d55b9985b9155234::lib/sanitize.js::5::26",
+    "after": "ahmedadelfahim/express-xss-sanitizer::3bf8aaaf4dbb1c209dcb8d87a82711a54c1ab39a::lib/sanitize.js::5::26",
+    "key": "7dc5a3d42aeeb13e814236b03ec334f1c77b4f1763dfa19dfb34c4d31b3ba373"
+  },
+  {
+    "id": "GHSA-9j49-mfvp-vmhm",
+    "project": "tootallnate/node-degenerator",
+    "file": "src/index.ts",
+    "family": "code-injection",
+    "before": "tootallnate/node-degenerator::ccc3445354135398b6eb1a04c7d27c13b833f2d5::src/index.ts::130::9",
+    "after": "tootallnate/node-degenerator::9d25bb67d957bc2e5425fea7bf7a58b3fc64ff9e::src/index.ts::130::9",
+    "key": "7df7c091d08f3d57e5807e34a562314ec9269c3ec1e892560da1a8d8459be405"
+  },
+  {
+    "id": "GHSA-r9w3-g83q-m6hq",
+    "project": "rebeccastevens/deepmerge-ts",
+    "file": "src/deepmerge.ts",
+    "family": "prototype-pollution",
+    "before": "rebeccastevens/deepmerge-ts::7436788848cf162043f0eec7918027bf9d803004::src/deepmerge.ts::349::0",
+    "after": "rebeccastevens/deepmerge-ts::d637db7e4fb2bfb113cb4bc1c85a125936d7081b::src/deepmerge.ts::349::0",
+    "key": "7eb523bb2121845ca97ed42d06bcc8333fedf965b425b3384e337b13c85fb769"
+  },
+  {
+    "id": "GHSA-rrc9-gqf8-8rwg",
+    "project": "aws/aws-sdk-js",
+    "file": "lib/util.js",
+    "family": "prototype-pollution",
+    "before": "aws/aws-sdk-js::3ccfd94da07234ae87037f55c138392f38b6881d::lib/util.js::217::11",
+    "after": "aws/aws-sdk-js::7d72aff2a941173733fcb6741b104cd83d3bc611::lib/util.js::217::11",
+    "key": "82f11cbd1f19dbf6a01f3ea2ffac87230ecd8fb774599b4c91445602f88bae03"
+  },
+  {
+    "id": "GHSA-rj5f-7c8x-gjg4",
+    "project": "yola/promisehelpers",
+    "file": "src/index.js",
+    "family": "prototype-pollution",
+    "before": "yola/promisehelpers::6e42c7bfe7b83a52facebfdb790a730ee98edf55::src/index.js::7::21",
+    "after": "yola/promisehelpers::efa93e66ebe0d9d347e8987f076bfb3a3f12190e::src/index.js::7::21",
+    "key": "844406d230eb95e1ec777caf51e8d42abd313398aa6e0642909974ea5e78e55d"
+  },
+  {
+    "id": "GHSA-hc5w-c9f8-9cc4",
+    "project": "langchain-ai/langchainjs",
+    "file": "langchain/src/storage/file_system.ts",
+    "family": "path-traversal",
+    "before": "langchain-ai/langchainjs::08092cdd6c2e8a443acf55e650ca0e8a185b02a9::langchain/src/storage/file_system.ts::45::2",
+    "after": "langchain-ai/langchainjs::a0fad77d6b569e5872bd4a9d33be0c0785e538a9::langchain/src/storage/file_system.ts::50::2",
+    "key": "8552c7c5728ae20cfff77270b70b954f1fd71754d6734a8abb977ab69d135a38"
+  },
+  {
+    "id": "GHSA-w9mr-4mfr-499f",
+    "project": "vercel/ms",
+    "file": "index.js",
+    "family": "redos",
+    "before": "vercel/ms::b83b36d7266fb1bd779fd19a2f98bab17a04d999::index.js::44::0",
+    "after": "vercel/ms::caae2988ba2a37765d055c4eee63d383320ee662::index.js::44::0",
+    "key": "85bda8e3afa8608c0475cdad040af9f2fc045ecef9f9093bd65b680941522ede"
+  },
+  {
+    "id": "GHSA-pjmx-9xr3-82qr",
+    "project": "3rd-eden/useragent",
+    "file": "index.js",
+    "family": "redos",
+    "before": "3rd-eden/useragent::50be8cbd7e3b9cbfeaab041de726b5438d07672e::index.js::406::0",
+    "after": "3rd-eden/useragent::b18cf7c2a13c994ea8d6d0d132feef4eb8193c36::index.js::406::0",
+    "key": "85ec9b7c5f44becc3152addb28ce4001150f196c722b0b2b2643cc2b31545ecf"
+  },
+  {
+    "id": "GHSA-gwg9-rgvj-4h5j",
+    "project": "expressjs/morgan",
+    "file": "index.js",
+    "family": "code-injection",
+    "before": "expressjs/morgan::eb1968ac69a3d1ad98bacd06b738e9125630c3d3::index.js::375::0",
+    "after": "expressjs/morgan::e329663836809de4be557b200a5b983ab8b4e6c2::index.js::375::0",
+    "key": "86123a3c4d67c2fb98fc0ecb704c2c7cbcdccf6af7d9c9a6ac86ace5f33361bd"
+  },
+  {
+    "id": "GHSA-4jj4-m52p-8rx3",
+    "project": "react-atomic/react-atomic-organism",
+    "file": "packages/lib/set-object-value/src/index.js",
+    "family": "prototype-pollution",
+    "before": "react-atomic/react-atomic-organism::fc3fcb1b6581ae8d9ab115cf39c3e98affdaf434::packages/lib/set-object-value/src/index.js::1::21",
+    "after": "react-atomic/react-atomic-organism::c8ec63388f7785078cb27275b56ed955ffd3db6c::packages/lib/set-object-value/src/index.js::3::21",
+    "key": "866799b9e47175b18a4fa40788a9ef09139c2e1a73065ec67bafc4578f5206ef"
+  },
+  {
+    "id": "GHSA-vpgw-ffh3-648h",
+    "project": "alvarotrigo/fullpage.js",
+    "file": "src/js/fullpage.js",
+    "family": "prototype-pollution",
+    "before": "alvarotrigo/fullpage.js::9ece753a75f956d553befae8d5ba3921c4256775::src/js/fullpage.js::58::0",
+    "after": "alvarotrigo/fullpage.js::bf62492a22e5d296e63c3ed918a42fc5645a0d48::src/js/fullpage.js::58::0",
+    "key": "86e14bf12c311aa1f1dbcdf83f8083d81cefd209d78b52b1158a1a514fddd8ef"
+  },
+  {
+    "id": "GHSA-94p5-r7cc-3rpr",
+    "project": "cabraviva/path-sanitizer",
+    "file": "lib/index.ts",
+    "family": "path-traversal",
+    "before": "cabraviva/path-sanitizer::b37caa71af1d43720f1598454d9c72dd0e259ad1::lib/index.ts::55::15",
+    "after": "cabraviva/path-sanitizer::b6d2319eac910dffdfacc8460f5b5cc5a1518ead::lib/index.ts::55::15",
+    "key": "87b4e4528eebf87090b1b336b0871e5d77c818d130e7a652f6574021805d0a14"
+  },
+  {
+    "id": "GHSA-g4cf-pp4x-hqgw",
+    "project": "haxtheweb/haxcms-nodejs",
+    "file": "src/routes/connectionSettings.js",
+    "family": "command-injection",
+    "before": "haxtheweb/haxcms-nodejs::b970f827d57db97c25784764be8a66096fdc05c6::src/routes/connectionSettings.js::16::0",
+    "after": "haxtheweb/haxcms-nodejs::5131fea6b6be611db76a618f89bd2e164752e9b3::src/routes/connectionSettings.js::16::0",
+    "key": "8a7f1950ef5f0cf3be7c96da13815c3d3163a7e0b6eb362aebeb688f09dd8289"
+  },
+  {
+    "id": "GHSA-c6f8-8r25-c4gc",
+    "project": "gatsbyjs/gatsby",
+    "file": "packages/gatsby/src/utils/start-server.ts",
+    "family": "path-traversal",
+    "before": "gatsbyjs/gatsby::8889bfe5271985d19c956dff7f567be86ef2f3df::packages/gatsby/src/utils/start-server.ts::63::7",
+    "after": "gatsbyjs/gatsby::fc22f4ba3ad7ca5fb3592f38f4f0ca8ae60b4bf7::packages/gatsby/src/utils/start-server.ts::64::7",
+    "key": "8c9a099d2e914170570c429ad906b93090b58ba183e4cb26f5c98cc0eb5d129d"
+  },
+  {
+    "id": "GHSA-9534-h433-2rjf",
+    "project": "xcritical-software/utilitify",
+    "file": "src/utils/mergeDeep.ts",
+    "family": "prototype-pollution",
+    "before": "xcritical-software/utilitify::882386748079e521486ee1fa209d4ee08cd6d3cc::src/utils/mergeDeep.ts::6::14",
+    "after": "xcritical-software/utilitify::88d6e27009823338bf319ffb768fe6b08e8ad2d1::src/utils/mergeDeep.ts::8::14",
+    "key": "8cbf45eb0a517c6418c57892362846fdc1c6e8e58d0565165fd19233cb7902f5"
+  },
+  {
+    "id": "GHSA-jqfw-vq24-v9c3",
+    "project": "vitejs/vite",
+    "file": "packages/vite/src/node/preview.ts",
+    "family": "path-traversal",
+    "before": "vitejs/vite::a0a835f80ef7e39c5799a8486b4790d7ae07515e::packages/vite/src/node/preview.ts::102::7",
+    "after": "vitejs/vite::482000f57f56fe6ff2e905305100cfe03043ddea::packages/vite/src/node/preview.ts::103::7",
+    "key": "8d9ed61a245ce633325b304e21c4d3c6a63d4f9893d2d3f7bd580786ea32f90f"
+  },
+  {
+    "id": "GHSA-cxm3-284p-qc4v",
+    "project": "monsterkodi/sds",
+    "file": "js/set.js",
+    "family": "prototype-pollution",
+    "before": "monsterkodi/sds::24fbf50bf140f5d05a903b25907d18000688b345::js/set.js::12::6",
+    "after": "monsterkodi/sds::a228f025fd1be033088b7abbc0f77118d573f216::js/set.js::13::6",
+    "key": "8e19d5c29429a29a1183e0b3d8ac9adfc70bf514bd53ea38a8e5c7451397d94f"
+  },
+  {
+    "id": "GHSA-pp75-xfpw-37g9",
+    "project": "grpc/grpc-node",
+    "file": "packages/grpc-js/src/make-client.ts",
+    "family": "prototype-pollution",
+    "before": "grpc/grpc-node::576b07af454065a7ece1e6f5fe79103531f08874::packages/grpc-js/src/make-client.ts::173::7",
+    "after": "grpc/grpc-node::967eeb5443891fba1230438d85d649bc9219b66e::packages/grpc-js/src/make-client.ts::176::7",
+    "key": "8f6a196b3cafb3598496ed7482b7d7927137cf9af99331fa4b7b83f8cca1da39"
+  },
+  {
+    "id": "GHSA-9f2h-7v79-mxw3",
+    "project": "parse-community/parse-sdk-js",
+    "file": "src/encode.ts",
+    "family": "prototype-pollution",
+    "before": "parse-community/parse-sdk-js::9e7c1bad472b1ed2463cbac567b8ec752ae5b4c9::src/encode.ts::8::0",
+    "after": "parse-community/parse-sdk-js::00973987f361368659c0c4dbf669f3897520b132::src/encode.ts::9::0",
+    "key": "919702fccf35e502151b839cb673d6c4a08ba8e5b6dd70fc05fe19af1e1bdbe1"
+  },
+  {
+    "id": "GHSA-77qv-gh6f-pgh4",
+    "project": "erelsgl/limdu",
+    "file": "classifiers/svm/SvmLinear.js",
+    "family": "command-injection",
+    "before": "erelsgl/limdu::92c045d30de99fd490627d0c4b441d532b0e4a83::classifiers/svm/SvmLinear.js::65::14",
+    "after": "erelsgl/limdu::03475a6a6bb253de6fad8f7f39cfb3504f11438d::classifiers/svm/SvmLinear.js::63::14",
+    "key": "92d5c990ef2904baefce15b6308a6136f88868c53272400effc4b9a54d59eaf8"
+  },
+  {
+    "id": "GHSA-6f9p-g466-f8v8",
+    "project": "kucherenko/blamer",
+    "file": "src/vcs/git.ts",
+    "family": "command-injection",
+    "before": "kucherenko/blamer::530d2152bb96a6ac240f47f78d9dccd2e84487b9::src/vcs/git.ts::16::7",
+    "after": "kucherenko/blamer::0965877f115753371a2570f10a63c455d2b2cde3::src/vcs/git.ts::17::7",
+    "key": "94bcb836508104b8c98a9ff603f3b1cc23897343f0e630ac157bed71267a2fff"
+  },
+  {
+    "id": "GHSA-5c8j-xr24-2665",
+    "project": "tojocky/node-printer",
+    "file": "lib/printer.js",
+    "family": "command-injection",
+    "before": "tojocky/node-printer::7987544670c37fdef659f8ee9e5db20fae118705::lib/printer.js::34::0",
+    "after": "tojocky/node-printer::e001e38738c17219a1d9dd8c31f7d82b9c0013c7::lib/printer.js::34::0",
+    "key": "9608ebaaa11a9b9ba4a6f93e6c2267eaea781ed316bb6c55c9998748671bdd4a"
+  },
+  {
+    "id": "GHSA-5875-m6jq-vf78",
+    "project": "microsoft/workspace-tools",
+    "file": "src/git.ts",
+    "family": "command-injection",
+    "before": "microsoft/workspace-tools::24040a5bfa7a20e577b915eef9e1da14a78953e4::src/git.ts::128::7",
+    "after": "microsoft/workspace-tools::9bc7e65ce497f87e1f363fd47b8f802f3d3cd978::src/git.ts::128::7",
+    "key": "9786c9786548032ea9f46865cb2bbe44bb9ab970d900ececfb31877905e53560"
+  },
+  {
+    "id": "GHSA-p6jh-p7q8-pcrg",
+    "project": "nodee-apps/utils",
+    "file": "lib/object.js",
+    "family": "prototype-pollution",
+    "before": "nodee-apps/utils::76f514ab391468acede450f1354f7663644fe3c1::lib/object.js::234::0",
+    "after": "nodee-apps/utils::52460d936c52f03c9907bc99ac5e890970cef83c::lib/object.js::234::0",
+    "key": "9879548ee1e01b422e415007035df9d9fdbfecce3f9cc038c03cc258d0f7a34f"
+  },
+  {
+    "id": "GHSA-7q7g-4xm8-89cq",
+    "project": "eslint/rewrite",
+    "file": "packages/plugin-kit/src/config-comment-parser.js",
+    "family": "redos",
+    "before": "eslint/rewrite::e73b1dc40fef68819969fdbe9060a47dcc4cae1b::packages/plugin-kit/src/config-comment-parser.js::98::2",
+    "after": "eslint/rewrite::071be842f0bd58de4863cdf2ab86d60f49912abf::packages/plugin-kit/src/config-comment-parser.js::98::2",
+    "key": "988f3956dc7bc692ee54f1f0fdf3654007d145cd81efefa44d4f5fcfeca5aadf"
+  },
+  {
+    "id": "GHSA-fj59-f6c3-3vw4",
+    "project": "sebhildebrandt/systeminformation",
+    "file": "lib/util.js",
+    "family": "command-injection",
+    "before": "sebhildebrandt/systeminformation::147550532ab11cac4b609844a519a1d945f5c103::lib/util.js::510::0",
+    "after": "sebhildebrandt/systeminformation::bad372e654cdd549e7d786acbba0035ded54c607::lib/util.js::510::0",
+    "key": "9941cdca9b43a67e8e96a8bcb10e2f1857a5d5110d0503955118d66935eca279"
+  },
+  {
+    "id": "GHSA-gm8g-xhh8-rmwr",
+    "project": "mrodrig/doc-path",
+    "file": "src/path.js",
+    "family": "prototype-pollution",
+    "before": "mrodrig/doc-path::61b83a3409fa85c4fd601d8258141915df3dc7fc::src/path.js::32::0",
+    "after": "mrodrig/doc-path::3e2bb168cf303bffcd7fae5f8d05e5300c1541c7::src/path.js::32::0",
+    "key": "9aca326e126579e0351036b30592cfc4a99d57472a9ccd5fc6e29de11648d69b"
+  },
+  {
+    "id": "GHSA-hp68-xhvj-x6j6",
+    "project": "yhatt/jsx-slack",
+    "file": "src/mrkdwn/escape.ts",
+    "family": "redos",
+    "before": "yhatt/jsx-slack::c3722705c8aadf544f922a974883578aa27dbea3::src/mrkdwn/escape.ts::9::14",
+    "after": "yhatt/jsx-slack::46bc88391d89d5fda4ce689e18ca080bcdd29ecc::src/mrkdwn/escape.ts::9::14",
+    "key": "9af4b7a4bbc7422ddd2c4a57faeca9e7d0d8947ecb6382ae8b64173f27ce2842"
+  },
+  {
+    "id": "GHSA-3269-x4pw-vffg",
+    "project": "iximiuz/node-diskusage-ng",
+    "file": "lib/posix.js",
+    "family": "command-injection",
+    "before": "iximiuz/node-diskusage-ng::53c505506553c83861d1bd67823d6a382d3a5a43::lib/posix.js::6::0",
+    "after": "iximiuz/node-diskusage-ng::48e7e093486b528f0c81ec699573e0e4a431b8d3::lib/posix.js::6::0",
+    "key": "9d4691c8a3aedf945c6ddddc6124a92c09ba2270e08ed05e6c191dbe7c6d2955"
+  },
+  {
+    "id": "GHSA-jqfw-vq24-v9c3",
+    "project": "vitejs/vite",
+    "file": "packages/vite/src/node/preview.ts",
+    "family": "path-traversal",
+    "before": "vitejs/vite::bdde0f9e5077ca1a21a04eefc30abad055047226::packages/vite/src/node/preview.ts::106::7",
+    "after": "vitejs/vite::6f01ff4fe072bcfcd4e2a84811772b818cd51fe6::packages/vite/src/node/preview.ts::107::7",
+    "key": "9e525a5f5162fcc5ea21dc60a9b383990fb40953bdea8a6efe258c23a6c27d22"
+  },
+  {
+    "id": "GHSA-8hfj-j24r-96c4",
+    "project": "moment/moment",
+    "file": "src/lib/locale/locales.js",
+    "family": "path-traversal",
+    "before": "moment/moment::f2a813afcfd0dd6e63812ea74c46ecc627f6a6a6::src/lib/locale/locales.js::61::0",
+    "after": "moment/moment::4211bfc8f15746be4019bba557e29a7ba83d54c5::src/lib/locale/locales.js::66::0",
+    "key": "9ea66e7cd9f5841a2f0c878bbe5baf2e4b2d64d1428dcfcd91a3ec9c397aaed8"
+  },
+  {
+    "id": "GHSA-5gc4-cx9x-9c43",
+    "project": "metarhia/metacalc",
+    "file": "lib/sheet.js",
+    "family": "code-injection",
+    "before": "metarhia/metacalc::2dd5efe8476115a76848857a40e0f2017d9cebc6::lib/sheet.js::5::17",
+    "after": "metarhia/metacalc::625c23d63eabfa16fc815f5832b147b08d2144bd::lib/sheet.js::17::17",
+    "key": "9ed98f3ce39b7885f7ea62350e8d9310cfbda3bd28a97b830e562b4f15d20e33"
+  },
+  {
+    "id": "GHSA-2877-693q-pj33",
+    "project": "genieacs/genieacs",
+    "file": "lib/ping.ts",
+    "family": "command-injection",
+    "before": "genieacs/genieacs::2ac536bf8f2dd03c24b2eff35b69578b4efae94e::lib/ping.ts::33::7",
+    "after": "genieacs/genieacs::7f295beeecc1c1f14308a93c82413bb334045af6::lib/ping.ts::43::7",
+    "key": "a0496994ab9d486844c51ac703f662fc18d88ff7a22942ff359cdcf11101d4ec"
+  },
+  {
+    "id": "GHSA-4q6p-r6v2-jvc5",
+    "project": "chaijs/get-func-name",
+    "file": "index.js",
+    "family": "redos",
+    "before": "chaijs/get-func-name::1436af2a0927bf790b70e246fcb2a7ff2159be02::index.js::16::0",
+    "after": "chaijs/get-func-name::f934b228b5e2cb94d6c8576d3aac05493f667c69::index.js::17::0",
+    "key": "a10284b70ee21eb0086e35eca519229378a33ebe86be0bf9c5397c7bbf91e9e8"
+  },
+  {
+    "id": "GHSA-4x6g-3cmx-w76r",
+    "project": "snyk/snyk-mvn-plugin",
+    "file": "lib/sub-process.ts",
+    "family": "command-injection",
+    "before": "snyk/snyk-mvn-plugin::13c6f33a60653ec7f27534b30985bd9940a1be3d::lib/sub-process.ts::4::7",
+    "after": "snyk/snyk-mvn-plugin::02cda9ba1ea36b00ead3f6ec2de0f97397ebec50::lib/sub-process.ts::5::7",
+    "key": "a1a10a4ba4b234d90f160762ac0d314f307fccc8c80785a8f0a574134f2ea5d8"
+  },
+  {
+    "id": "GHSA-f8q6-p94x-37v3",
+    "project": "isaacs/minimatch",
+    "file": "minimatch.js",
+    "family": "redos",
+    "before": "isaacs/minimatch::bafa295617d984c5863b13a33b2bb601c67e4a8b::minimatch.js::92::0",
+    "after": "isaacs/minimatch::a8763f4388e51956be62dc6025cec1126beeb5e6::minimatch.js::120::0",
+    "key": "a1f09218c0bff808e292e969e829840f5e1bd134f0d7a113823000e343c475f9"
+  },
+  {
+    "id": "GHSA-qgfr-5hqp-vrw9",
+    "project": "kevva/decompress",
+    "file": "index.js",
+    "family": "path-traversal",
+    "before": "kevva/decompress::74a462a139cc2561b6695e696266c8dc31562d3d::index.js::22::20",
+    "after": "kevva/decompress::967146e70f48be32ed1a69daa3941d681944d513::index.js::56::20",
+    "key": "a21ea141523b5a42aa51a204e5f86d081dfb4ec148725808bc203a057da3fda5"
+  },
+  {
+    "id": "GHSA-j7cg-h9v9-6vqp",
+    "project": "irrelon/irrelon-path",
+    "file": "src/Path.js",
+    "family": "prototype-pollution",
+    "before": "irrelon/irrelon-path::bfbaddfbefd676a1afb8e5d71b78db28ed050873::src/Path.js::436::14",
+    "after": "irrelon/irrelon-path::8a126b160c1a854ae511659c111413ad9910ebe3::src/Path.js::443::14",
+    "key": "a58fabcffb818c9c90125003204aa8336fff201ff7a7c457cde137cc26e0a2db"
+  },
+  {
+    "id": "GHSA-9g9w-hmvj-5h57",
+    "project": "jonschlinkert/merge-deep",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "jonschlinkert/merge-deep::7be7e50163dc4ef467ace5371186a77028a66cc9::index.js::31::0",
+    "after": "jonschlinkert/merge-deep::2c33634da7129a5aefcc262d2fec2e72224404e5::index.js::31::0",
+    "key": "a601a4a067f2ea5854fc654d9deee57369a97394bfaa5fc354c77ca9810f87ba"
+  },
+  {
+    "id": "GHSA-39q4-p535-c852",
+    "project": "locutusjs/locutus",
+    "file": "src/php/net-gopher/gopher_parsedir.js",
+    "family": "redos",
+    "before": "locutusjs/locutus::243b723896c3c82f5496b6008f9aa1be52741899::src/php/net-gopher/gopher_parsedir.js::1::17",
+    "after": "locutusjs/locutus::eb863321990e7e5514aa14f68b8d9978ece9e65e::src/php/net-gopher/gopher_parsedir.js::1::17",
+    "key": "a6e69825b2abcee9d96f0638085162cedbd0fce160b83c624336a14fb51b9bc3"
+  },
+  {
+    "id": "GHSA-jv35-xqg7-f92r",
+    "project": "doowb/set-getter",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "doowb/set-getter::dc2569055e545ab68e40f67c7d3140f8735575e9::index.js::41::0",
+    "after": "doowb/set-getter::66eb3f0d4686a4a8c7c3d6f7ecd8e570b580edc4::index.js::45::0",
+    "key": "a7e00816db72eeeb3bc390ccbcca289fca4e119ca15598ceb736f35067199088"
+  },
+  {
+    "id": "GHSA-vh25-5764-9wcr",
+    "project": "conventional-changelog/conventional-changelog",
+    "file": "packages/git-client/src/GitClient.ts",
+    "family": "command-injection",
+    "before": "conventional-changelog/conventional-changelog::373d330c76c54de7b6214a27e5b1577b243ed029::packages/git-client/src/GitClient.ts::34::2",
+    "after": "conventional-changelog/conventional-changelog::d95c9ffac05af58228bd89fa0ba37ad65741c6a2::packages/git-client/src/GitClient.ts::34::2",
+    "key": "a80d5efd6c9531c7352ee3152095295ffaea6cb20e6d58886f2c6759c4c4c932"
+  },
+  {
+    "id": "GHSA-vx5c-87qx-cv6c",
+    "project": "josdejong/mathjs",
+    "file": "lib/expression/parse.js",
+    "family": "code-injection",
+    "before": "josdejong/mathjs::4a9378789a50cd2b1f53803f3eb2a82fbc1c9ee4::lib/expression/parse.js::6::0",
+    "after": "josdejong/mathjs::8d2d48d81b3c233fb64eb2ec1d7a9e1cf6a55a90::lib/expression/parse.js::6::0",
+    "key": "a8800b5f3b2918c3456f5f9392dc092d1c404bf15437cf39c19c5be2e2d20c27"
+  },
+  {
+    "id": "GHSA-92v9-xh2q-fq9f",
+    "project": "tony-tsx/cookiex-deep",
+    "file": "src/assigner.ts",
+    "family": "prototype-pollution",
+    "before": "tony-tsx/cookiex-deep::ed91f5d004e8a1e3f269bb48c3b2ac294f8580ef::src/assigner.ts::3::17",
+    "after": "tony-tsx/cookiex-deep::b5bea2b7f34a5fa9abb4446cbd038ecdbcd09c88::src/assigner.ts::3::17",
+    "key": "a8e5dd539de165cb52040c3d276c2429a3901a48bc2b4ff931901e3a9a33e07d"
+  },
+  {
+    "id": "GHSA-wf7x-fh6w-34r6",
+    "project": "tryghost/ghost",
+    "file": "ghost/core/core/frontend/web/middleware/static-theme.js",
+    "family": "path-traversal",
+    "before": "tryghost/ghost::c99016fd2fca58eaacbebb9dca6c974aabaa67f6::ghost/core/core/frontend/web/middleware/static-theme.js::17::0",
+    "after": "tryghost/ghost::378dd913aa8d0fd0da29b0ffced8884579598b0f::ghost/core/core/frontend/web/middleware/static-theme.js::40::0",
+    "key": "a9761567b8bbe4be556fccd935b1e30301853e0a1251315c392c444a35022d58"
+  },
+  {
+    "id": "GHSA-mmhx-hmjr-r674",
+    "project": "cure53/dompurify",
+    "file": "src/purify.js",
+    "family": "prototype-pollution",
+    "before": "cure53/dompurify::8df72f1020c62e298db0b01773c1722bd0fb9b7c::src/purify.js::87::0",
+    "after": "cure53/dompurify::1e520262bf4c66b5efda49e2316d6d1246ca7b21::src/purify.js::88::0",
+    "key": "aa2a36e2372066092fd269e67a8f0ee540b9095416e64cbcf96ed7f7876e888f"
+  },
+  {
+    "id": "GHSA-2fc9-xpp8-2g9h",
+    "project": "backstage/backstage",
+    "file": "packages/backend-common/src/paths.ts",
+    "family": "path-traversal",
+    "before": "backstage/backstage::742243032fc1f733bbb8726c0d4e9989106f8bc1::packages/backend-common/src/paths.ts::59::7",
+    "after": "backstage/backstage::1ad2b1b61ebb430051f7d804b0cc7ebfe7922b6f::packages/backend-common/src/paths.ts::59::7",
+    "key": "ab0a35c0bf80888298f74be9304920e6f361d4e1f347f0804874aa723db3719c"
+  },
+  {
+    "id": "GHSA-62g9-6hw5-rwfp",
+    "project": "pillarjs/resolve-path",
+    "file": "index.js",
+    "family": "path-traversal",
+    "before": "pillarjs/resolve-path::7330f714649ae4f10de73837f5c9fcfdc7979697::index.js::44::0",
+    "after": "pillarjs/resolve-path::fe5b8052cafd35fcdafe9210e100e9050b37d2a0::index.js::45::0",
+    "key": "ab22d5e0011f1956a49a631cf44d9b100792419be55ecb6113bb87183a3b03bd"
+  },
+  {
+    "id": "GHSA-qm28-7hqv-wg5j",
+    "project": "ng-packagr/ng-packagr",
+    "file": "src/lib/styles/stylesheet-processor.ts",
+    "family": "command-injection",
+    "before": "ng-packagr/ng-packagr::6484138a4fe24f09dd5b4a7d2b21d970139b60e0::src/lib/styles/stylesheet-processor.ts::62::2",
+    "after": "ng-packagr/ng-packagr::bda0fff3443301f252930a73fdc8fb9502de596d::src/lib/styles/stylesheet-processor.ts::62::2",
+    "key": "ab253be33ed930282837b505950f47cb5367aabd82d371c5967d9931ea213e98"
+  },
+  {
+    "id": "GHSA-wh69-wc6q-7888",
+    "project": "skoranga/node-dns-sync",
+    "file": "lib/dns-sync.js",
+    "family": "code-injection",
+    "before": "skoranga/node-dns-sync::93b8034e9475ae65102dac15fffe065616fede1b::lib/dns-sync.js::24::11",
+    "after": "skoranga/node-dns-sync::cb10a5ac7913eacc031ade7d91596277f31645dc::lib/dns-sync.js::27::11",
+    "key": "abe159532f8d93af45dbc3b33cd39589182527ec570195d861ea1cb1fe3bdf0e"
+  },
+  {
+    "id": "GHSA-6vfc-qv3f-vr6c",
+    "project": "markdown-it/markdown-it",
+    "file": "lib/rules_inline/newline.js",
+    "family": "redos",
+    "before": "markdown-it/markdown-it::76469e83dc1a1e3ed943b483b554003a666bddf7::lib/rules_inline/newline.js::7::17",
+    "after": "markdown-it/markdown-it::ffc49ab46b5b751cd2be0aabb146f2ef84986101::lib/rules_inline/newline.js::7::17",
+    "key": "ac6d2d00d92cdea4da210882cd7945a149d092b271b22246d3e555b20cfe843b"
+  },
+  {
+    "id": "GHSA-qx2f-477c-35rq",
+    "project": "expressjs/method-override",
+    "file": "index.js",
+    "family": "redos",
+    "before": "expressjs/method-override::5a7d6a1f2f16ba4ec2bbab3d67b98b30e1d8a0fe::index.js::106::0",
+    "after": "expressjs/method-override::4c58835a61fdf7a8e070d6f8ecd5379a961d0987::index.js::106::0",
+    "key": "b1802523fd167b2bf740b875faaae8d95abb965a4a9750bc10a184f479aed10e"
+  },
+  {
+    "id": "GHSA-2xv9-ghh9-xc69",
+    "project": "radashi-org/radashi",
+    "file": "src/object/set.ts",
+    "family": "prototype-pollution",
+    "before": "radashi-org/radashi::fc3c7c91b6c864febad70528e0c39b2177b89adb::src/object/set.ts::15::7",
+    "after": "radashi-org/radashi::8147abc8cfc3cfe9b9a17cd389076a5d97235a66::src/object/set.ts::15::7",
+    "key": "b1bcf0561c66700f92ce3c9c817bad604ea4b950f6861c8ddd6f6052a747cab8"
+  },
+  {
+    "id": "GHSA-jqfw-vq24-v9c3",
+    "project": "vitejs/vite",
+    "file": "packages/vite/src/node/preview.ts",
+    "family": "path-traversal",
+    "before": "vitejs/vite::122bfbabeb1f095ce7cabd30893e5531e9a007c4::packages/vite/src/node/preview.ts::106::7",
+    "after": "vitejs/vite::14015d794f69accba68798bd0e15135bc51c9c1e::packages/vite/src/node/preview.ts::107::7",
+    "key": "b2b39b093d8f0e8bf1a24f23ae7f4da0cfe87ba3ca12a15a723ea673d1d44bc1"
+  },
+  {
+    "id": "GHSA-gmjw-49p4-pcfm",
+    "project": "mcollina/msgpack5",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "mcollina/msgpack5::c279c34ea6f99b7eadd44c4ecc3d27b4fc983878::index.js::12::0",
+    "after": "mcollina/msgpack5::d4e6cb956ae51c8bb2828e71c7c1107c340cf1e8::index.js::12::0",
+    "key": "b456cc5c889d82c795f9195fa3d732413b4b16e3d43372f4bd58d978360ff244"
+  },
+  {
+    "id": "GHSA-6rv4-4qv6-88g2",
+    "project": "ionicabizau/set-or-get.js",
+    "file": "lib/index.js",
+    "family": "prototype-pollution",
+    "before": "ionicabizau/set-or-get.js::6a7767c49df4be3efd5e32a68a1ea1fa449cbd03::lib/index.js::15::0",
+    "after": "ionicabizau/set-or-get.js::82ede5cccb2e8d13e4f62599203a4389f6d8e936::lib/index.js::15::0",
+    "key": "b458ed66572ef1746284e6d52b0438acc97ca29bf26f466fae70f24d8cf7907b"
+  },
+  {
+    "id": "GHSA-7pvx-4585-hqww",
+    "project": "sequelize/sequelize-typescript",
+    "file": "src/shared/object.ts",
+    "family": "prototype-pollution",
+    "before": "sequelize/sequelize-typescript::837a3cc7b1ef111d4597eb58aa5b7a9b91b665b6::src/shared/object.ts::10::7",
+    "after": "sequelize/sequelize-typescript::5ce8afdd1671b08c774ce106b000605ba8fccf78::src/shared/object.ts::10::7",
+    "key": "b543207c5c3ba649ae0a7133ff599f5745bc4011122cdd6d02aece24c90a66c8"
+  },
+  {
+    "id": "GHSA-6fc8-4gx4-v693",
+    "project": "websockets/ws",
+    "file": "lib/websocket-server.js",
+    "family": "redos",
+    "before": "websockets/ws::990306d1446faf346c76452409a4c11455690514::lib/websocket-server.js::246::2",
+    "after": "websockets/ws::00c425ec77993773d823f018f64a5c44e17023ff::lib/websocket-server.js::246::2",
+    "key": "b5a4512f401f86bca0adb772772694683432231b560c2fe1db04c0bc0baeaef8"
+  },
+  {
+    "id": "GHSA-4v2w-h9jm-mqjg",
+    "project": "sebhildebrandt/systeminformation",
+    "file": "lib/internet.js",
+    "family": "command-injection",
+    "before": "sebhildebrandt/systeminformation::7b4693505872b273a87353b339c4b1d6219c4d69::lib/internet.js::32::0",
+    "after": "sebhildebrandt/systeminformation::8113ff0e87b2f422a5756c48f1057575e73af016::lib/internet.js::32::0",
+    "key": "b607c93c6fc7698a05f3eff5c2650ac51b24cdacb7ade7a8dab1b44ce7367b43"
+  },
+  {
+    "id": "GHSA-9mjx-wfqp-j5ph",
+    "project": "bruno-robert/window-control",
+    "file": "index.js",
+    "family": "command-injection",
+    "before": "bruno-robert/window-control::3954822ef3f0307745cdbff21a965278dd0a357b::index.js::60::17",
+    "after": "bruno-robert/window-control::075c854534a749d887655a906759f5a7eee95173::index.js::66::17",
+    "key": "b648215319674bdaf396a3390162c2a5694e6c61b2674627536461e9909ae9f8"
+  },
+  {
+    "id": "GHSA-9w5j-4mwv-2wj8",
+    "project": "steveukx/git-js",
+    "file": "simple-git/src/lib/plugins/block-unsafe-operations-plugin.ts",
+    "family": "code-injection",
+    "before": "steveukx/git-js::0a623e53fd4b7617ca9c4d1d51bc53d105f52b2b::simple-git/src/lib/plugins/block-unsafe-operations-plugin.ts::26::0",
+    "after": "steveukx/git-js::ec97a39ab60b89e870c5170121cd9c1603cc1951::simple-git/src/lib/plugins/block-unsafe-operations-plugin.ts::26::0",
+    "key": "b68431c598b65b22a533a2a80ad0894ae456865ed680d5f3780c69ea271015b4"
+  },
+  {
+    "id": "GHSA-9qmh-276g-x5pj",
+    "project": "immerjs/immer",
+    "file": "src/plugins/patches.ts",
+    "family": "prototype-pollution",
+    "before": "immerjs/immer::d75de7031c3430fbcb76fa7b90cf681ba5042df9::src/plugins/patches.ts::32::7",
+    "after": "immerjs/immer::da2bd4fa0edc9335543089fe7d290d6a346c40c5::src/plugins/patches.ts::33::7",
+    "key": "b7678ac2a24875e60d2bca3b313c979c1b5da32b7c58cbb26863e772623b4d0c"
+  },
+  {
+    "id": "GHSA-vj76-c3g6-qr5v",
+    "project": "mafintosh/tar-fs",
+    "file": "index.js",
+    "family": "path-traversal",
+    "before": "mafintosh/tar-fs::cb1c571fba8ec6dd56340f55dcd5d284372a8249::index.js::126::18",
+    "after": "mafintosh/tar-fs::0bd54cdf06da2b7b5b95cd4b062c9f4e0a8c4e09::index.js::126::18",
+    "key": "b8668d409f72b5dd0a18ed10a9d0f9d5b247d14501a7115fc858389550f60513"
+  },
+  {
+    "id": "GHSA-pgf8-28gg-vpr6",
+    "project": "backstage/backstage",
+    "file": "packages/techdocs-common/src/stages/generate/techdocs.ts",
+    "family": "path-traversal",
+    "before": "backstage/backstage::f2cb8c8b61149837f00a0fd95caa27650a5701d8::packages/techdocs-common/src/stages/generate/techdocs.ts::65::2",
+    "after": "backstage/backstage::8cefadca04cbf01d0394b0cb1983247e5f1d6208::packages/techdocs-common/src/stages/generate/techdocs.ts::71::2",
+    "key": "b96d63a96f8c4b276f05cb329d3f17f08701e3b91b2052c3194d56436a46ba8e"
+  },
+  {
+    "id": "GHSA-8cj5-5rvv-wf4v",
+    "project": "mafintosh/tar-fs",
+    "file": "index.js",
+    "family": "path-traversal",
+    "before": "mafintosh/tar-fs::e4a7a401e80267247b8e9e39d8e5ba82c4fe2f7b::index.js::126::18",
+    "after": "mafintosh/tar-fs::647447b572bc135c41035e82ca7b894f02b17f0f::index.js::126::18",
+    "key": "b9f32e1511789add3067afec4180de5eee18b6c914c23083efe57c88400159d2"
+  },
+  {
+    "id": "GHSA-fhv8-fx5f-7fxf",
+    "project": "ecomfe/zrender",
+    "file": "src/core/util.ts",
+    "family": "prototype-pollution",
+    "before": "ecomfe/zrender::bb2ffb1548c3c73a4553bdcbbe8eccee3081d989::src/core/util.ts::120::7",
+    "after": "ecomfe/zrender::4485727e3005ac93b75615fe23d5346e5fd2231c::src/core/util.ts::124::7",
+    "key": "ba0a36a8c0c6f4bbbcfa797e711266cacd1f238dbdf4711bb6d07e08ffc656fd"
+  },
+  {
+    "id": "GHSA-hrpp-h998-j3pp",
+    "project": "ljharb/qs",
+    "file": "lib/parse.js",
+    "family": "prototype-pollution",
+    "before": "ljharb/qs::ad63d36ce18cd2c315899ac1e8193de22be08cd8::lib/parse.js::113::20",
+    "after": "ljharb/qs::8b4cc14cda94a5c89341b77e5fe435ec6c41be2d::lib/parse.js::113::20",
+    "key": "ba65a16cff82faf6015aca59caf02a29b074b6dea5a6b6684893be614d27cddb"
+  },
+  {
+    "id": "GHSA-7h43-gx24-p529",
+    "project": "sonnyp/json8",
+    "file": "packages/merge-patch/lib/apply.js",
+    "family": "prototype-pollution",
+    "before": "sonnyp/json8::d3d0ab1949c5e0888bc044ab1abe3b2693087c0b::packages/merge-patch/lib/apply.js::12::17",
+    "after": "sonnyp/json8::2e890261b66cbc54ae01d0c79c71b0fd18379e7e::packages/merge-patch/lib/apply.js::15::17",
+    "key": "bb2f6155b83d0551afe5ff5c334fcaa7d31fbcfcbb0bd5ae1b77b4b387e73247"
+  },
+  {
+    "id": "GHSA-q42p-pg8m-cqh6",
+    "project": "handlebars-lang/handlebars.js",
+    "file": "lib/handlebars/compiler/javascript-compiler.js",
+    "family": "prototype-pollution",
+    "before": "handlebars-lang/handlebars.js::8d22e6f501dc0720fe0610bb4dab60cae18e7d20::lib/handlebars/compiler/javascript-compiler.js::15::14",
+    "after": "handlebars-lang/handlebars.js::7372d4e9dffc9d70c09671aa28b9392a1577fd86::lib/handlebars/compiler/javascript-compiler.js::15::14",
+    "key": "bba36d0595b6c0c04362683145714fc7c676c66181cf7f4cea18093ed5ed0447"
+  },
+  {
+    "id": "GHSA-j7cg-h9v9-6vqp",
+    "project": "irrelon/irrelon-path",
+    "file": "src/Path.js",
+    "family": "prototype-pollution",
+    "before": "irrelon/irrelon-path::bfbaddfbefd676a1afb8e5d71b78db28ed050873::src/Path.js::367::12",
+    "after": "irrelon/irrelon-path::8a126b160c1a854ae511659c111413ad9910ebe3::src/Path.js::367::12",
+    "key": "bc6cb5e07dfbcf36477f649a12b8cd8c278112f87993312534b7c58c00b846cc"
+  },
+  {
+    "id": "GHSA-p6mr-pxg4-68hx",
+    "project": "bower/bower",
+    "file": "lib/util/extract.js",
+    "family": "path-traversal",
+    "before": "bower/bower::4f68fc7daa4d6f0a3dfd0da2afdbb8f0b87558af::lib/util/extract.js::130::0",
+    "after": "bower/bower::45c6bfa86f6e57731b153baca9e0b41a1cc699e3::lib/util/extract.js::130::0",
+    "key": "bd9678cae3ac8fccd89ebe6021cdaa8bd77b36e8fcf3963512a5029c9a54cbb7"
+  },
+  {
+    "id": "GHSA-5f4x-hwv2-w9w2",
+    "project": "rejetto/hfs",
+    "file": "src/util-os.ts",
+    "family": "command-injection",
+    "before": "rejetto/hfs::e57e55fe3dcfc7938267017eef571e5318948a4c::src/util-os.ts::10::7",
+    "after": "rejetto/hfs::305381bd36eee074fb238b64302a252668daad1d::src/util-os.ts::10::7",
+    "key": "bf2e73c72d06d545a8e5137f6ec8b6b4b4392e2d7d043d26fdeb1c24f9ee5f67"
+  },
+  {
+    "id": "GHSA-pv8x-p9hq-j328",
+    "project": "josdejong/mathjs",
+    "file": "lib/expression/node/ObjectNode.js",
+    "family": "command-injection",
+    "before": "josdejong/mathjs::8d2d48d81b3c233fb64eb2ec1d7a9e1cf6a55a90::lib/expression/node/ObjectNode.js::8::0",
+    "after": "josdejong/mathjs::a60f3c8d9dd714244aed7a5569c3dccaa3a4e761::lib/expression/node/ObjectNode.js::8::0",
+    "key": "bf9955dc0f4773ed6182ce92e982df89bfe9c46c2aa7f6dbfa3813b8b76a1760"
+  },
+  {
+    "id": "GHSA-f2jw-pr2c-9x96",
+    "project": "rkesters/gnuplot",
+    "file": "src/index.ts",
+    "family": "command-injection",
+    "before": "rkesters/gnuplot::6383ca819bd5c8afc590348eeacdfbe08a7ace66::src/index.ts::332::7",
+    "after": "rkesters/gnuplot::23671d4d3d28570fb19a936a6328bfac742410de::src/index.ts::334::7",
+    "key": "c00de2df4d833fa6f2b13b808eb4071535aef4267b921f9e55d2e2b2eafe1ef8"
+  },
+  {
+    "id": "GHSA-5mvm-89c9-9gm5",
+    "project": "matrix-org/matrix-appservice-irc",
+    "file": "src/irc/BridgedClient.ts",
+    "family": "command-injection",
+    "before": "matrix-org/matrix-appservice-irc::062f3ace8b08e86e9f63c004ffdb85942af1b94e::src/irc/BridgedClient.ts::890::2",
+    "after": "matrix-org/matrix-appservice-irc::74f02c8e11f16ed1b355700092c1aa9c036a11bd::src/irc/BridgedClient.ts::890::2",
+    "key": "c0e2319d9512038bb5a6c66ede0f7e7157f7f54a3fe0a22fb75eaf34adc52373"
+  },
+  {
+    "id": "GHSA-mm3p-j368-7jcr",
+    "project": "unjs/ipx",
+    "file": "src/storage/node-fs.ts",
+    "family": "path-traversal",
+    "before": "unjs/ipx::df55edb9c49bb56536cc9277efb24557edacd747::src/storage/node-fs.ts::28::7",
+    "after": "unjs/ipx::81693ddbfc062cc922e4e2406e8427ab4e3ad214::src/storage/node-fs.ts::28::7",
+    "key": "c1593a0861bea4aa925571f050f254fe9111da686a2b9cc28161fbe18323952d"
+  },
+  {
+    "id": "GHSA-x4c5-c7rf-jjgv",
+    "project": "octokit/endpoint.js",
+    "file": "src/parse.ts",
+    "family": "redos",
+    "before": "octokit/endpoint.js::e472e223395f5d9a06aede19999c6144ac2f1c8b::src/parse.ts::8::7",
+    "after": "octokit/endpoint.js::6c9c5be033c450d436efb37de41b6470c22f7db8::src/parse.ts::8::7",
+    "key": "c2953ae4d791981bcae118c91692354dda585909aad4977858370269c2dab37f"
+  },
+  {
+    "id": "GHSA-gpvj-gp8c-c7p2",
+    "project": "ariabuckles/simple-markdown",
+    "file": "simple-markdown.js",
+    "family": "redos",
+    "before": "ariabuckles/simple-markdown::a52c2704eb5a637d1ab1e31710d975f23a8e15b5::simple-markdown.js::1446::11",
+    "after": "ariabuckles/simple-markdown::89797fef9abb4cab2fb76a335968266a92588816::simple-markdown.js::1447::11",
+    "key": "c4ff18462390a1d872b074bd513ead6bcf90c26db54b7773688db967d465b0b4"
+  },
+  {
+    "id": "GHSA-792q-q67h-w579",
+    "project": "parse-community/parse-server",
+    "file": "src/Routers/FilesRouter.js",
+    "family": "path-traversal",
+    "before": "parse-community/parse-server::0bb63d8cc129f5dcc1b5402f47ef42ebcfebedf7::src/Routers/FilesRouter.js::102::2",
+    "after": "parse-community/parse-server::686a9f282dc23c31beab3d93e6d21ccd0e1328fe::src/Routers/FilesRouter.js::102::2",
+    "key": "c55e752668e70f65f1d1ced35de74916d0c68c849162c041e3040e3a121dc9a1"
+  },
+  {
+    "id": "GHSA-6q32-hq47-5qq3",
+    "project": "actions/toolkit",
+    "file": "packages/artifact/src/internal/download/download-artifact.ts",
+    "family": "path-traversal",
+    "before": "actions/toolkit::415c42d27ca2a24f3801dd9406344aaea00b7866::packages/artifact/src/internal/download/download-artifact.ts::52::7",
+    "after": "actions/toolkit::88f7a7bc6539cac7ffa0c3a28c2ddfd247aab279::packages/artifact/src/internal/download/download-artifact.ts::58::7",
+    "key": "c6353f9d65f5a7dd16d574f1620ee87fe91d6b97cb79acb506a43540eaecf5ae"
+  },
+  {
+    "id": "GHSA-m57p-p67h-mq74",
+    "project": "sebhildebrandt/systeminformation",
+    "file": "lib/util.js",
+    "family": "command-injection",
+    "before": "sebhildebrandt/systeminformation::4f98f2ff208f355b7e242661cf9c4594a702dbec::lib/util.js::522::0",
+    "after": "sebhildebrandt/systeminformation::1faadcbf68f1b1fdd5eb2054f68fc932be32ac99::lib/util.js::522::0",
+    "key": "c6fafa57ef1c49b3819264c6b34f43bb0e83a081b5181ddedeae6848f2feb4cb"
+  },
+  {
+    "id": "GHSA-r6rj-9ch6-g264",
+    "project": "jonschlinkert/merge-deep",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "jonschlinkert/merge-deep::12cbc0b9437f9d72e1003df173bb30a001d51df9::index.js::33::0",
+    "after": "jonschlinkert/merge-deep::11e5dd56de8a6aed0b1ed022089dbce6968d82a5::index.js::33::0",
+    "key": "c75ae4966468ff5b32ae3e03bdda129f6de5f95ddfacd533b94066ab10093c6f"
+  },
+  {
+    "id": "GHSA-p2ph-7g93-hw3m",
+    "project": "intlify/vue-i18n",
+    "file": "packages/vue-i18n-core/src/utils.ts",
+    "family": "prototype-pollution",
+    "before": "intlify/vue-i18n::cd4c9c9f2b80cee27982453c3fec8000fd53669b::packages/vue-i18n-core/src/utils.ts::27::7",
+    "after": "intlify/vue-i18n::4bb6eacda7fc2cde5687549afa0efb27ca40862a::packages/vue-i18n-core/src/utils.ts::27::7",
+    "key": "c7b54bf4e330802d74c4d9a5cabd368cba70fac616e998841274ae716fccff3f"
+  },
+  {
+    "id": "GHSA-4hch-r9xf-6vfr",
+    "project": "mjmlio/mjml",
+    "file": "packages/mjml-core/src/index.js",
+    "family": "path-traversal",
+    "before": "mjmlio/mjml::21034a7187f2bda4b0d66e7a1c63314c88dce71a::packages/mjml-core/src/index.js::29::15",
+    "after": "mjmlio/mjml::30e29ed2cdaec8684d60a6d12ea07b611c765a12::packages/mjml-core/src/index.js::29::15",
+    "key": "c98dd410b20a32cc417e1a3a8eae0b5239a6ce6b9d460a682bb95ad0ae4d6e94"
+  },
+  {
+    "id": "GHSA-vh25-5764-9wcr",
+    "project": "conventional-changelog/conventional-changelog",
+    "file": "packages/git-client/src/GitClient.ts",
+    "family": "command-injection",
+    "before": "conventional-changelog/conventional-changelog::373d330c76c54de7b6214a27e5b1577b243ed029::packages/git-client/src/GitClient.ts::62::2",
+    "after": "conventional-changelog/conventional-changelog::d95c9ffac05af58228bd89fa0ba37ad65741c6a2::packages/git-client/src/GitClient.ts::64::2",
+    "key": "c9d59426e4d0e39270039a0218f6217b3857aebcd08e19a0a8f6f3d3b1d3f815"
+  },
+  {
+    "id": "GHSA-q765-wm9j-66qj",
+    "project": "blakeembrey/js-template",
+    "file": "src/index.ts",
+    "family": "code-injection",
+    "before": "blakeembrey/js-template::530ccd830cc895056662de9e4602dea3813c835b::src/index.ts::59::7",
+    "after": "blakeembrey/js-template::b8d9aa999e464816c6cfb14acd1ad0f5d1e335aa::src/index.ts::59::7",
+    "key": "cad25f0a24538a0dab181b84a69a6e1e916a0e2a7e16cd53f51644f8888e3e34"
+  },
+  {
+    "id": "GHSA-4x6g-3cmx-w76r",
+    "project": "snyk/snyk-python-plugin",
+    "file": "lib/dependencies/sub-process.ts",
+    "family": "command-injection",
+    "before": "snyk/snyk-python-plugin::43d4b856ff649fa315598a99451830caee6da306::lib/dependencies/sub-process.ts::19::7",
+    "after": "snyk/snyk-python-plugin::8591abdd9236108ac3e30c70c09238d6bb6aabf4::lib/dependencies/sub-process.ts::20::7",
+    "key": "cbefadf4ee4a5b8e7a2f1ef294a13d5399a335040e261324805faa82ae9a8eaf"
+  },
+  {
+    "id": "GHSA-39qv-prmh-x37f",
+    "project": "strikeentco/set",
+    "file": "main.js",
+    "family": "prototype-pollution",
+    "before": "strikeentco/set::102cc6b2e1d1e0c928ced87e75df759d5541ff60::main.js::6::16",
+    "after": "strikeentco/set::b2f942c29652066e484436a8cb0032932f085e9a::main.js::6::16",
+    "key": "ce472c7667c9230f6854639ba7eb2c08b251a9fdb5819a5afefe9c52811d0e17"
+  },
+  {
+    "id": "GHSA-5gxc-fxcr-9326",
+    "project": "neocotic/convert-svg",
+    "file": "packages/convert-svg-core/src/Converter.js",
+    "family": "code-injection",
+    "before": "neocotic/convert-svg::5e39f45a5f8011f0a17d3ec3407d40d1cf49a45d::packages/convert-svg-core/src/Converter.js::111::2",
+    "after": "neocotic/convert-svg::7e6031ac7427cf82cf312cb4a25040f2e6efe7a5::packages/convert-svg-core/src/Converter.js::112::2",
+    "key": "ce8d6eba56bb530a1a5df59511417cc771a2045e3bf93e90638fb4694f245ad1"
+  },
+  {
+    "id": "GHSA-4x6g-3cmx-w76r",
+    "project": "snyk/snyk-cocoapods-plugin",
+    "file": "lib/sub-process.ts",
+    "family": "command-injection",
+    "before": "snyk/snyk-cocoapods-plugin::eb1737ca919e08c5380a9f9de9b4d311469eb1e1::lib/sub-process.ts::3::7",
+    "after": "snyk/snyk-cocoapods-plugin::c73e049c5200772babde61c40aab57296bf91381::lib/sub-process.ts::4::7",
+    "key": "cfa2846d0dd5c02c084289917aa62df7389a5c281f7cc0084bedd18999b80374"
+  },
+  {
+    "id": "GHSA-vm5j-vqr6-v7v8",
+    "project": "jhuckaby/pixl-class",
+    "file": "class.js",
+    "family": "command-injection",
+    "before": "jhuckaby/pixl-class::cd79906612c6158972fa83d405df2141eb792d8d::class.js::8::17",
+    "after": "jhuckaby/pixl-class::47677a3638e3583e42f3a05cc7f0b30293d2acc8::class.js::8::17",
+    "key": "cfbd175894a7c5032d099784709b0387b81ecde401bc09fed9a8d556b4ed283c"
+  },
+  {
+    "id": "GHSA-446w-rrm4-r47f",
+    "project": "ericcornelissen/shescape",
+    "file": "src/unix.js",
+    "family": "command-injection",
+    "before": "ericcornelissen/shescape::3f7da262eedcbbafb9fa6c88a73f27ccad35541e::src/unix.js::28::0",
+    "after": "ericcornelissen/shescape::413810c786687f73824313a45d4fe287e4957d3f::src/unix.js::28::0",
+    "key": "d0086a6b5dc9c84e8012579e1f87abc8bf21ac3c52effd531d9a1193a713ca66"
+  },
+  {
+    "id": "GHSA-6xpm-ggf7-wc3p",
+    "project": "geelen/mcp-remote",
+    "file": "src/lib/utils.ts",
+    "family": "command-injection",
+    "before": "geelen/mcp-remote::3ad0fc047653e15b29b01d122848a729feb4ec78::src/lib/utils.ts::743::7",
+    "after": "geelen/mcp-remote::607b226a356cb61a239ffaba2fb3db1c9dea4bac::src/lib/utils.ts::743::7",
+    "key": "d31d1e80a2d655d723980f616341cb765471f6d78c06f319baa7cbae9c1a49c7"
+  },
+  {
+    "id": "GHSA-9w5f-mw3p-pj47",
+    "project": "clickbar/dot-diver",
+    "file": "src/index.ts",
+    "family": "prototype-pollution",
+    "before": "clickbar/dot-diver::6dbc799fcee12d462a468c72df2a8723fc18b046::src/index.ts::224::0",
+    "after": "clickbar/dot-diver::98daf567390d816fd378ec998eefe2e97f293d5a::src/index.ts::239::0",
+    "key": "d37f949ffe018f8d06083cbe8da05b40e98b8a95bb73775b71b9057ac087dc1e"
+  },
+  {
+    "id": "GHSA-2c29-wc65-4cx9",
+    "project": "piranna/linux-cmdline",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "piranna/linux-cmdline::8b9f39656aabfa59b1b8b8a80b83fd192de8a73e::index.js::1::0",
+    "after": "piranna/linux-cmdline::53c61a88bc47eb25d71832205056beaab95cf677::index.js::1::0",
+    "key": "d57b1a942175da059bf670986e721aa76f5c5a7ad2ec3842fbffa1c36440c1b3"
+  },
+  {
+    "id": "GHSA-cr84-xvw4-qx3c",
+    "project": "ericcornelissen/shescape",
+    "file": "src/unix.js",
+    "family": "redos",
+    "before": "ericcornelissen/shescape::ec0b41bf9be9244808ea579067933ff225e92193::src/unix.js::43::0",
+    "after": "ericcornelissen/shescape::552e8eab56861720b1d4e5474fb65741643358f9::src/unix.js::43::0",
+    "key": "d65d2df46bc61122caafff04f8e6149067023e48f7314fc85f70490f906f84eb"
+  },
+  {
+    "id": "GHSA-48ww-j4fc-435p",
+    "project": "nodemailer/nodemailer",
+    "file": "lib/sendmail-transport/index.js",
+    "family": "command-injection",
+    "before": "nodemailer/nodemailer::7e7b2b23ed9a56ce60245bf1c7a444e5981a259b::lib/sendmail-transport/index.js::62::2",
+    "after": "nodemailer/nodemailer::ba31c64c910d884579875c52d57ac45acc47aa54::lib/sendmail-transport/index.js::62::2",
+    "key": "d884b6472501fafac7e335792afa4967c9ffa53145cb0cfa157c1f11286062e2"
+  },
+  {
+    "id": "GHSA-cqqh-49mx-fq63",
+    "project": "viking04/merge",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "viking04/merge::84dc0992b4d5657ba3d36813d25eb2cd4f19bf3a::index.js::1::0",
+    "after": "viking04/merge::baba40332080b38b33840d2614df6d4142dedaf6::index.js::1::0",
+    "key": "d89a80ab47f6730626e28275cf6f3040234cc4b53b0f4bf3f9f7707d0b1f7a8e"
+  },
+  {
+    "id": "GHSA-665w-mwrr-77q3",
+    "project": "jasonraimondi/url-to-png",
+    "file": "src/middlewares/extract_query_params.ts",
+    "family": "path-traversal",
+    "before": "jasonraimondi/url-to-png::18e9c30e1cfb70b3ca1389c3d36703349697e828::src/middlewares/extract_query_params.ts::11::7",
+    "after": "jasonraimondi/url-to-png::9336020c5e603323f5cf4a2ac3bb9a7735cf61f7::src/middlewares/extract_query_params.ts::11::7",
+    "key": "d95abc71e588649a71a70c73cff161c1e5df74b313f97f469dbb54d7774cd937"
+  },
+  {
+    "id": "GHSA-hw8r-x6gr-5gjp",
+    "project": "jsonpath-plus/jsonpath",
+    "file": "src/Safe-Script.js",
+    "family": "code-injection",
+    "before": "jsonpath-plus/jsonpath::8e4acf8aff5f446aa66323e12394ac5615c3b260::src/Safe-Script.js::109::2",
+    "after": "jsonpath-plus/jsonpath::30942896d27cb8a806b965a5ca9ef9f686be24ee::src/Safe-Script.js::109::2",
+    "key": "d994346745f7ff0a4395674c54e9c0a1708dd0f1dda98d7a00515d9cc004d95e"
+  },
+  {
+    "id": "GHSA-2j2x-2gpw-g8fm",
+    "project": "hughsk/flat",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "hughsk/flat::e8fb281aa66897b94d629a19d6ccb4c30d36779c::index.js::49::0",
+    "after": "hughsk/flat::20ef0ef55dfa028caddaedbcb33efbdb04d18e13::index.js::49::0",
+    "key": "da08f857c812244a6ec935fedb45051a1b4142d7563b506daf18e8cf61e4b8df"
+  },
+  {
+    "id": "GHSA-c6h4-gc3f-hgjq",
+    "project": "js-data/js-data",
+    "file": "src/utils.js",
+    "family": "prototype-pollution",
+    "before": "js-data/js-data::46a319d23ab476ab8c03322cc494d423f105e8c1::src/utils.js::386::2",
+    "after": "js-data/js-data::44d69656ce22a0a0300f1e94eb6dcfefd9dcffa4::src/utils.js::387::2",
+    "key": "da7566e7088b92c817aa4ed5e947897501b352194831ac5d519fa3c25b9b511a"
+  },
+  {
+    "id": "GHSA-vfrc-7r7c-w9mx",
+    "project": "highlightjs/highlight.js",
+    "file": "src/highlight.js",
+    "family": "prototype-pollution",
+    "before": "highlightjs/highlight.js::93fd0d7335e2b8b94dd122dc2898db8c86343257::src/highlight.js::25::13",
+    "after": "highlightjs/highlight.js::7241013ae011a585983e176ddc0489a7a52f6bb0::src/highlight.js::25::13",
+    "key": "dad63f5a1a7fbde2779507d2aff6ed3ddff2d2289624c36eec5a3db691262d97"
+  },
+  {
+    "id": "GHSA-7599-fqgm-v84p",
+    "project": "christian-bromann/rgb2hex",
+    "file": "index.js",
+    "family": "redos",
+    "before": "christian-bromann/rgb2hex::e4e0c7c38f4bc8f4660da493acf69fcf92c65c56::index.js::11::34",
+    "after": "christian-bromann/rgb2hex::9e0c38594432edfa64136fdf7bb651835e17c34f::index.js::11::34",
+    "key": "dba7793f127b1c725b54656f062cd920f708a54e79fa051741494a8ba5fe06fe"
+  },
+  {
+    "id": "GHSA-jjf5-wx3j-3fv7",
+    "project": "mozilla/node-convict",
+    "file": "packages/convict/src/main.js",
+    "family": "prototype-pollution",
+    "before": "mozilla/node-convict::c7acb024c592652a6ad7f94ff7beed1df2d477ad::packages/convict/src/main.js::467::16",
+    "after": "mozilla/node-convict::1ea0ab19c5208f66509e1c43b0d0f21c1fd29b75::packages/convict/src/main.js::467::16",
+    "key": "dbe5e0d1b653c7b5df429f469a1a20f7fc5ece67531dfe10e22d4b00aceaedcc"
+  },
+  {
+    "id": "GHSA-cgfm-xwp7-2cvr",
+    "project": "apostrophecms/sanitize-html",
+    "file": "index.js",
+    "family": "redos",
+    "before": "apostrophecms/sanitize-html::994f9627206f0fc0a34bcb7bac755ff5d64a3d78::index.js::76::0",
+    "after": "apostrophecms/sanitize-html::b4682c12fd30e12e82fa2d9b766de91d7d2cd23c::index.js::76::0",
+    "key": "dc75096dbdb9aa3645422d109080a256c99f0fbc858b3806c65ebf4c2d0b506b"
+  },
+  {
+    "id": "GHSA-vvmv-wrvp-9gjr",
+    "project": "jasonraimondi/url-to-png",
+    "file": "src/middlewares/extract_query_params.ts",
+    "family": "path-traversal",
+    "before": "jasonraimondi/url-to-png::ef8391480c25332fc74d6cf841eab2969e18db27::src/middlewares/extract_query_params.ts::12::7",
+    "after": "jasonraimondi/url-to-png::e4eaeca6493b21cd515b582fd6c0af09ede54507::src/middlewares/extract_query_params.ts::12::7",
+    "key": "dca6689a160eff11b4b8335f4a2ca80afa2b386ee0ec421bd12aa245d1069cf2"
+  },
+  {
+    "id": "GHSA-f98m-q3hr-p5wq",
+    "project": "locutusjs/locutus",
+    "file": "src/php/strings/parse_str.js",
+    "family": "prototype-pollution",
+    "before": "locutusjs/locutus::3f14dc5d142f5dcbdf36b4271c21a850a4a259da::src/php/strings/parse_str.js::1::17",
+    "after": "locutusjs/locutus::f2868ae0ecc55eff2644eb61f44c1df5cbc63fe9::src/php/strings/parse_str.js::1::17",
+    "key": "dce2642ab5c38f93f56a0e7e814d7b499a38aa8d92823c0e05cdcf3ac4ad7eb9"
+  },
+  {
+    "id": "GHSA-h5c3-5r3r-rr8q",
+    "project": "octokit/plugin-paginate-rest.js",
+    "file": "src/iterator.ts",
+    "family": "redos",
+    "before": "octokit/plugin-paginate-rest.js::d9c1e8faa6517e5294dedce6525f0d6677d3dffd::src/iterator.ts::6::7",
+    "after": "octokit/plugin-paginate-rest.js::bb6c4f945d8023902cf387391d2b2209261044ab::src/iterator.ts::6::7",
+    "key": "dd2282c706e5a2d7afefd87d6386319af77c97552ce81428d1ba74ba96a6599f"
+  },
+  {
+    "id": "GHSA-566m-qj78-rww5",
+    "project": "postcss/postcss",
+    "file": "lib/previous-map.js",
+    "family": "redos",
+    "before": "postcss/postcss::dc6cff1d7f9e0d6cba440d1b4f797a0f57b13595::lib/previous-map.js::51::2",
+    "after": "postcss/postcss::2b1d04c867995e55124e0a165b7c6622c1735956::lib/previous-map.js::51::2",
+    "key": "de74c03e4b0de6dca3bdfe8db85fab865589101fbe8900e32aca1a9b12afc76c"
+  },
+  {
+    "id": "GHSA-wg6g-ppvx-927h",
+    "project": "ashaffer/cached-path-relative",
+    "file": "lib/index.js",
+    "family": "prototype-pollution",
+    "before": "ashaffer/cached-path-relative::dfc753a020508cf42cde98024c68bf16bed12edc::lib/index.js::25::0",
+    "after": "ashaffer/cached-path-relative::40c73bf70c58add5aec7d11e4f36b93d144bb760::lib/index.js::25::0",
+    "key": "deccb93fa11e400ae6ca821dfa5f19f21d6b2f3e9be85a27f9800ee19457f20e"
+  },
+  {
+    "id": "GHSA-h755-8qp9-cq85",
+    "project": "protobufjs/protobuf.js",
+    "file": "src/util.js",
+    "family": "prototype-pollution",
+    "before": "protobufjs/protobuf.js::56b1e64979dae757b67a21d326e16acee39f2267::src/util.js::173::19",
+    "after": "protobufjs/protobuf.js::e66379f451b0393c27d87b37fa7d271619e16b0d::src/util.js::173::19",
+    "key": "e11082c7a28b74f5e533ad91b6ba85227df186e335ae1f3aab5f57b601ed8498"
+  },
+  {
+    "id": "GHSA-7mwh-4pqv-wmr8",
+    "project": "sasstools/scss-tokenizer",
+    "file": "src/previous-map.js",
+    "family": "redos",
+    "before": "sasstools/scss-tokenizer::b55257baa54197e7dae8085184cad7948fea0796::src/previous-map.js::32::2",
+    "after": "sasstools/scss-tokenizer::08b4b0262478cf0951dc8cdb5554b6b523366914::src/previous-map.js::32::2",
+    "key": "e16337fce77c913ae25f8ac0301dbbc60691ce60f1a23b9922e29fb141928cee"
+  },
+  {
+    "id": "GHSA-wwxh-74fx-33c6",
+    "project": "aedart/ion",
+    "file": "packages/support/src/meta/meta.ts",
+    "family": "prototype-pollution",
+    "before": "aedart/ion::300421f269959af1198b3757c4bd5f24df699f98::packages/support/src/meta/meta.ts::187::0",
+    "after": "aedart/ion::c3e2ee08710d4164d796ecb66ed291335dae9291::packages/support/src/meta/meta.ts::187::0",
+    "key": "e261e9f982ab11211b9829c57d7ad65bfa6c92ff96d6d0867d91e49455708599"
+  },
+  {
+    "id": "GHSA-hhfg-6hfc-rvxm",
+    "project": "josdejong/jsoneditor",
+    "file": "src/js/util.js",
+    "family": "redos",
+    "before": "josdejong/jsoneditor::c33544bf7de6f4af05b58c4072e28bc786fb3f45::src/js/util.js::387::7",
+    "after": "josdejong/jsoneditor::092e386cf49f2a1450625617da8e0137ed067c3e::src/js/util.js::387::7",
+    "key": "e3837b3d2234ceb0b927277033883d730f115803aa566c7e91e76e23deed5838"
+  },
+  {
+    "id": "GHSA-3xph-cp8f-2229",
+    "project": "fabiocaccamo/utils.js",
+    "file": "src/utils/ObjectUtil.js",
+    "family": "prototype-pollution",
+    "before": "fabiocaccamo/utils.js::457473e72f00a579ab830aae8877860ce34b6a7d::src/utils/ObjectUtil.js::210::9",
+    "after": "fabiocaccamo/utils.js::102efafb291ce1916985514440d3bf8a6826890a::src/utils/ObjectUtil.js::210::9",
+    "key": "e3a3877b8e2906cf85eab15f23a1e915d9f3256c00d2bf7294ec5f89bdb5dc2b"
+  },
+  {
+    "id": "GHSA-9m93-w8w6-76hh",
+    "project": "automattic/mongoose",
+    "file": "lib/document.js",
+    "family": "prototype-pollution",
+    "before": "automattic/mongoose::98e07628968da16156e9efa186f07238aaf95798::lib/document.js::672::0",
+    "after": "automattic/mongoose::f1efabf350522257364aa5c2cb36e441cf08f1a2::lib/document.js::672::0",
+    "key": "e708da6bae898218c7338b403d39c2b1f23893a1d88a1ca15164c7506138e401"
+  },
+  {
+    "id": "GHSA-6956-83fg-5wc5",
+    "project": "ahdinosaur/set-in",
+    "file": "index.js",
+    "family": "prototype-pollution",
+    "before": "ahdinosaur/set-in::dfc226d95cce8129de6708661e06e0c2c06f3490::index.js::43::0",
+    "after": "ahdinosaur/set-in::6bad255961d379e4b1f5fbc52ef9dc8420816f24::index.js::37::0",
+    "key": "e73b89ba0b7ec26db94d2324e4fc6abff13b1dbb9857189e5f704ac145d92155"
+  },
+  {
+    "id": "GHSA-mqgv-67vx-g4m5",
+    "project": "js-data/js-data",
+    "file": "src/utils.js",
+    "family": "prototype-pollution",
+    "before": "js-data/js-data::0e2b07f8dbda6ce46684f55450f67c66e35bb306::src/utils.js::413::2",
+    "after": "js-data/js-data::2d9eed5d3e9710d7e7fecc6f6437c39fe73a4097::src/utils.js::417::2",
+    "key": "e78db0187eb1f37ee861d782a7567d8b998927f8a5d6ad0901f0e7a85e1b18be"
+  },
+  {
+    "id": "GHSA-529q-4j3p-7c5r",
+    "project": "algolia/algoliasearch-helper-js",
+    "file": "src/functions/merge.js",
+    "family": "prototype-pollution",
+    "before": "algolia/algoliasearch-helper-js::c3c0c531cce6d819d242e453e4144e0f3e1a5b68::src/functions/merge.js::16::0",
+    "after": "algolia/algoliasearch-helper-js::776dff23c87b0902e554e02a8c2567d2580fe12a::src/functions/merge.js::16::0",
+    "key": "e7d9c3f68e090f7a096d16e8b84db8e7526d9277b622efb16ec15a15356099fe"
+  },
+  {
+    "id": "GHSA-wvr2-q86m-6whp",
+    "project": "yomguithereal/baobab",
+    "file": "src/helpers.js",
+    "family": "prototype-pollution",
+    "before": "yomguithereal/baobab::9725f5eff3c16735133383c58957f08ecea65eb4::src/helpers.js::402::0",
+    "after": "yomguithereal/baobab::c56639532a923d9a1600fb863ec7551b188b5d19::src/helpers.js::402::0",
+    "key": "e885841e7d021313fefc25d67ca49ccc455779e3ce3afc3079e3355d533cfb9a"
+  },
+  {
+    "id": "GHSA-xx4v-prfh-6cgc",
+    "project": "octokit/request-error.js",
+    "file": "src/index.ts",
+    "family": "redos",
+    "before": "octokit/request-error.js::5046116f2e0b3feea55ac7e722742541b0fbc7f3::src/index.ts::25::2",
+    "after": "octokit/request-error.js::d558320874a4bc8d356babf1079e6f0056a59b9e::src/index.ts::25::2",
+    "key": "e8bf281f1522b3bf7773c0a20ddeb28b87bf16eda1ca8b191492fee320d28339"
+  },
+  {
+    "id": "GHSA-4gw3-8f77-f72c",
+    "project": "codemirror/codemirror5",
+    "file": "src/display/scrolling.js",
+    "family": "redos",
+    "before": "codemirror/codemirror5::1cb6de23c7e2b965201972ac5c6dcd2317e9eacf::src/display/scrolling.js::98::0",
+    "after": "codemirror/codemirror5::cdb228ac736369c685865b122b736cd0d397836c::src/display/scrolling.js::98::0",
+    "key": "e8d1de8ff12d19f00c5ab987c6544a450763be02120480c0ea340f7d5a80608e"
+  },
+  {
+    "id": "GHSA-f7f6-9jq7-3rqj",
+    "project": "remcohaszing/estree-util-value-to-estree",
+    "file": "src/estree-util-value-to-estree.ts",
+    "family": "prototype-pollution",
+    "before": "remcohaszing/estree-util-value-to-estree::392a5349bc606d3d05849ec9973230c745cdefdb::src/estree-util-value-to-estree.ts::323::0",
+    "after": "remcohaszing/estree-util-value-to-estree::d0c394fbc64bc55937ffe4e162b81f15ba506e55::src/estree-util-value-to-estree.ts::323::0",
+    "key": "e979410ea8582238d8306f53f248bd991c402a02258cc518a4afd7802a42f6d8"
+  },
+  {
+    "id": "GHSA-9m93-w8w6-76hh",
+    "project": "automattic/mongoose",
+    "file": "lib/document.js",
+    "family": "prototype-pollution",
+    "before": "automattic/mongoose::35e59eb0f07f2a9a7c2de1e84510013ea66d4cd4::lib/document.js::717::0",
+    "after": "automattic/mongoose::305ce4ff789261df7e3f6e72363d0703e025f80d::lib/document.js::717::0",
+    "key": "ea5de6704f6de1eefd407b336fe16c465c0e2f6ead966a7b15a64b37a7de3ce9"
+  },
+  {
+    "id": "GHSA-89mq-4x47-5v83",
+    "project": "angular/angular.js",
+    "file": "src/Angular.js",
+    "family": "prototype-pollution",
+    "before": "angular/angular.js::060bcdeeb9f5181fb885417f68429c86a8e59eb2::src/Angular.js::322::0",
+    "after": "angular/angular.js::add78e62004e80bb1e16ab2dfe224afa8e513bc3::src/Angular.js::322::0",
+    "key": "eb177ba843a4d19b51b29373e74def2a0906f5bb5e512bebeb636cf14263a443"
+  },
+  {
+    "id": "GHSA-8mfc-v7wv-p62g",
+    "project": "yarnpkg/yarn",
+    "file": "src/fetchers/tarball-fetcher.js",
+    "family": "path-traversal",
+    "before": "yarnpkg/yarn::fa613f3a71756a06a24d6c93c6b1fa7231eccd9a::src/fetchers/tarball-fetcher.js::86::2",
+    "after": "yarnpkg/yarn::0e7133ca28618513503b4e1d9063f1c18ea318e5::src/fetchers/tarball-fetcher.js::86::2",
+    "key": "ebcbe0eeea45bf0b9933b1e2c6d8f5a628630095090e097936cc5cb0770ff84d"
+  },
+  {
+    "id": "GHSA-vp56-6g26-6827",
+    "project": "node-fetch/node-fetch",
+    "file": "src/utils/referrer.js",
+    "family": "redos",
+    "before": "node-fetch/node-fetch::e87b093fd678a9ea39c5b17b2a1bdfc4691eedc7::src/utils/referrer.js::96::7",
+    "after": "node-fetch/node-fetch::28802387292baee467e042e168d92597b5bbbe3d::src/utils/referrer.js::96::7",
+    "key": "ec4c97e6638e3cbf451b59256add16e623b015697504ea98b99b20f7bdafde44"
+  },
+  {
+    "id": "GHSA-333x-9vgq-v2j4",
+    "project": "geddy/geddy",
+    "file": "lib/app/index.js",
+    "family": "path-traversal",
+    "before": "geddy/geddy::75a7a9f2b5a9d443e5cd67427e259e92516d2fc1::lib/app/index.js::53::12",
+    "after": "geddy/geddy::2de63b68b3aa6c08848f261ace550a37959ef231::lib/app/index.js::53::12",
+    "key": "ecc140df82d0d83030423836e9702fb510293cc41df536a48e3f6bbee72d31bc"
+  },
+  {
+    "id": "GHSA-7r3h-m5j6-3q42",
+    "project": "actions/toolkit",
+    "file": "packages/core/src/core.ts",
+    "family": "command-injection",
+    "before": "actions/toolkit::90be12a59c20a6ecc43b234c1885fc2852d3212d::packages/core/src/core.ts::83::7",
+    "after": "actions/toolkit::4beda9cbc00ba6eefe387a937c21087ccb8ee9df::packages/core/src/core.ts::84::7",
+    "key": "ed7e6fb69460be463d963046e9ed0cd1e534eb5e2d2a8652e7c3f1c8ba9e5f30"
+  },
+  {
+    "id": "GHSA-c6f8-8r25-c4gc",
+    "project": "gatsbyjs/gatsby",
+    "file": "packages/gatsby/src/utils/start-server.ts",
+    "family": "path-traversal",
+    "before": "gatsbyjs/gatsby::18a47dadfdb0e38daf4371739ebaeb2593d3e6f6::packages/gatsby/src/utils/start-server.ts::63::7",
+    "after": "gatsbyjs/gatsby::ae5a654eb346b2e7a9d341b809b2f82d34c0f17c::packages/gatsby/src/utils/start-server.ts::64::7",
+    "key": "ef3898179d9e71fa741421323b24d455ebcc05354b48c7da90d45c38b31c6f5e"
+  },
+  {
+    "id": "GHSA-3f95-r44v-8mrg",
+    "project": "steveukx/git-js",
+    "file": "simple-git/src/lib/tasks/fetch.ts",
+    "family": "command-injection",
+    "before": "steveukx/git-js::e4ff6274c644dbcd7fdde2ba4078855c181dfd3c::simple-git/src/lib/tasks/fetch.ts::5::7",
+    "after": "steveukx/git-js::372efa0f5efacb49cfb60703b6adb8b2e58ed9f8::simple-git/src/lib/tasks/fetch.ts::11::7",
+    "key": "ef95ba8e9ab42128d2881e20edbc810553d9b978895864649cf78435e0fce57a"
+  },
+  {
+    "id": "GHSA-xrx9-gj26-5wx9",
+    "project": "imbrn/v8n",
+    "file": "src/v8n.js",
+    "family": "redos",
+    "before": "imbrn/v8n::472b06bd206c486f2035291e23ca7d4f603d2d13::src/v8n.js::174::13",
+    "after": "imbrn/v8n::92393862156fad190c05ec3f6e2bc73308dcd2f9::src/v8n.js::174::13",
+    "key": "efc9d1673b65c5364c4d0abbf8e3c35c77220788e4c9913b659d1ae66601d3eb"
+  },
+  {
+    "id": "GHSA-f6v4-cf5j-vf3w",
+    "project": "lukeed/dset",
+    "file": "src/merge.js",
+    "family": "prototype-pollution",
+    "before": "lukeed/dset::48f14a1a4b2985c30663133e4699ddab69a393ac::src/merge.js::18::7",
+    "after": "lukeed/dset::16d6154e085bef01e99f01330e5a421a7f098afa::src/merge.js::18::7",
+    "key": "efe4ea0c39b5446d74b8750cdefe086bba576ea57fb0372dd825eee6856adc20"
+  },
+  {
+    "id": "GHSA-vj54-72f3-p5jv",
+    "project": "sveltejs/devalue",
+    "file": "src/parse.js",
+    "family": "prototype-pollution",
+    "before": "sveltejs/devalue::02d20e8a792e5daa387b23816aba0170fec7437e::src/parse.js::18::7",
+    "after": "sveltejs/devalue::0623a47c9555b639c03ff1baea82951b2d9d1132::src/parse.js::18::7",
+    "key": "f170c1f5e786b41abc80b98ae1321d0e69723df8994b0c503603d84cb3491a4a"
+  },
+  {
+    "id": "GHSA-cf4h-3jhx-xvhq",
+    "project": "jashkenas/underscore",
+    "file": "modules/template.js",
+    "family": "code-injection",
+    "before": "jashkenas/underscore::ef646ccbbbd971e82719c83fc69f56a5585b3a01::modules/template.js::31::15",
+    "after": "jashkenas/underscore::4c73526d43838ad6ab43a6134728776632adeb66::modules/template.js::38::15",
+    "key": "f2548fd6e64a0bae1d5526e418480b700be33d59eb512053ff7065abd12a6907"
+  },
+  {
+    "id": "GHSA-74cr-77xc-8g6r",
+    "project": "apollographql/apollo-server",
+    "file": "packages/apollo-gateway/src/utilities/deepMerge.ts",
+    "family": "prototype-pollution",
+    "before": "apollographql/apollo-server::ce459ce979aacf8f3486804841127d7244646f03::packages/apollo-gateway/src/utilities/deepMerge.ts::3::7",
+    "after": "apollographql/apollo-server::69e4854543848f289f4a6ddcb9f962743432398c::packages/apollo-gateway/src/utilities/deepMerge.ts::3::7",
+    "key": "f27570db1cd0ba98ef73f2c95bfdd45b5b13764342a033ff7db9900f67f5457b"
+  },
+  {
+    "id": "GHSA-h6ch-v84p-w6p9",
+    "project": "kpdecker/jsdiff",
+    "file": "src/patch/parse.js",
+    "family": "redos",
+    "before": "kpdecker/jsdiff::a47aca9cb199d558e02ce406e9838356803e204f::src/patch/parse.js::1::7",
+    "after": "kpdecker/jsdiff::2aec4298639bf30fb88a00b356bf404d3551b8c0::src/patch/parse.js::1::7",
+    "key": "f34111e6b9eb6a71e6b3f2c72a5a319f8e5ef85de9e364cdae1fae3f2a5e79ba"
+  },
+  {
+    "id": "GHSA-f522-ffg8-j8r6",
+    "project": "mafintosh/is-my-json-valid",
+    "file": "index.js",
+    "family": "redos",
+    "before": "mafintosh/is-my-json-valid::314a36f98c9980680c0b8973d4b0ef58501a24c9::index.js::123::16",
+    "after": "mafintosh/is-my-json-valid::c3fc04fc455d40e9b29537f8e2c73a28ce106edb::index.js::128::16",
+    "key": "f38405039601e80e396b6f324b6fc3dac686d726d99dc6c4749e0fc767c0d9c2"
+  },
+  {
+    "id": "GHSA-f7f6-9jq7-3rqj",
+    "project": "remcohaszing/estree-util-value-to-estree",
+    "file": "src/estree-util-value-to-estree.ts",
+    "family": "prototype-pollution",
+    "before": "remcohaszing/estree-util-value-to-estree::392a5349bc606d3d05849ec9973230c745cdefdb::src/estree-util-value-to-estree.ts::404::7",
+    "after": "remcohaszing/estree-util-value-to-estree::d0c394fbc64bc55937ffe4e162b81f15ba506e55::src/estree-util-value-to-estree.ts::404::7",
+    "key": "f3d6bf58b784afbd88d9a1d7711ec7fa4ed3306d4ee3d163a7c4dab93dbb1357"
+  },
+  {
+    "id": "GHSA-884w-698f-927f",
+    "project": "zjonsson/node-unzipper",
+    "file": "lib/extract.js",
+    "family": "path-traversal",
+    "before": "zjonsson/node-unzipper::48bd69eaa3cbd30558bd218327ac103d1457e919::lib/extract.js::10::0",
+    "after": "zjonsson/node-unzipper::5f68901c2e2e062a5e0083a81d257eccea0eb760::lib/extract.js::10::0",
+    "key": "f54ae63262fa35e43fbe836f23c08ee666e9b67c3e7d2e446596e8d5480b150d"
+  },
+  {
+    "id": "GHSA-7qqq-gh2f-wq76",
+    "project": "voodoocreation/ts-deepmerge",
+    "file": "src/index.ts",
+    "family": "prototype-pollution",
+    "before": "voodoocreation/ts-deepmerge::cc56cc8f23fdd90abb6b8e916055d61cf8c92c34::src/index.ts::22::14",
+    "after": "voodoocreation/ts-deepmerge::9be5148773343c57be9de39728d6ead18eddf10b::src/index.ts::24::14",
+    "key": "f8022cfeb0949993e0d345a7045589cab8ca463d63b391a41017846027b75132"
+  },
+  {
+    "id": "GHSA-hwmc-4c8j-xxj7",
+    "project": "ciscoheat/sveltekit-superforms",
+    "file": "src/lib/traversal.ts",
+    "family": "prototype-pollution",
+    "before": "ciscoheat/sveltekit-superforms::58faeb9f7d9b73d8f9724a92519e6bb55a07f4ee::src/lib/traversal.ts::47::7",
+    "after": "ciscoheat/sveltekit-superforms::4a1310dd1a94176bb22036662c530dad48059ca4::src/lib/traversal.ts::47::7",
+    "key": "f8c80c8bcb8a3ce715b97e306676aad2a255bc788f85de01c5d17df8aa51a0c6"
+  },
+  {
+    "id": "GHSA-hf66-r44g-p7j9",
+    "project": "handsontable/handsontable",
+    "file": "src/helpers/number.js",
+    "family": "redos",
+    "before": "handsontable/handsontable::200244a8dadd15b6c413a2000bcff0a069445d87::src/helpers/number.js::8::7",
+    "after": "handsontable/handsontable::7323f3d08b4c85e6d92f8511c849d2b1821aadcc::src/helpers/number.js::19::7",
+    "key": "fa4c0571f64fa2abdab8711b4e7e61c8350367aee650e03503004abc02ca3042"
+  },
+  {
+    "id": "GHSA-m34x-wgrh-g897",
+    "project": "vercel/next.js",
+    "file": "server/index.js",
+    "family": "path-traversal",
+    "before": "vercel/next.js::b5739d53614de76b937435ae1ef7867d40c9dac3::server/index.js::122::2",
+    "after": "vercel/next.js::0b6575b47085e4fd86ed657ee66f5136a650acdf::server/index.js::122::2",
+    "key": "fda6b6d2e57064955018aaa05ba9326b9d845b71aa70a331dc3aa7b5d9a9aea1"
+  },
+  {
+    "id": "GHSA-65fc-cr5f-v7r2",
+    "project": "sunnyadn/js-toml",
+    "file": "src/load/interpreter.ts",
+    "family": "prototype-pollution",
+    "before": "sunnyadn/js-toml::3c6e52b3bde07dde2202f98ac431aaa4cfffcb1e::src/load/interpreter.ts::37::2",
+    "after": "sunnyadn/js-toml::b125910a3f094b744c9c3571360d4b9e3a472f66::src/load/interpreter.ts::40::2",
+    "key": "ff32ba90340188249f76a54cfd398eaed02198f91b7954e421e56d1601792491"
+  },
+  {
+    "id": "GHSA-4x6g-3cmx-w76r",
+    "project": "snyk/snyk-hex-plugin",
+    "file": "lib/sub-process.ts",
+    "family": "command-injection",
+    "before": "snyk/snyk-hex-plugin::86090ee55478807bc099a662832539a169ca56c1::lib/sub-process.ts::4::7",
+    "after": "snyk/snyk-hex-plugin::e8dd2a330b40d7fc0ab47e34413e80a0146d7ac3::lib/sub-process.ts::5::7",
+    "key": "ff75a32f58b3f1c42715bbaea9f9dfa74f00481f41408e3886c957507fbb44e4"
+  },
+  {
+    "id": "GHSA-p3vf-v8qc-cwcr",
+    "project": "cure53/dompurify",
+    "file": "src/utils.js",
+    "family": "prototype-pollution",
+    "before": "cure53/dompurify::24d2a7ff6f39e702b90468293400674ebb93b388::src/utils.js::87::7",
+    "after": "cure53/dompurify::d1dd0374caef2b4c56c3bd09fe1988c3479166dc::src/utils.js::87::7",
+    "key": "ffd711f1935f41286a67f5caf54c5b9f1c174cdb6a56f79428b9b299b2e8b293"
+  }
+]

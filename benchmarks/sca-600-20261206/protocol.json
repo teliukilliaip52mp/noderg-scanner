@@ -1,0 +1,19 @@
+{
+  "createdAt": "2026-12-05T22:12:52.788Z",
+  "seed": 20261206,
+  "wanted": 600,
+  "selection": "Seeded SHA-256 advisory order from the pinned official OSV npm snapshot. One advisory per package; first 600 published packages with an OSV SEMVER affected/fixed release pair. Versions must occur in the npm compact packument. Pick the latest stable affected version below the earliest available stable fixed event. No provider detections or scanner results used in selection.",
+  "unit": "600 distinct advisory identities in 600 packages; 1200 paired direct-version observations. Repeated lock formats or scans are not new advisories.",
+  "reference": "Pinned OSV affected ranges define labels; npm only corroborates release publication. NodeRG and npm audit share the npm advisory source.",
+  "snapshot": {
+    "url": "https://osv-vulnerabilities.storage.googleapis.com/npm/all.zip",
+    "bytes": 223352111,
+    "sha256": "1c54e43539918680acf4437a51fa2c6b9372f93659353e4b98c7af1346b2d65f",
+    "etag": "\"dc6ccbadcde9ba8e7cf27d09eedc0cb0\"",
+    "googleHash": "crc32c=6TxIKg==, md5=3GzLrc3puo588n0J7twMsA==",
+    "lastModified": "Fri, 04 Dec 2026 12:34:13 GMT",
+    "downloadedAt": "2026-12-04T12:58:25.363Z"
+  },
+  "detectorHash": "10ad67919db8f4264a0d0f45c1039456867038e477e6abe6439cd0e6101f38ce",
+  "limitations": "Constructed registry inventories, not 600 deployed applications or exploit confirmations."
+}

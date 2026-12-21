@@ -1,0 +1,88 @@
+{
+  "name": "node-vulnerability-analyzer-prototype",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Research prototype for dependency and AST analysis of Node.js applications",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": "^24.11.0 || >=26.0.0"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./ai": {
+      "types": "./dist/ai.d.ts",
+      "import": "./dist/ai.js"
+    },
+    "./sources": {
+      "types": "./dist/source-scan.d.ts",
+      "import": "./dist/source-scan.js"
+    },
+    "./rules": {
+      "types": "./dist/rule-catalog.d.ts",
+      "import": "./dist/rule-catalog.js"
+    },
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./ai-settings": {
+      "types": "./dist/ai-settings.d.ts",
+      "import": "./dist/ai-settings.js"
+    },
+    "./guidance": {
+      "types": "./dist/ai-guidance.d.ts",
+      "import": "./dist/ai-guidance.js"
+    }
+  },
+  "bin": {
+    "node-vuln": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "docs/RULES.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "pretest": "npm run build",
+    "test": "node --test tests/*.test.mjs",
+    "test:coverage": "npm run build && node scripts/test-coverage.mjs",
+    "package:smoke": "npm run build && node scripts/package-smoke.mjs",
+    "ai:smoke": "npm run build && node scripts/ai-smoke.mjs",
+    "integrations:check": "node scripts/check-integrations.mjs",
+    "lint": "eslint src",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm test",
+    "demo": "npm run build && node scripts/demo.mjs",
+    "demo:offline": "npm run build && node scripts/demo.mjs --offline",
+    "demo:fixed": "npm run build && node dist/cli.js scan examples/fixed-project --offline",
+    "web:setup": "npm --prefix apps/web ci && npm --prefix apps/web run configure",
+    "web:dev": "npm run build && npm --prefix apps/web run dev",
+    "web:build": "npm run build && npm --prefix apps/web run build",
+    "prepack": "npm run build",
+    "ai:quality": "npm run build && node scripts/ai-quality-smoke.mjs",
+    "check:repository": "node scripts/check-repository.mjs"
+  },
+  "dependencies": {
+    "@babel/parser": "8.0.7",
+    "@babel/traverse": "8.0.7",
+    "@typescript-eslint/parser": "8.71.1",
+    "@yarnpkg/parsers": "3.1.0",
+    "eslint": "10.12.0",
+    "eslint-plugin-security": "4.2.0",
+    "semver": "7.8.5",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.19.2",
+    "@types/semver": "7.8.0",
+    "prettier": "3.9.10",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.71.1"
+  }
+}

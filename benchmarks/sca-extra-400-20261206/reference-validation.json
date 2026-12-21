@@ -1,0 +1,7208 @@
+{
+  "checkedAt": "2026-12-05T22:52:30.755Z",
+  "observations": 800,
+  "failures": [],
+  "all": [
+    {
+      "caseKey": "H001",
+      "id": "GHSA-282f-qqgm-c34q",
+      "package": "jsonpointer",
+      "variant": "vulnerable",
+      "version": "4.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H001",
+      "id": "GHSA-282f-qqgm-c34q",
+      "package": "jsonpointer",
+      "variant": "fixed",
+      "version": "5.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H002",
+      "id": "GHSA-j4r7-8ph4-43g3",
+      "package": "faf-mcp",
+      "variant": "vulnerable",
+      "version": "2.1.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H002",
+      "id": "GHSA-j4r7-8ph4-43g3",
+      "package": "faf-mcp",
+      "variant": "fixed",
+      "version": "2.1.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H003",
+      "id": "GHSA-rvq5-wwqv-78pq",
+      "package": "@modelcontextprotocol/server-legacy",
+      "variant": "vulnerable",
+      "version": "2.3.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H003",
+      "id": "GHSA-rvq5-wwqv-78pq",
+      "package": "@modelcontextprotocol/server-legacy",
+      "variant": "fixed",
+      "version": "2.3.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H004",
+      "id": "GHSA-x288-3778-4hhx",
+      "package": "@angular/ssr",
+      "variant": "vulnerable",
+      "version": "20.3.16",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H004",
+      "id": "GHSA-x288-3778-4hhx",
+      "package": "@angular/ssr",
+      "variant": "fixed",
+      "version": "20.3.17",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H005",
+      "id": "GHSA-r87g-78mx-3wg4",
+      "package": "@wonderwhy-er/desktop-commander",
+      "variant": "vulnerable",
+      "version": "0.2.38",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H005",
+      "id": "GHSA-r87g-78mx-3wg4",
+      "package": "@wonderwhy-er/desktop-commander",
+      "variant": "fixed",
+      "version": "0.2.39",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H006",
+      "id": "GHSA-4c35-wcg5-mm9h",
+      "package": "next-intl",
+      "variant": "vulnerable",
+      "version": "4.9.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H006",
+      "id": "GHSA-4c35-wcg5-mm9h",
+      "package": "next-intl",
+      "variant": "fixed",
+      "version": "4.9.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H007",
+      "id": "GHSA-hr2v-3952-633q",
+      "package": "deep-extend",
+      "variant": "vulnerable",
+      "version": "0.5.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H007",
+      "id": "GHSA-hr2v-3952-633q",
+      "package": "deep-extend",
+      "variant": "fixed",
+      "version": "0.5.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H008",
+      "id": "GHSA-f9xv-q969-pqx4",
+      "package": "yaml",
+      "variant": "vulnerable",
+      "version": "2.2.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H008",
+      "id": "GHSA-f9xv-q969-pqx4",
+      "package": "yaml",
+      "variant": "fixed",
+      "version": "2.2.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H009",
+      "id": "GHSA-j3rh-8vwq-wh84",
+      "package": "generator-jhipster-kotlin",
+      "variant": "vulnerable",
+      "version": "1.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H009",
+      "id": "GHSA-j3rh-8vwq-wh84",
+      "package": "generator-jhipster-kotlin",
+      "variant": "fixed",
+      "version": "1.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H010",
+      "id": "GHSA-j32j-2hxv-rqf7",
+      "package": "libpq",
+      "variant": "vulnerable",
+      "version": "1.8.9",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H010",
+      "id": "GHSA-j32j-2hxv-rqf7",
+      "package": "libpq",
+      "variant": "fixed",
+      "version": "1.8.10",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H011",
+      "id": "GHSA-p82g-2xpp-m5r3",
+      "package": "dojo",
+      "variant": "vulnerable",
+      "version": "1.8.14",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H011",
+      "id": "GHSA-p82g-2xpp-m5r3",
+      "package": "dojo",
+      "variant": "fixed",
+      "version": "1.9.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H012",
+      "id": "GHSA-vgrx-w6rg-8fqf",
+      "package": "jwt-simple",
+      "variant": "vulnerable",
+      "version": "0.3.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H012",
+      "id": "GHSA-vgrx-w6rg-8fqf",
+      "package": "jwt-simple",
+      "variant": "fixed",
+      "version": "0.3.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H013",
+      "id": "GHSA-rqwh-c535-j9hw",
+      "package": "js-given",
+      "variant": "vulnerable",
+      "version": "0.0.17",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H013",
+      "id": "GHSA-rqwh-c535-j9hw",
+      "package": "js-given",
+      "variant": "fixed",
+      "version": "0.0.18",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H014",
+      "id": "GHSA-45c6-75p6-83cc",
+      "package": "fast-xml-builder",
+      "variant": "vulnerable",
+      "version": "1.1.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H014",
+      "id": "GHSA-45c6-75p6-83cc",
+      "package": "fast-xml-builder",
+      "variant": "fixed",
+      "version": "1.1.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H015",
+      "id": "GHSA-g9c2-gf25-3x67",
+      "package": "@tinacms/graphql",
+      "variant": "vulnerable",
+      "version": "2.2.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H015",
+      "id": "GHSA-g9c2-gf25-3x67",
+      "package": "@tinacms/graphql",
+      "variant": "fixed",
+      "version": "2.2.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H016",
+      "id": "GHSA-95m3-7q98-8xr5",
+      "package": "sha.js",
+      "variant": "vulnerable",
+      "version": "2.4.11",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H016",
+      "id": "GHSA-95m3-7q98-8xr5",
+      "package": "sha.js",
+      "variant": "fixed",
+      "version": "2.4.12",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H017",
+      "id": "GHSA-94hh-pjjg-rwmr",
+      "package": "jose-browser-runtime",
+      "variant": "vulnerable",
+      "version": "3.11.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H017",
+      "id": "GHSA-94hh-pjjg-rwmr",
+      "package": "jose-browser-runtime",
+      "variant": "fixed",
+      "version": "3.11.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H018",
+      "id": "GHSA-2h3h-q99f-3fhc",
+      "package": "@npmcli/arborist",
+      "variant": "vulnerable",
+      "version": "2.8.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H018",
+      "id": "GHSA-2h3h-q99f-3fhc",
+      "package": "@npmcli/arborist",
+      "variant": "fixed",
+      "version": "2.8.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H019",
+      "id": "GHSA-4328-8hgf-7wjr",
+      "package": "npm",
+      "variant": "vulnerable",
+      "version": "6.13.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H019",
+      "id": "GHSA-4328-8hgf-7wjr",
+      "package": "npm",
+      "variant": "fixed",
+      "version": "6.13.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H020",
+      "id": "GHSA-x5rq-j2xg-h7qm",
+      "package": "lodash-amd",
+      "variant": "vulnerable",
+      "version": "4.17.10",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H020",
+      "id": "GHSA-x5rq-j2xg-h7qm",
+      "package": "lodash-amd",
+      "variant": "fixed",
+      "version": "4.17.11",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H021",
+      "id": "GHSA-jx6q-fq9h-6g7q",
+      "package": "tts-api",
+      "variant": "vulnerable",
+      "version": "2.1.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H021",
+      "id": "GHSA-jx6q-fq9h-6g7q",
+      "package": "tts-api",
+      "variant": "fixed",
+      "version": "2.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H022",
+      "id": "GHSA-xj6r-2jpm-qvxp",
+      "package": "@asyncapi/java-spring-cloud-stream-template",
+      "variant": "vulnerable",
+      "version": "0.6.9",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H022",
+      "id": "GHSA-xj6r-2jpm-qvxp",
+      "package": "@asyncapi/java-spring-cloud-stream-template",
+      "variant": "fixed",
+      "version": "0.7.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H023",
+      "id": "GHSA-x9rp-7wh3-2rj5",
+      "package": "@enspirit/elo",
+      "variant": "vulnerable",
+      "version": "1.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H023",
+      "id": "GHSA-x9rp-7wh3-2rj5",
+      "package": "@enspirit/elo",
+      "variant": "fixed",
+      "version": "1.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H024",
+      "id": "GHSA-m28w-2pqf-7qgj",
+      "package": "webpack-dev-server",
+      "variant": "vulnerable",
+      "version": "5.2.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H024",
+      "id": "GHSA-m28w-2pqf-7qgj",
+      "package": "webpack-dev-server",
+      "variant": "fixed",
+      "version": "5.2.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H025",
+      "id": "GHSA-8wgc-jjvv-cv6v",
+      "package": "loopback",
+      "variant": "vulnerable",
+      "version": "3.21.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H025",
+      "id": "GHSA-8wgc-jjvv-cv6v",
+      "package": "loopback",
+      "variant": "fixed",
+      "version": "3.22.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H026",
+      "id": "GHSA-jxx9-px88-pj69",
+      "package": "n8n-mcp",
+      "variant": "vulnerable",
+      "version": "2.51.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H026",
+      "id": "GHSA-jxx9-px88-pj69",
+      "package": "n8n-mcp",
+      "variant": "fixed",
+      "version": "2.51.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H027",
+      "id": "GHSA-xgjw-pm74-86q4",
+      "package": "@sigstore/verify",
+      "variant": "vulnerable",
+      "version": "3.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H027",
+      "id": "GHSA-xgjw-pm74-86q4",
+      "package": "@sigstore/verify",
+      "variant": "fixed",
+      "version": "3.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H028",
+      "id": "GHSA-jrmj-c5cx-3cw6",
+      "package": "@angular/compiler",
+      "variant": "vulnerable",
+      "version": "20.3.15",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H028",
+      "id": "GHSA-jrmj-c5cx-3cw6",
+      "package": "@angular/compiler",
+      "variant": "fixed",
+      "version": "20.3.16",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H029",
+      "id": "GHSA-5pr6-crvp-2j9f",
+      "package": "opencc",
+      "variant": "vulnerable",
+      "version": "1.1.8",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H029",
+      "id": "GHSA-5pr6-crvp-2j9f",
+      "package": "opencc",
+      "variant": "fixed",
+      "version": "1.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H030",
+      "id": "GHSA-g54f-66mw-hv66",
+      "package": "agnai",
+      "variant": "vulnerable",
+      "version": "1.0.329",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H030",
+      "id": "GHSA-g54f-66mw-hv66",
+      "package": "agnai",
+      "variant": "fixed",
+      "version": "1.0.330",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H031",
+      "id": "GHSA-7qm7-455j-5p63",
+      "package": "enclave-vm",
+      "variant": "vulnerable",
+      "version": "2.6.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H031",
+      "id": "GHSA-7qm7-455j-5p63",
+      "package": "enclave-vm",
+      "variant": "fixed",
+      "version": "2.7.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H032",
+      "id": "GHSA-qc22-qwm9-j8rx",
+      "package": "npm-groovy-lint",
+      "variant": "vulnerable",
+      "version": "9.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H032",
+      "id": "GHSA-qc22-qwm9-j8rx",
+      "package": "npm-groovy-lint",
+      "variant": "fixed",
+      "version": "9.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H033",
+      "id": "GHSA-w7q9-p3jq-fmhm",
+      "package": "jpeg-js",
+      "variant": "vulnerable",
+      "version": "0.3.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H033",
+      "id": "GHSA-w7q9-p3jq-fmhm",
+      "package": "jpeg-js",
+      "variant": "fixed",
+      "version": "0.4.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H034",
+      "id": "GHSA-xhm9-gwgw-3q2q",
+      "package": "@payloadcms/plugin-multi-tenant",
+      "variant": "vulnerable",
+      "version": "3.89.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H034",
+      "id": "GHSA-xhm9-gwgw-3q2q",
+      "package": "@payloadcms/plugin-multi-tenant",
+      "variant": "fixed",
+      "version": "3.90.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H035",
+      "id": "GHSA-4p55-xj37-fx7g",
+      "package": "strapi-plugin-content-type-builder",
+      "variant": "vulnerable",
+      "version": "3.2.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H035",
+      "id": "GHSA-4p55-xj37-fx7g",
+      "package": "strapi-plugin-content-type-builder",
+      "variant": "fixed",
+      "version": "3.2.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H036",
+      "id": "GHSA-r3xc-47qg-h929",
+      "package": "@ionic/core",
+      "variant": "vulnerable",
+      "version": "4.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H036",
+      "id": "GHSA-r3xc-47qg-h929",
+      "package": "@ionic/core",
+      "variant": "fixed",
+      "version": "4.2.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H037",
+      "id": "GHSA-c35v-qwqg-87jc",
+      "package": "express-basic-auth",
+      "variant": "vulnerable",
+      "version": "1.1.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H037",
+      "id": "GHSA-c35v-qwqg-87jc",
+      "package": "express-basic-auth",
+      "variant": "fixed",
+      "version": "1.1.7",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H038",
+      "id": "GHSA-9c4h-3f7h-322r",
+      "package": "ses",
+      "variant": "vulnerable",
+      "version": "0.13.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H038",
+      "id": "GHSA-9c4h-3f7h-322r",
+      "package": "ses",
+      "variant": "fixed",
+      "version": "0.13.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H039",
+      "id": "GHSA-6qpr-9mc5-7gch",
+      "package": "async-git",
+      "variant": "vulnerable",
+      "version": "1.13.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H039",
+      "id": "GHSA-6qpr-9mc5-7gch",
+      "package": "async-git",
+      "variant": "fixed",
+      "version": "1.13.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H040",
+      "id": "GHSA-hhfg-6hfc-rvxm",
+      "package": "jsoneditor",
+      "variant": "vulnerable",
+      "version": "9.5.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H040",
+      "id": "GHSA-hhfg-6hfc-rvxm",
+      "package": "jsoneditor",
+      "variant": "fixed",
+      "version": "9.5.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H041",
+      "id": "GHSA-8w65-xjc5-9w79",
+      "package": "node-red",
+      "variant": "vulnerable",
+      "version": "0.20.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H041",
+      "id": "GHSA-8w65-xjc5-9w79",
+      "package": "node-red",
+      "variant": "fixed",
+      "version": "0.20.8",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H042",
+      "id": "GHSA-pq37-4c4g-v38c",
+      "package": "vditor",
+      "variant": "vulnerable",
+      "version": "3.8.10",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H042",
+      "id": "GHSA-pq37-4c4g-v38c",
+      "package": "vditor",
+      "variant": "fixed",
+      "version": "3.8.11",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H043",
+      "id": "GHSA-f7ph-p5rv-phw2",
+      "package": "nunjucks",
+      "variant": "vulnerable",
+      "version": "2.4.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H043",
+      "id": "GHSA-f7ph-p5rv-phw2",
+      "package": "nunjucks",
+      "variant": "fixed",
+      "version": "2.4.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H044",
+      "id": "GHSA-xjh9-v7x6-24jw",
+      "package": "@fastify/busboy",
+      "variant": "vulnerable",
+      "version": "3.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H044",
+      "id": "GHSA-xjh9-v7x6-24jw",
+      "package": "@fastify/busboy",
+      "variant": "fixed",
+      "version": "3.2.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H045",
+      "id": "GHSA-j827-6rgf-9629",
+      "package": "layui",
+      "variant": "vulnerable",
+      "version": "2.9.16",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H045",
+      "id": "GHSA-j827-6rgf-9629",
+      "package": "layui",
+      "variant": "fixed",
+      "version": "2.9.17",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H046",
+      "id": "GHSA-crf7-fvjx-863q",
+      "package": "zero",
+      "variant": "vulnerable",
+      "version": "1.0.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H046",
+      "id": "GHSA-crf7-fvjx-863q",
+      "package": "zero",
+      "variant": "fixed",
+      "version": "1.0.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H047",
+      "id": "GHSA-34w8-mcwr-vg29",
+      "package": "codeceptjs",
+      "variant": "vulnerable",
+      "version": "3.7.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H047",
+      "id": "GHSA-34w8-mcwr-vg29",
+      "package": "codeceptjs",
+      "variant": "fixed",
+      "version": "3.7.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H048",
+      "id": "GHSA-2cp6-34r9-54xx",
+      "package": "makerjs",
+      "variant": "vulnerable",
+      "version": "0.19.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H048",
+      "id": "GHSA-2cp6-34r9-54xx",
+      "package": "makerjs",
+      "variant": "fixed",
+      "version": "0.19.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H049",
+      "id": "GHSA-x6wp-rfwh-hcx7",
+      "package": "content",
+      "variant": "vulnerable",
+      "version": "3.0.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H049",
+      "id": "GHSA-x6wp-rfwh-hcx7",
+      "package": "content",
+      "variant": "fixed",
+      "version": "3.0.7",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H050",
+      "id": "GHSA-88q3-gch3-5396",
+      "package": "install-artifact-from-github",
+      "variant": "vulnerable",
+      "version": "1.6.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H050",
+      "id": "GHSA-88q3-gch3-5396",
+      "package": "install-artifact-from-github",
+      "variant": "fixed",
+      "version": "1.7.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H051",
+      "id": "GHSA-86wf-436m-h424",
+      "package": "http-proxy-agent",
+      "variant": "vulnerable",
+      "version": "2.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H051",
+      "id": "GHSA-86wf-436m-h424",
+      "package": "http-proxy-agent",
+      "variant": "fixed",
+      "version": "2.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H052",
+      "id": "GHSA-h452-7996-h45h",
+      "package": "cookiejar",
+      "variant": "vulnerable",
+      "version": "2.1.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H052",
+      "id": "GHSA-h452-7996-h45h",
+      "package": "cookiejar",
+      "variant": "fixed",
+      "version": "2.1.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H053",
+      "id": "GHSA-v6pj-gxxw-phfw",
+      "package": "mariadb",
+      "variant": "vulnerable",
+      "version": "3.2.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H053",
+      "id": "GHSA-v6pj-gxxw-phfw",
+      "package": "mariadb",
+      "variant": "fixed",
+      "version": "3.2.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H054",
+      "id": "GHSA-jhq3-57xh-6643",
+      "package": "flintcms",
+      "variant": "vulnerable",
+      "version": "1.1.9",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H054",
+      "id": "GHSA-jhq3-57xh-6643",
+      "package": "flintcms",
+      "variant": "fixed",
+      "version": "1.1.10",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H055",
+      "id": "GHSA-vr5m-3h59-7jcp",
+      "package": "think-helper",
+      "variant": "vulnerable",
+      "version": "1.1.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H055",
+      "id": "GHSA-vr5m-3h59-7jcp",
+      "package": "think-helper",
+      "variant": "fixed",
+      "version": "1.1.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H056",
+      "id": "GHSA-mm4f-47ch-f7hx",
+      "package": "kill-by-port",
+      "variant": "vulnerable",
+      "version": "0.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H056",
+      "id": "GHSA-mm4f-47ch-f7hx",
+      "package": "kill-by-port",
+      "variant": "fixed",
+      "version": "0.0.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H057",
+      "id": "GHSA-4fh9-h7wg-q85m",
+      "package": "mdast-util-to-hast",
+      "variant": "vulnerable",
+      "version": "13.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H057",
+      "id": "GHSA-4fh9-h7wg-q85m",
+      "package": "mdast-util-to-hast",
+      "variant": "fixed",
+      "version": "13.2.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H058",
+      "id": "GHSA-99f4-grh7-6pcq",
+      "package": "@grpc/grpc-js",
+      "variant": "vulnerable",
+      "version": "1.11.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H058",
+      "id": "GHSA-99f4-grh7-6pcq",
+      "package": "@grpc/grpc-js",
+      "variant": "fixed",
+      "version": "1.11.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H059",
+      "id": "GHSA-m33v-338h-4v9f",
+      "package": "@node-red/runtime",
+      "variant": "vulnerable",
+      "version": "1.2.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H059",
+      "id": "GHSA-m33v-338h-4v9f",
+      "package": "@node-red/runtime",
+      "variant": "fixed",
+      "version": "1.2.8",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H060",
+      "id": "GHSA-6g33-8w2q-4hxv",
+      "package": "robots-txt-guard",
+      "variant": "vulnerable",
+      "version": "1.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H060",
+      "id": "GHSA-6g33-8w2q-4hxv",
+      "package": "robots-txt-guard",
+      "variant": "fixed",
+      "version": "1.0.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H061",
+      "id": "GHSA-hw46-vg6w-88fj",
+      "package": "replicator",
+      "variant": "vulnerable",
+      "version": "1.0.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H061",
+      "id": "GHSA-hw46-vg6w-88fj",
+      "package": "replicator",
+      "variant": "fixed",
+      "version": "1.0.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H062",
+      "id": "GHSA-4xm8-rg9h-jhq2",
+      "package": "@signalk/resources-provider",
+      "variant": "vulnerable",
+      "version": "1.5.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H062",
+      "id": "GHSA-4xm8-rg9h-jhq2",
+      "package": "@signalk/resources-provider",
+      "variant": "fixed",
+      "version": "1.5.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H063",
+      "id": "GHSA-6rjc-4pwr-3vp7",
+      "package": "iobroker.web",
+      "variant": "vulnerable",
+      "version": "2.4.9",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H063",
+      "id": "GHSA-6rjc-4pwr-3vp7",
+      "package": "iobroker.web",
+      "variant": "fixed",
+      "version": "2.4.10",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H064",
+      "id": "GHSA-hm7f-rq7q-j9xp",
+      "package": "@builder.io/qwik",
+      "variant": "vulnerable",
+      "version": "0.16.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H064",
+      "id": "GHSA-hm7f-rq7q-j9xp",
+      "package": "@builder.io/qwik",
+      "variant": "fixed",
+      "version": "0.16.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H065",
+      "id": "GHSA-32j9-6qqm-mq9g",
+      "package": "node-lmdb",
+      "variant": "vulnerable",
+      "version": "0.9.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H065",
+      "id": "GHSA-32j9-6qqm-mq9g",
+      "package": "node-lmdb",
+      "variant": "fixed",
+      "version": "0.9.7",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H066",
+      "id": "GHSA-4936-9hrh-qqpw",
+      "package": "@tinacms/cli",
+      "variant": "vulnerable",
+      "version": "2.4.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H066",
+      "id": "GHSA-4936-9hrh-qqpw",
+      "package": "@tinacms/cli",
+      "variant": "fixed",
+      "version": "2.4.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H067",
+      "id": "GHSA-x9fj-57fh-c8wq",
+      "package": "@marko/runtime-tags",
+      "variant": "vulnerable",
+      "version": "6.0.163",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H067",
+      "id": "GHSA-x9fj-57fh-c8wq",
+      "package": "@marko/runtime-tags",
+      "variant": "fixed",
+      "version": "6.0.164",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H068",
+      "id": "GHSA-9pw5-wx67-q964",
+      "package": "@sequa-ai/sequa-mcp",
+      "variant": "vulnerable",
+      "version": "1.0.13",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H068",
+      "id": "GHSA-9pw5-wx67-q964",
+      "package": "@sequa-ai/sequa-mcp",
+      "variant": "fixed",
+      "version": "1.0.14",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H069",
+      "id": "GHSA-xxv7-2vv3-h682",
+      "package": "trigger.dev",
+      "variant": "vulnerable",
+      "version": "4.5.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H069",
+      "id": "GHSA-xxv7-2vv3-h682",
+      "package": "trigger.dev",
+      "variant": "fixed",
+      "version": "4.5.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H070",
+      "id": "GHSA-97gv-3p2c-xw7j",
+      "package": "i18n-node-angular",
+      "variant": "vulnerable",
+      "version": "1.3.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H070",
+      "id": "GHSA-97gv-3p2c-xw7j",
+      "package": "i18n-node-angular",
+      "variant": "fixed",
+      "version": "1.4.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H071",
+      "id": "GHSA-vvh2-82c7-ppfg",
+      "package": "network",
+      "variant": "vulnerable",
+      "version": "0.6.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H071",
+      "id": "GHSA-vvh2-82c7-ppfg",
+      "package": "network",
+      "variant": "fixed",
+      "version": "0.7.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H072",
+      "id": "GHSA-3q26-f695-pp76",
+      "package": "@cyanheads/git-mcp-server",
+      "variant": "vulnerable",
+      "version": "2.1.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H072",
+      "id": "GHSA-3q26-f695-pp76",
+      "package": "@cyanheads/git-mcp-server",
+      "variant": "fixed",
+      "version": "2.1.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H073",
+      "id": "GHSA-rc4q-9m69-gqp8",
+      "package": "fastify-csrf",
+      "variant": "vulnerable",
+      "version": "3.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H073",
+      "id": "GHSA-rc4q-9m69-gqp8",
+      "package": "fastify-csrf",
+      "variant": "fixed",
+      "version": "3.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H074",
+      "id": "GHSA-5f97-h2c2-826q",
+      "package": "@apidevtools/json-schema-ref-parser",
+      "variant": "vulnerable",
+      "version": "11.1.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H074",
+      "id": "GHSA-5f97-h2c2-826q",
+      "package": "@apidevtools/json-schema-ref-parser",
+      "variant": "fixed",
+      "version": "11.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H075",
+      "id": "GHSA-8c93-4hch-xgxp",
+      "package": "wrangler",
+      "variant": "vulnerable",
+      "version": "2.20.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H075",
+      "id": "GHSA-8c93-4hch-xgxp",
+      "package": "wrangler",
+      "variant": "fixed",
+      "version": "2.20.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H076",
+      "id": "GHSA-gp6m-x9vw-5c5x",
+      "package": "@backstage/plugin-catalog-backend-module-gitlab",
+      "variant": "vulnerable",
+      "version": "0.8.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H076",
+      "id": "GHSA-gp6m-x9vw-5c5x",
+      "package": "@backstage/plugin-catalog-backend-module-gitlab",
+      "variant": "fixed",
+      "version": "0.8.7",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H077",
+      "id": "GHSA-gjh4-fcv3-whpq",
+      "package": "webtorrent",
+      "variant": "vulnerable",
+      "version": "0.107.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H077",
+      "id": "GHSA-gjh4-fcv3-whpq",
+      "package": "webtorrent",
+      "variant": "fixed",
+      "version": "0.107.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H078",
+      "id": "GHSA-6475-r3vj-m8vf",
+      "package": "@smithy/config-resolver",
+      "variant": "vulnerable",
+      "version": "4.3.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H078",
+      "id": "GHSA-6475-r3vj-m8vf",
+      "package": "@smithy/config-resolver",
+      "variant": "fixed",
+      "version": "4.4.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H079",
+      "id": "GHSA-6qvv-pj99-48qm",
+      "package": "@adonisjs/core",
+      "variant": "vulnerable",
+      "version": "7.3.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H079",
+      "id": "GHSA-6qvv-pj99-48qm",
+      "package": "@adonisjs/core",
+      "variant": "fixed",
+      "version": "7.3.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H080",
+      "id": "GHSA-ggv3-vmgw-xv2q",
+      "package": "@tanstack/form-core",
+      "variant": "vulnerable",
+      "version": "0.42.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H080",
+      "id": "GHSA-ggv3-vmgw-xv2q",
+      "package": "@tanstack/form-core",
+      "variant": "fixed",
+      "version": "0.42.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H081",
+      "id": "GHSA-84cm-v6jp-gjmr",
+      "package": "git-diff-apply",
+      "variant": "vulnerable",
+      "version": "0.22.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H081",
+      "id": "GHSA-84cm-v6jp-gjmr",
+      "package": "git-diff-apply",
+      "variant": "fixed",
+      "version": "0.22.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H082",
+      "id": "GHSA-gxw4-4fc5-9gr5",
+      "package": "figma-developer-mcp",
+      "variant": "vulnerable",
+      "version": "0.6.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H082",
+      "id": "GHSA-gxw4-4fc5-9gr5",
+      "package": "figma-developer-mcp",
+      "variant": "fixed",
+      "version": "0.6.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H083",
+      "id": "GHSA-f598-mfpv-gmfx",
+      "package": "sequelize",
+      "variant": "vulnerable",
+      "version": "6.28.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H083",
+      "id": "GHSA-f598-mfpv-gmfx",
+      "package": "sequelize",
+      "variant": "fixed",
+      "version": "6.29.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H084",
+      "id": "GHSA-prmx-7v35-7q82",
+      "package": "a11y-mcp",
+      "variant": "vulnerable",
+      "version": "1.0.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H084",
+      "id": "GHSA-prmx-7v35-7q82",
+      "package": "a11y-mcp",
+      "variant": "fixed",
+      "version": "1.0.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H085",
+      "id": "GHSA-xr53-m937-jr9c",
+      "package": "ngx-md",
+      "variant": "vulnerable",
+      "version": "6.0.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H085",
+      "id": "GHSA-xr53-m937-jr9c",
+      "package": "ngx-md",
+      "variant": "fixed",
+      "version": "6.0.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H086",
+      "id": "GHSA-c4rh-4376-gff4",
+      "package": "aws-iot-device-sdk-v2",
+      "variant": "vulnerable",
+      "version": "1.5.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H086",
+      "id": "GHSA-c4rh-4376-gff4",
+      "package": "aws-iot-device-sdk-v2",
+      "variant": "fixed",
+      "version": "1.5.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H087",
+      "id": "GHSA-wp32-wq34-2rqh",
+      "package": "dijit",
+      "variant": "vulnerable",
+      "version": "1.13.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H087",
+      "id": "GHSA-wp32-wq34-2rqh",
+      "package": "dijit",
+      "variant": "fixed",
+      "version": "1.13.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H088",
+      "id": "GHSA-4jqc-8m5r-9rpr",
+      "package": "set-value",
+      "variant": "vulnerable",
+      "version": "3.0.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H088",
+      "id": "GHSA-4jqc-8m5r-9rpr",
+      "package": "set-value",
+      "variant": "fixed",
+      "version": "3.0.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H089",
+      "id": "GHSA-p26j-h7wj-r568",
+      "package": "wetty",
+      "variant": "vulnerable",
+      "version": "3.0.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H089",
+      "id": "GHSA-p26j-h7wj-r568",
+      "package": "wetty",
+      "variant": "fixed",
+      "version": "3.0.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H090",
+      "id": "GHSA-g4xp-36c3-f7mr",
+      "package": "inert",
+      "variant": "vulnerable",
+      "version": "1.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H090",
+      "id": "GHSA-g4xp-36c3-f7mr",
+      "package": "inert",
+      "variant": "fixed",
+      "version": "1.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H091",
+      "id": "GHSA-pvrj-8cg3-j5f8",
+      "package": "auth-fetch-mcp",
+      "variant": "vulnerable",
+      "version": "3.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H091",
+      "id": "GHSA-pvrj-8cg3-j5f8",
+      "package": "auth-fetch-mcp",
+      "variant": "fixed",
+      "version": "3.0.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H092",
+      "id": "GHSA-fr6q-jv7j-35g3",
+      "package": "w-zip",
+      "variant": "vulnerable",
+      "version": "1.0.11",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H092",
+      "id": "GHSA-fr6q-jv7j-35g3",
+      "package": "w-zip",
+      "variant": "fixed",
+      "version": "1.0.12",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H093",
+      "id": "GHSA-8vx6-69vg-c46f",
+      "package": "workerd",
+      "variant": "vulnerable",
+      "version": "1.20230404.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H093",
+      "id": "GHSA-8vx6-69vg-c46f",
+      "package": "workerd",
+      "variant": "fixed",
+      "version": "1.20230419.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H094",
+      "id": "GHSA-gjxx-92w9-8v8f",
+      "package": "@clerk/fastify",
+      "variant": "vulnerable",
+      "version": "3.1.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H094",
+      "id": "GHSA-gjxx-92w9-8v8f",
+      "package": "@clerk/fastify",
+      "variant": "fixed",
+      "version": "3.1.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H095",
+      "id": "GHSA-pqw5-jmp5-px4v",
+      "package": "parse-url",
+      "variant": "vulnerable",
+      "version": "8.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H095",
+      "id": "GHSA-pqw5-jmp5-px4v",
+      "package": "parse-url",
+      "variant": "fixed",
+      "version": "8.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H096",
+      "id": "GHSA-xf7w-r453-m56c",
+      "package": "fstream",
+      "variant": "vulnerable",
+      "version": "1.0.11",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H096",
+      "id": "GHSA-xf7w-r453-m56c",
+      "package": "fstream",
+      "variant": "fixed",
+      "version": "1.0.12",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H097",
+      "id": "GHSA-pgr8-jg6h-8gw6",
+      "package": "webpack-bundle-analyzer",
+      "variant": "vulnerable",
+      "version": "3.3.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H097",
+      "id": "GHSA-pgr8-jg6h-8gw6",
+      "package": "webpack-bundle-analyzer",
+      "variant": "fixed",
+      "version": "3.3.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H098",
+      "id": "GHSA-279x-mwfv-vcqv",
+      "package": "@nuxt/devtools",
+      "variant": "vulnerable",
+      "version": "3.2.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H098",
+      "id": "GHSA-279x-mwfv-vcqv",
+      "package": "@nuxt/devtools",
+      "variant": "fixed",
+      "version": "3.3.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H099",
+      "id": "GHSA-mj46-r4gr-5x83",
+      "package": "gatsby-plugin-mdx",
+      "variant": "vulnerable",
+      "version": "2.14.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H099",
+      "id": "GHSA-mj46-r4gr-5x83",
+      "package": "gatsby-plugin-mdx",
+      "variant": "fixed",
+      "version": "2.14.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H100",
+      "id": "GHSA-9w87-4j72-gcv7",
+      "package": "graphql-code-generator",
+      "variant": "vulnerable",
+      "version": "0.18.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H100",
+      "id": "GHSA-9w87-4j72-gcv7",
+      "package": "graphql-code-generator",
+      "variant": "fixed",
+      "version": "0.18.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H101",
+      "id": "GHSA-f9vc-q3hh-qhfv",
+      "package": "remarkable",
+      "variant": "vulnerable",
+      "version": "1.4.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H101",
+      "id": "GHSA-f9vc-q3hh-qhfv",
+      "package": "remarkable",
+      "variant": "fixed",
+      "version": "1.4.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H102",
+      "id": "GHSA-67c8-pqhq-4rmx",
+      "package": "piscina",
+      "variant": "vulnerable",
+      "version": "4.9.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H102",
+      "id": "GHSA-67c8-pqhq-4rmx",
+      "package": "piscina",
+      "variant": "fixed",
+      "version": "4.9.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H103",
+      "id": "GHSA-6f5r-5672-72j7",
+      "package": "@andrea9293/mcp-documentation-server",
+      "variant": "vulnerable",
+      "version": "1.13.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H103",
+      "id": "GHSA-6f5r-5672-72j7",
+      "package": "@andrea9293/mcp-documentation-server",
+      "variant": "fixed",
+      "version": "1.13.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H104",
+      "id": "GHSA-cr56-66mx-293v",
+      "package": "@toast-ui/editor",
+      "variant": "vulnerable",
+      "version": "2.1.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H104",
+      "id": "GHSA-cr56-66mx-293v",
+      "package": "@toast-ui/editor",
+      "variant": "fixed",
+      "version": "2.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H105",
+      "id": "GHSA-q8jq-4rm5-4hm5",
+      "package": "@alizeait/unflatto",
+      "variant": "vulnerable",
+      "version": "1.0.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H105",
+      "id": "GHSA-q8jq-4rm5-4hm5",
+      "package": "@alizeait/unflatto",
+      "variant": "fixed",
+      "version": "1.0.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H106",
+      "id": "GHSA-87r5-mp6g-5w5j",
+      "package": "jsonpath",
+      "variant": "vulnerable",
+      "version": "1.2.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H106",
+      "id": "GHSA-87r5-mp6g-5w5j",
+      "package": "jsonpath",
+      "variant": "fixed",
+      "version": "1.3.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H107",
+      "id": "GHSA-58v4-qwx5-7f59",
+      "package": "knex",
+      "variant": "vulnerable",
+      "version": "0.19.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H107",
+      "id": "GHSA-58v4-qwx5-7f59",
+      "package": "knex",
+      "variant": "fixed",
+      "version": "0.19.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H108",
+      "id": "GHSA-m7rg-8wvq-846v",
+      "package": "nestie",
+      "variant": "vulnerable",
+      "version": "1.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H108",
+      "id": "GHSA-m7rg-8wvq-846v",
+      "package": "nestie",
+      "variant": "fixed",
+      "version": "1.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H109",
+      "id": "GHSA-jqgh-w3cc-7jqw",
+      "package": "@highcharts/dashboards",
+      "variant": "vulnerable",
+      "version": "4.2.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H109",
+      "id": "GHSA-jqgh-w3cc-7jqw",
+      "package": "@highcharts/dashboards",
+      "variant": "fixed",
+      "version": "4.2.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H110",
+      "id": "GHSA-pmgm-h3cc-m4hj",
+      "package": "react-native-document-picker",
+      "variant": "vulnerable",
+      "version": "9.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H110",
+      "id": "GHSA-pmgm-h3cc-m4hj",
+      "package": "react-native-document-picker",
+      "variant": "fixed",
+      "version": "9.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H111",
+      "id": "GHSA-37q6-576q-vgr7",
+      "package": "parcel-bundler",
+      "variant": "vulnerable",
+      "version": "1.9.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H111",
+      "id": "GHSA-37q6-576q-vgr7",
+      "package": "parcel-bundler",
+      "variant": "fixed",
+      "version": "1.10.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H112",
+      "id": "GHSA-wp3j-gv53-4pg8",
+      "package": "fs-git",
+      "variant": "vulnerable",
+      "version": "1.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H112",
+      "id": "GHSA-wp3j-gv53-4pg8",
+      "package": "fs-git",
+      "variant": "fixed",
+      "version": "1.0.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H113",
+      "id": "GHSA-jfc7-64v2-mr8c",
+      "package": "@sigstore/core",
+      "variant": "vulnerable",
+      "version": "3.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H113",
+      "id": "GHSA-jfc7-64v2-mr8c",
+      "package": "@sigstore/core",
+      "variant": "fixed",
+      "version": "3.2.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H114",
+      "id": "GHSA-8q6v-474h-whgg",
+      "package": "thinbus-srp",
+      "variant": "vulnerable",
+      "version": "2.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H114",
+      "id": "GHSA-8q6v-474h-whgg",
+      "package": "thinbus-srp",
+      "variant": "fixed",
+      "version": "2.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H115",
+      "id": "GHSA-h4fr-cmh5-qr62",
+      "package": "@fallow-cli/fallow-node",
+      "variant": "vulnerable",
+      "version": "3.33.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H115",
+      "id": "GHSA-h4fr-cmh5-qr62",
+      "package": "@fallow-cli/fallow-node",
+      "variant": "fixed",
+      "version": "3.34.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H116",
+      "id": "GHSA-95jq-xph2-cx9h",
+      "package": "linkifyjs",
+      "variant": "vulnerable",
+      "version": "4.3.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H116",
+      "id": "GHSA-95jq-xph2-cx9h",
+      "package": "linkifyjs",
+      "variant": "fixed",
+      "version": "4.3.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H117",
+      "id": "GHSA-4q6p-r6v2-jvc5",
+      "package": "get-func-name",
+      "variant": "vulnerable",
+      "version": "2.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H117",
+      "id": "GHSA-4q6p-r6v2-jvc5",
+      "package": "get-func-name",
+      "variant": "fixed",
+      "version": "2.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H118",
+      "id": "GHSA-9r9m-ffp6-9x4v",
+      "package": "@intlify/vue-i18n-core",
+      "variant": "vulnerable",
+      "version": "9.14.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H118",
+      "id": "GHSA-9r9m-ffp6-9x4v",
+      "package": "@intlify/vue-i18n-core",
+      "variant": "fixed",
+      "version": "9.14.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H119",
+      "id": "GHSA-gc94-6w89-hpqr",
+      "package": "fs-path",
+      "variant": "vulnerable",
+      "version": "0.0.24",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H119",
+      "id": "GHSA-gc94-6w89-hpqr",
+      "package": "fs-path",
+      "variant": "fixed",
+      "version": "0.0.25",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H120",
+      "id": "GHSA-65fc-cr5f-v7r2",
+      "package": "js-toml",
+      "variant": "vulnerable",
+      "version": "1.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H120",
+      "id": "GHSA-65fc-cr5f-v7r2",
+      "package": "js-toml",
+      "variant": "fixed",
+      "version": "1.0.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H121",
+      "id": "GHSA-w7f9-wqc4-3wxr",
+      "package": "@mockoon/cli",
+      "variant": "vulnerable",
+      "version": "9.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H121",
+      "id": "GHSA-w7f9-wqc4-3wxr",
+      "package": "@mockoon/cli",
+      "variant": "fixed",
+      "version": "9.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H122",
+      "id": "GHSA-589f-c66p-hxr4",
+      "package": "grapesjs",
+      "variant": "vulnerable",
+      "version": "0.19.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H122",
+      "id": "GHSA-589f-c66p-hxr4",
+      "package": "grapesjs",
+      "variant": "fixed",
+      "version": "0.19.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H123",
+      "id": "GHSA-jv3g-j58f-9mq9",
+      "package": "jose-node-cjs-runtime",
+      "variant": "vulnerable",
+      "version": "4.9.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H123",
+      "id": "GHSA-jv3g-j58f-9mq9",
+      "package": "jose-node-cjs-runtime",
+      "variant": "fixed",
+      "version": "4.9.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H124",
+      "id": "GHSA-2xw5-3767-qxvm",
+      "package": "ng-ui-library",
+      "variant": "vulnerable",
+      "version": "1.0.987",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H124",
+      "id": "GHSA-2xw5-3767-qxvm",
+      "package": "ng-ui-library",
+      "variant": "fixed",
+      "version": "1.0.990",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H125",
+      "id": "GHSA-96ff-gc8g-wpvg",
+      "package": "deepseek-tui",
+      "variant": "vulnerable",
+      "version": "0.8.21",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H125",
+      "id": "GHSA-96ff-gc8g-wpvg",
+      "package": "deepseek-tui",
+      "variant": "fixed",
+      "version": "0.8.22",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H126",
+      "id": "GHSA-f396-4rp4-7v2j",
+      "package": "@boxlite-ai/boxlite",
+      "variant": "vulnerable",
+      "version": "0.8.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H126",
+      "id": "GHSA-f396-4rp4-7v2j",
+      "package": "@boxlite-ai/boxlite",
+      "variant": "fixed",
+      "version": "0.9.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H127",
+      "id": "GHSA-r3j7-x2g5-9gx6",
+      "package": "samba-client",
+      "variant": "vulnerable",
+      "version": "3.4.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H127",
+      "id": "GHSA-r3j7-x2g5-9gx6",
+      "package": "samba-client",
+      "variant": "fixed",
+      "version": "4.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H128",
+      "id": "GHSA-73rg-x683-m3qw",
+      "package": "canvas",
+      "variant": "vulnerable",
+      "version": "1.6.10",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H128",
+      "id": "GHSA-73rg-x683-m3qw",
+      "package": "canvas",
+      "variant": "fixed",
+      "version": "1.6.11",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H129",
+      "id": "GHSA-rp72-5v5q-2446",
+      "package": "@cardano402/mcp-server",
+      "variant": "vulnerable",
+      "version": "0.1.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H129",
+      "id": "GHSA-rp72-5v5q-2446",
+      "package": "@cardano402/mcp-server",
+      "variant": "fixed",
+      "version": "0.1.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H130",
+      "id": "GHSA-9j49-mfvp-vmhm",
+      "package": "pac-resolver",
+      "variant": "vulnerable",
+      "version": "4.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H130",
+      "id": "GHSA-9j49-mfvp-vmhm",
+      "package": "pac-resolver",
+      "variant": "fixed",
+      "version": "5.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H131",
+      "id": "GHSA-jrhj-2j3q-xf3v",
+      "package": "simplehttpserver",
+      "variant": "vulnerable",
+      "version": "0.0.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H131",
+      "id": "GHSA-jrhj-2j3q-xf3v",
+      "package": "simplehttpserver",
+      "variant": "fixed",
+      "version": "0.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H132",
+      "id": "GHSA-c7pp-g2v2-2766",
+      "package": "gmail-js",
+      "variant": "vulnerable",
+      "version": "0.6.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H132",
+      "id": "GHSA-c7pp-g2v2-2766",
+      "package": "gmail-js",
+      "variant": "fixed",
+      "version": "0.6.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H133",
+      "id": "GHSA-h6pr-c536-6rjg",
+      "package": "object-path-set",
+      "variant": "vulnerable",
+      "version": "1.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H133",
+      "id": "GHSA-h6pr-c536-6rjg",
+      "package": "object-path-set",
+      "variant": "fixed",
+      "version": "1.0.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H134",
+      "id": "GHSA-3cj3-hqcr-g934",
+      "package": "cline",
+      "variant": "vulnerable",
+      "version": "3.0.29",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H134",
+      "id": "GHSA-3cj3-hqcr-g934",
+      "package": "cline",
+      "variant": "fixed",
+      "version": "3.0.30",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H135",
+      "id": "GHSA-g3vf-47fv-8f3c",
+      "package": "hellojs",
+      "variant": "vulnerable",
+      "version": "1.18.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H135",
+      "id": "GHSA-g3vf-47fv-8f3c",
+      "package": "hellojs",
+      "variant": "fixed",
+      "version": "1.18.8",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H136",
+      "id": "GHSA-j5mf-6rh3-rhgg",
+      "package": "clevertap-web-sdk",
+      "variant": "vulnerable",
+      "version": "1.15.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H136",
+      "id": "GHSA-j5mf-6rh3-rhgg",
+      "package": "clevertap-web-sdk",
+      "variant": "fixed",
+      "version": "1.15.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H137",
+      "id": "GHSA-4x48-cgf9-q33f",
+      "package": "@novu/api",
+      "variant": "vulnerable",
+      "version": "3.14.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H137",
+      "id": "GHSA-4x48-cgf9-q33f",
+      "package": "@novu/api",
+      "variant": "fixed",
+      "version": "3.15.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H138",
+      "id": "GHSA-w937-fg2h-xhq2",
+      "package": "locize",
+      "variant": "vulnerable",
+      "version": "4.0.20",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H138",
+      "id": "GHSA-w937-fg2h-xhq2",
+      "package": "locize",
+      "variant": "fixed",
+      "version": "4.0.21",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H139",
+      "id": "GHSA-xfhp-gmh8-r8v2",
+      "package": "printf",
+      "variant": "vulnerable",
+      "version": "0.6.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H139",
+      "id": "GHSA-xfhp-gmh8-r8v2",
+      "package": "printf",
+      "variant": "fixed",
+      "version": "0.6.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H140",
+      "id": "GHSA-w757-xvvv-vgfw",
+      "package": "@genql/cli",
+      "variant": "vulnerable",
+      "version": "6.3.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H140",
+      "id": "GHSA-w757-xvvv-vgfw",
+      "package": "@genql/cli",
+      "variant": "fixed",
+      "version": "6.3.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H141",
+      "id": "GHSA-qpv8-4pjq-qqh7",
+      "package": "feathers-sequelize",
+      "variant": "vulnerable",
+      "version": "6.3.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H141",
+      "id": "GHSA-qpv8-4pjq-qqh7",
+      "package": "feathers-sequelize",
+      "variant": "fixed",
+      "version": "6.3.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H142",
+      "id": "GHSA-ph58-4vrj-w6hr",
+      "package": "bootstrap-sass",
+      "variant": "vulnerable",
+      "version": "3.3.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H142",
+      "id": "GHSA-ph58-4vrj-w6hr",
+      "package": "bootstrap-sass",
+      "variant": "fixed",
+      "version": "3.4.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H143",
+      "id": "GHSA-rjmp-rwj4-mv82",
+      "package": "@diplodoc/search-extension",
+      "variant": "vulnerable",
+      "version": "3.0.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H143",
+      "id": "GHSA-rjmp-rwj4-mv82",
+      "package": "@diplodoc/search-extension",
+      "variant": "fixed",
+      "version": "3.0.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H144",
+      "id": "GHSA-cr3q-pqgq-m8c2",
+      "package": "swagger-ui",
+      "variant": "vulnerable",
+      "version": "4.1.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H144",
+      "id": "GHSA-cr3q-pqgq-m8c2",
+      "package": "swagger-ui",
+      "variant": "fixed",
+      "version": "4.1.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H145",
+      "id": "GHSA-c4hm-4h84-2cf3",
+      "package": "ruflo",
+      "variant": "vulnerable",
+      "version": "3.16.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H145",
+      "id": "GHSA-c4hm-4h84-2cf3",
+      "package": "ruflo",
+      "variant": "fixed",
+      "version": "3.16.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H146",
+      "id": "GHSA-h857-2g56-468g",
+      "package": "@mattkrick/sanitize-svg",
+      "variant": "vulnerable",
+      "version": "0.3.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H146",
+      "id": "GHSA-h857-2g56-468g",
+      "package": "@mattkrick/sanitize-svg",
+      "variant": "fixed",
+      "version": "0.4.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H147",
+      "id": "GHSA-5h5r-23r4-m87h",
+      "package": "gitbook",
+      "variant": "vulnerable",
+      "version": "3.2.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H147",
+      "id": "GHSA-5h5r-23r4-m87h",
+      "package": "gitbook",
+      "variant": "fixed",
+      "version": "3.2.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H148",
+      "id": "GHSA-vwrf-r5r4-7775",
+      "package": "hapi",
+      "variant": "vulnerable",
+      "version": "10.5.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H148",
+      "id": "GHSA-vwrf-r5r4-7775",
+      "package": "hapi",
+      "variant": "fixed",
+      "version": "11.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H149",
+      "id": "GHSA-qh2h-chj9-jffq",
+      "package": "growl",
+      "variant": "vulnerable",
+      "version": "1.9.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H149",
+      "id": "GHSA-qh2h-chj9-jffq",
+      "package": "growl",
+      "variant": "fixed",
+      "version": "1.10.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H150",
+      "id": "GHSA-8cj5-5rvv-wf4v",
+      "package": "tar-fs",
+      "variant": "vulnerable",
+      "version": "1.16.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H150",
+      "id": "GHSA-8cj5-5rvv-wf4v",
+      "package": "tar-fs",
+      "variant": "fixed",
+      "version": "1.16.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H151",
+      "id": "GHSA-x5ph-4fr4-g7fw",
+      "package": "galenframework-cli",
+      "variant": "vulnerable",
+      "version": "2.2.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H151",
+      "id": "GHSA-x5ph-4fr4-g7fw",
+      "package": "galenframework-cli",
+      "variant": "fixed",
+      "version": "2.3.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H152",
+      "id": "GHSA-q6hx-3m4p-749h",
+      "package": "nuxt-api-party",
+      "variant": "vulnerable",
+      "version": "0.21.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H152",
+      "id": "GHSA-q6hx-3m4p-749h",
+      "package": "nuxt-api-party",
+      "variant": "fixed",
+      "version": "0.22.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H153",
+      "id": "GHSA-7rg2-qxmf-hhx9",
+      "package": "express-openid-connect",
+      "variant": "vulnerable",
+      "version": "2.5.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H153",
+      "id": "GHSA-7rg2-qxmf-hhx9",
+      "package": "express-openid-connect",
+      "variant": "fixed",
+      "version": "2.5.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H154",
+      "id": "GHSA-3qxh-p7jc-5xh6",
+      "package": "solid-js",
+      "variant": "vulnerable",
+      "version": "1.9.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H154",
+      "id": "GHSA-3qxh-p7jc-5xh6",
+      "package": "solid-js",
+      "variant": "fixed",
+      "version": "1.9.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H155",
+      "id": "GHSA-hg9m-67mm-7pg3",
+      "package": "@keystone-6/core",
+      "variant": "vulnerable",
+      "version": "6.4.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H155",
+      "id": "GHSA-hg9m-67mm-7pg3",
+      "package": "@keystone-6/core",
+      "variant": "fixed",
+      "version": "6.5.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H156",
+      "id": "GHSA-j47c-j42c-mwqq",
+      "package": "@solana/pay",
+      "variant": "vulnerable",
+      "version": "0.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H156",
+      "id": "GHSA-j47c-j42c-mwqq",
+      "package": "@solana/pay",
+      "variant": "fixed",
+      "version": "0.2.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H157",
+      "id": "GHSA-2m39-62fm-q8r3",
+      "package": "sshpk",
+      "variant": "vulnerable",
+      "version": "1.13.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H157",
+      "id": "GHSA-2m39-62fm-q8r3",
+      "package": "sshpk",
+      "variant": "fixed",
+      "version": "1.13.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H158",
+      "id": "GHSA-qcg2-h349-vwm3",
+      "package": "react-draft-wysiwyg",
+      "variant": "vulnerable",
+      "version": "1.14.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H158",
+      "id": "GHSA-qcg2-h349-vwm3",
+      "package": "react-draft-wysiwyg",
+      "variant": "fixed",
+      "version": "1.14.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H159",
+      "id": "GHSA-8rc2-428q-7ww3",
+      "package": "petite-vue-i18n",
+      "variant": "vulnerable",
+      "version": "11.4.13",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H159",
+      "id": "GHSA-8rc2-428q-7ww3",
+      "package": "petite-vue-i18n",
+      "variant": "fixed",
+      "version": "11.4.14",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H160",
+      "id": "GHSA-jgrh-5m3h-9c5f",
+      "package": "find-my-way",
+      "variant": "vulnerable",
+      "version": "2.2.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H160",
+      "id": "GHSA-jgrh-5m3h-9c5f",
+      "package": "find-my-way",
+      "variant": "fixed",
+      "version": "2.2.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H161",
+      "id": "GHSA-r5fr-rjxr-66jc",
+      "package": "lodash.template",
+      "variant": "vulnerable",
+      "version": "4.5.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H161",
+      "id": "GHSA-r5fr-rjxr-66jc",
+      "package": "lodash.template",
+      "variant": "fixed",
+      "version": "4.18.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H162",
+      "id": "GHSA-8mq9-5fw2-5rm4",
+      "package": "next-tinacms-cloudinary",
+      "variant": "vulnerable",
+      "version": "26.0.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H162",
+      "id": "GHSA-8mq9-5fw2-5rm4",
+      "package": "next-tinacms-cloudinary",
+      "variant": "fixed",
+      "version": "26.0.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H163",
+      "id": "GHSA-5r27-rw8r-7967",
+      "package": "import-in-the-middle",
+      "variant": "vulnerable",
+      "version": "1.4.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H163",
+      "id": "GHSA-5r27-rw8r-7967",
+      "package": "import-in-the-middle",
+      "variant": "fixed",
+      "version": "1.4.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H164",
+      "id": "GHSA-42wq-rch8-6f6j",
+      "package": "@ckeditor/ckeditor5-html-embed",
+      "variant": "vulnerable",
+      "version": "35.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H164",
+      "id": "GHSA-42wq-rch8-6f6j",
+      "package": "@ckeditor/ckeditor5-html-embed",
+      "variant": "fixed",
+      "version": "35.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H165",
+      "id": "GHSA-6wfj-92cw-88vg",
+      "package": "git-diff",
+      "variant": "vulnerable",
+      "version": "2.0.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H165",
+      "id": "GHSA-6wfj-92cw-88vg",
+      "package": "git-diff",
+      "variant": "fixed",
+      "version": "2.0.7",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H166",
+      "id": "GHSA-vhjm-w67q-g75c",
+      "package": "@hapi/wreck",
+      "variant": "vulnerable",
+      "version": "18.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H166",
+      "id": "GHSA-vhjm-w67q-g75c",
+      "package": "@hapi/wreck",
+      "variant": "fixed",
+      "version": "18.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H167",
+      "id": "GHSA-3xf4-9g3c-4h4w",
+      "package": "@nuxt/vite-builder",
+      "variant": "vulnerable",
+      "version": "4.6.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H167",
+      "id": "GHSA-3xf4-9g3c-4h4w",
+      "package": "@nuxt/vite-builder",
+      "variant": "fixed",
+      "version": "4.6.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H168",
+      "id": "GHSA-2r7f-4h2c-5x73",
+      "package": "fury-adapter-swagger",
+      "variant": "vulnerable",
+      "version": "0.9.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H168",
+      "id": "GHSA-2r7f-4h2c-5x73",
+      "package": "fury-adapter-swagger",
+      "variant": "fixed",
+      "version": "0.9.7",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H169",
+      "id": "GHSA-6v3r-4p5c-mrp5",
+      "package": "@aws/lsp-codewhisperer",
+      "variant": "vulnerable",
+      "version": "0.0.116",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H169",
+      "id": "GHSA-6v3r-4p5c-mrp5",
+      "package": "@aws/lsp-codewhisperer",
+      "variant": "fixed",
+      "version": "0.0.117",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H170",
+      "id": "GHSA-6xv4-9cqp-92rh",
+      "package": "@messageformat/runtime",
+      "variant": "vulnerable",
+      "version": "3.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H170",
+      "id": "GHSA-6xv4-9cqp-92rh",
+      "package": "@messageformat/runtime",
+      "variant": "fixed",
+      "version": "3.0.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H171",
+      "id": "GHSA-7r5f-7qr4-pf6q",
+      "package": "notevil",
+      "variant": "vulnerable",
+      "version": "1.3.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H171",
+      "id": "GHSA-7r5f-7qr4-pf6q",
+      "package": "notevil",
+      "variant": "fixed",
+      "version": "1.3.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H172",
+      "id": "GHSA-pgh6-m65r-2rhq",
+      "package": "fastify-static",
+      "variant": "vulnerable",
+      "version": "4.4.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H172",
+      "id": "GHSA-pgh6-m65r-2rhq",
+      "package": "fastify-static",
+      "variant": "fixed",
+      "version": "4.4.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H173",
+      "id": "GHSA-752m-7p75-49gf",
+      "package": "altair-koa-middleware",
+      "variant": "vulnerable",
+      "version": "8.5.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H173",
+      "id": "GHSA-752m-7p75-49gf",
+      "package": "altair-koa-middleware",
+      "variant": "fixed",
+      "version": "8.5.8",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H174",
+      "id": "GHSA-92vm-wfm5-mxvv",
+      "package": "cookie-signature",
+      "variant": "vulnerable",
+      "version": "1.0.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H174",
+      "id": "GHSA-92vm-wfm5-mxvv",
+      "package": "cookie-signature",
+      "variant": "fixed",
+      "version": "1.0.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H175",
+      "id": "GHSA-qpr4-c339-7vq8",
+      "package": "@astrojs/cloudflare",
+      "variant": "vulnerable",
+      "version": "12.6.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H175",
+      "id": "GHSA-qpr4-c339-7vq8",
+      "package": "@astrojs/cloudflare",
+      "variant": "fixed",
+      "version": "12.6.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H176",
+      "id": "GHSA-px3p-vgh9-m57c",
+      "package": "@nocobase/plugin-workflow-javascript",
+      "variant": "vulnerable",
+      "version": "2.0.27",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H176",
+      "id": "GHSA-px3p-vgh9-m57c",
+      "package": "@nocobase/plugin-workflow-javascript",
+      "variant": "fixed",
+      "version": "2.0.28",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H177",
+      "id": "GHSA-mph8-9v29-pm42",
+      "package": "@axonflow/sdk",
+      "variant": "vulnerable",
+      "version": "5.6.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H177",
+      "id": "GHSA-mph8-9v29-pm42",
+      "package": "@axonflow/sdk",
+      "variant": "fixed",
+      "version": "6.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H178",
+      "id": "GHSA-mjrq-cffv-q4qc",
+      "package": "@nuxt/schema",
+      "variant": "vulnerable",
+      "version": "4.6.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H178",
+      "id": "GHSA-mjrq-cffv-q4qc",
+      "package": "@nuxt/schema",
+      "variant": "fixed",
+      "version": "4.6.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H179",
+      "id": "GHSA-fwvg-2739-22v7",
+      "package": "miniflare",
+      "variant": "vulnerable",
+      "version": "3.20231030.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H179",
+      "id": "GHSA-fwvg-2739-22v7",
+      "package": "miniflare",
+      "variant": "fixed",
+      "version": "3.20231030.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H180",
+      "id": "GHSA-xxrh-5hgg-gj4h",
+      "package": "@nuxt/content",
+      "variant": "vulnerable",
+      "version": "3.15.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H180",
+      "id": "GHSA-xxrh-5hgg-gj4h",
+      "package": "@nuxt/content",
+      "variant": "fixed",
+      "version": "3.15.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H181",
+      "id": "GHSA-ff9h-848c-4xfj",
+      "package": "pg-promise",
+      "variant": "vulnerable",
+      "version": "11.5.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H181",
+      "id": "GHSA-ff9h-848c-4xfj",
+      "package": "pg-promise",
+      "variant": "fixed",
+      "version": "11.5.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H182",
+      "id": "GHSA-2p49-45hj-7mc9",
+      "package": "@backstage/cli-common",
+      "variant": "vulnerable",
+      "version": "0.1.16",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H182",
+      "id": "GHSA-2p49-45hj-7mc9",
+      "package": "@backstage/cli-common",
+      "variant": "fixed",
+      "version": "0.1.17",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H183",
+      "id": "GHSA-g8vp-6hv4-m67c",
+      "package": "entitlements",
+      "variant": "vulnerable",
+      "version": "1.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H183",
+      "id": "GHSA-g8vp-6hv4-m67c",
+      "package": "entitlements",
+      "variant": "fixed",
+      "version": "1.3.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H184",
+      "id": "GHSA-3xph-cp8f-2229",
+      "package": "@fabiocaccamo/utils.js",
+      "variant": "vulnerable",
+      "version": "0.17.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H184",
+      "id": "GHSA-3xph-cp8f-2229",
+      "package": "@fabiocaccamo/utils.js",
+      "variant": "fixed",
+      "version": "0.17.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H185",
+      "id": "GHSA-mx3x-ghqm-r43h",
+      "package": "predefine",
+      "variant": "vulnerable",
+      "version": "0.1.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H185",
+      "id": "GHSA-mx3x-ghqm-r43h",
+      "package": "predefine",
+      "variant": "fixed",
+      "version": "0.1.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H186",
+      "id": "GHSA-72mh-hgpm-6384",
+      "package": "orejime",
+      "variant": "vulnerable",
+      "version": "2.3.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H186",
+      "id": "GHSA-72mh-hgpm-6384",
+      "package": "orejime",
+      "variant": "fixed",
+      "version": "2.3.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H187",
+      "id": "GHSA-qjg4-w4c6-f6c6",
+      "package": "mversion",
+      "variant": "vulnerable",
+      "version": "1.13.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H187",
+      "id": "GHSA-qjg4-w4c6-f6c6",
+      "package": "mversion",
+      "variant": "fixed",
+      "version": "2.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H188",
+      "id": "GHSA-6gr2-qh89-hxwm",
+      "package": "@apify/actors-mcp-server",
+      "variant": "vulnerable",
+      "version": "0.10.10",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H188",
+      "id": "GHSA-6gr2-qh89-hxwm",
+      "package": "@apify/actors-mcp-server",
+      "variant": "fixed",
+      "version": "0.10.11",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H189",
+      "id": "GHSA-vm2p-f5j4-mj6g",
+      "package": "angular-jwt",
+      "variant": "vulnerable",
+      "version": "0.1.9",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H189",
+      "id": "GHSA-vm2p-f5j4-mj6g",
+      "package": "angular-jwt",
+      "variant": "fixed",
+      "version": "0.1.10",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H190",
+      "id": "GHSA-jhm7-29pj-4xvf",
+      "package": "@node-oauth/oauth2-server",
+      "variant": "vulnerable",
+      "version": "5.2.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H190",
+      "id": "GHSA-jhm7-29pj-4xvf",
+      "package": "@node-oauth/oauth2-server",
+      "variant": "fixed",
+      "version": "5.3.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H191",
+      "id": "GHSA-wmjq-jrm2-9wfr",
+      "package": "snowflake-sdk",
+      "variant": "vulnerable",
+      "version": "2.0.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H191",
+      "id": "GHSA-wmjq-jrm2-9wfr",
+      "package": "snowflake-sdk",
+      "variant": "fixed",
+      "version": "2.0.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H192",
+      "id": "GHSA-r3x4-wr4h-pw33",
+      "package": "safer-eval",
+      "variant": "vulnerable",
+      "version": "1.3.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H192",
+      "id": "GHSA-r3x4-wr4h-pw33",
+      "package": "safer-eval",
+      "variant": "fixed",
+      "version": "1.3.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H193",
+      "id": "GHSA-9gqj-5w7c-vx47",
+      "package": "@anthropic-ai/sandbox-runtime",
+      "variant": "vulnerable",
+      "version": "0.0.15",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H193",
+      "id": "GHSA-9gqj-5w7c-vx47",
+      "package": "@anthropic-ai/sandbox-runtime",
+      "variant": "fixed",
+      "version": "0.0.16",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H194",
+      "id": "GHSA-8hq9-phh3-p2wp",
+      "package": "elysia",
+      "variant": "vulnerable",
+      "version": "1.4.26",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H194",
+      "id": "GHSA-8hq9-phh3-p2wp",
+      "package": "elysia",
+      "variant": "fixed",
+      "version": "1.4.27",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H195",
+      "id": "GHSA-fj58-h2fr-3pp2",
+      "package": "class-validator",
+      "variant": "vulnerable",
+      "version": "0.13.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H195",
+      "id": "GHSA-fj58-h2fr-3pp2",
+      "package": "class-validator",
+      "variant": "fixed",
+      "version": "0.14.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H196",
+      "id": "GHSA-qg8p-v9q4-gh34",
+      "package": "shell-quote",
+      "variant": "vulnerable",
+      "version": "1.6.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H196",
+      "id": "GHSA-qg8p-v9q4-gh34",
+      "package": "shell-quote",
+      "variant": "fixed",
+      "version": "1.6.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H197",
+      "id": "GHSA-2wm5-q62r-hmrv",
+      "package": "colord",
+      "variant": "vulnerable",
+      "version": "2.9.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H197",
+      "id": "GHSA-2wm5-q62r-hmrv",
+      "package": "colord",
+      "variant": "fixed",
+      "version": "2.9.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H198",
+      "id": "GHSA-vh25-5764-9wcr",
+      "package": "@conventional-changelog/git-client",
+      "variant": "vulnerable",
+      "version": "1.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H198",
+      "id": "GHSA-vh25-5764-9wcr",
+      "package": "@conventional-changelog/git-client",
+      "variant": "fixed",
+      "version": "2.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H199",
+      "id": "GHSA-73rg-f94j-xvhx",
+      "package": "@udecode/plate-core",
+      "variant": "vulnerable",
+      "version": "21.5.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H199",
+      "id": "GHSA-73rg-f94j-xvhx",
+      "package": "@udecode/plate-core",
+      "variant": "fixed",
+      "version": "21.5.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H200",
+      "id": "GHSA-rx28-r23p-2qc3",
+      "package": "@aws-cdk/aws-eks",
+      "variant": "vulnerable",
+      "version": "1.201.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H200",
+      "id": "GHSA-rx28-r23p-2qc3",
+      "package": "@aws-cdk/aws-eks",
+      "variant": "fixed",
+      "version": "1.202.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H201",
+      "id": "GHSA-hpp2-2cr5-pf6g",
+      "package": "@fastify/multipart",
+      "variant": "vulnerable",
+      "version": "7.4.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H201",
+      "id": "GHSA-hpp2-2cr5-pf6g",
+      "package": "@fastify/multipart",
+      "variant": "fixed",
+      "version": "7.4.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H202",
+      "id": "GHSA-92v9-xh2q-fq9f",
+      "package": "@cookiex/deep",
+      "variant": "vulnerable",
+      "version": "0.0.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H202",
+      "id": "GHSA-92v9-xh2q-fq9f",
+      "package": "@cookiex/deep",
+      "variant": "fixed",
+      "version": "0.0.7",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H203",
+      "id": "GHSA-xm5q-p7w3-x6cp",
+      "package": "@backstage/plugin-auth-node",
+      "variant": "vulnerable",
+      "version": "0.7.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H203",
+      "id": "GHSA-xm5q-p7w3-x6cp",
+      "package": "@backstage/plugin-auth-node",
+      "variant": "fixed",
+      "version": "0.7.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H204",
+      "id": "GHSA-q9q6-f556-gpm7",
+      "package": "starkbank-ecdsa",
+      "variant": "vulnerable",
+      "version": "1.1.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H204",
+      "id": "GHSA-q9q6-f556-gpm7",
+      "package": "starkbank-ecdsa",
+      "variant": "fixed",
+      "version": "1.1.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H205",
+      "id": "GHSA-84hm-wfh8-c5pg",
+      "package": "sse-channel",
+      "variant": "vulnerable",
+      "version": "4.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H205",
+      "id": "GHSA-84hm-wfh8-c5pg",
+      "package": "sse-channel",
+      "variant": "fixed",
+      "version": "4.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H206",
+      "id": "GHSA-h7pc-85cg-wmch",
+      "package": "kindlegen",
+      "variant": "vulnerable",
+      "version": "1.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H206",
+      "id": "GHSA-h7pc-85cg-wmch",
+      "package": "kindlegen",
+      "variant": "fixed",
+      "version": "1.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H207",
+      "id": "GHSA-qjmq-8hjr-qcv6",
+      "package": "generator-jhipster",
+      "variant": "vulnerable",
+      "version": "7.8.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H207",
+      "id": "GHSA-qjmq-8hjr-qcv6",
+      "package": "generator-jhipster",
+      "variant": "fixed",
+      "version": "7.8.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H208",
+      "id": "GHSA-vp4f-wxgw-7x8x",
+      "package": "@dcl/single-sign-on-client",
+      "variant": "vulnerable",
+      "version": "0.0.14",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H208",
+      "id": "GHSA-vp4f-wxgw-7x8x",
+      "package": "@dcl/single-sign-on-client",
+      "variant": "fixed",
+      "version": "0.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H209",
+      "id": "GHSA-h5mp-5q4p-ggf5",
+      "package": "lodash.defaultsdeep",
+      "variant": "vulnerable",
+      "version": "4.6.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H209",
+      "id": "GHSA-h5mp-5q4p-ggf5",
+      "package": "lodash.defaultsdeep",
+      "variant": "fixed",
+      "version": "4.6.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H210",
+      "id": "GHSA-3q32-j57w-q4w7",
+      "package": "total.js",
+      "variant": "vulnerable",
+      "version": "3.2.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H210",
+      "id": "GHSA-3q32-j57w-q4w7",
+      "package": "total.js",
+      "variant": "fixed",
+      "version": "3.2.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H211",
+      "id": "GHSA-pwfr-8pq7-x9qv",
+      "package": "@octokit/webhooks",
+      "variant": "vulnerable",
+      "version": "10.9.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H211",
+      "id": "GHSA-pwfr-8pq7-x9qv",
+      "package": "@octokit/webhooks",
+      "variant": "fixed",
+      "version": "10.9.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H212",
+      "id": "GHSA-r4q5-vmmm-2653",
+      "package": "follow-redirects",
+      "variant": "vulnerable",
+      "version": "1.15.11",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H212",
+      "id": "GHSA-r4q5-vmmm-2653",
+      "package": "follow-redirects",
+      "variant": "fixed",
+      "version": "1.16.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H213",
+      "id": "GHSA-pm52-wwrw-c282",
+      "package": "wiki-plugin-datalog",
+      "variant": "vulnerable",
+      "version": "0.1.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H213",
+      "id": "GHSA-pm52-wwrw-c282",
+      "package": "wiki-plugin-datalog",
+      "variant": "fixed",
+      "version": "0.1.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H214",
+      "id": "GHSA-q3f4-9h4p-vgr3",
+      "package": "@lionello/secp256k1-js",
+      "variant": "vulnerable",
+      "version": "1.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H214",
+      "id": "GHSA-q3f4-9h4p-vgr3",
+      "package": "@lionello/secp256k1-js",
+      "variant": "fixed",
+      "version": "1.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H215",
+      "id": "GHSA-rh54-vffm-5fvp",
+      "package": "@ckeditor/ckeditor5-engine",
+      "variant": "vulnerable",
+      "version": "47.7.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H215",
+      "id": "GHSA-rh54-vffm-5fvp",
+      "package": "@ckeditor/ckeditor5-engine",
+      "variant": "fixed",
+      "version": "47.7.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H216",
+      "id": "GHSA-92gp-jfgx-9qpv",
+      "package": "hyperterse",
+      "variant": "vulnerable",
+      "version": "2.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H216",
+      "id": "GHSA-92gp-jfgx-9qpv",
+      "package": "hyperterse",
+      "variant": "fixed",
+      "version": "2.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H217",
+      "id": "GHSA-x7q7-fchv-8h2j",
+      "package": "@ranfdev/deepobj",
+      "variant": "vulnerable",
+      "version": "1.0.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H217",
+      "id": "GHSA-x7q7-fchv-8h2j",
+      "package": "@ranfdev/deepobj",
+      "variant": "fixed",
+      "version": "1.0.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H218",
+      "id": "GHSA-m56h-5xx3-2jc2",
+      "package": "jsii",
+      "variant": "vulnerable",
+      "version": "5.4.45",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H218",
+      "id": "GHSA-m56h-5xx3-2jc2",
+      "package": "jsii",
+      "variant": "fixed",
+      "version": "5.4.46",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H219",
+      "id": "GHSA-7p6w-x2gr-rrf8",
+      "package": "ag-grid",
+      "variant": "vulnerable",
+      "version": "13.3.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H219",
+      "id": "GHSA-7p6w-x2gr-rrf8",
+      "package": "ag-grid",
+      "variant": "fixed",
+      "version": "14.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H220",
+      "id": "GHSA-jcpv-g9rr-qxrc",
+      "package": "hawk",
+      "variant": "vulnerable",
+      "version": "3.1.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H220",
+      "id": "GHSA-jcpv-g9rr-qxrc",
+      "package": "hawk",
+      "variant": "fixed",
+      "version": "3.1.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H221",
+      "id": "GHSA-w5hq-hm5m-4548",
+      "package": "store2",
+      "variant": "vulnerable",
+      "version": "2.14.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H221",
+      "id": "GHSA-w5hq-hm5m-4548",
+      "package": "store2",
+      "variant": "fixed",
+      "version": "2.14.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H222",
+      "id": "GHSA-957j-59c2-j692",
+      "package": "getobject",
+      "variant": "vulnerable",
+      "version": "0.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H222",
+      "id": "GHSA-957j-59c2-j692",
+      "package": "getobject",
+      "variant": "fixed",
+      "version": "1.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H223",
+      "id": "GHSA-246p-xmg8-wmcq",
+      "package": "@oneuptime/model",
+      "variant": "vulnerable",
+      "version": "7.0.1814",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H223",
+      "id": "GHSA-246p-xmg8-wmcq",
+      "package": "@oneuptime/model",
+      "variant": "fixed",
+      "version": "7.0.1815",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H224",
+      "id": "GHSA-v78c-4p63-2j6c",
+      "package": "moment-timezone",
+      "variant": "vulnerable",
+      "version": "0.5.34",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H224",
+      "id": "GHSA-v78c-4p63-2j6c",
+      "package": "moment-timezone",
+      "variant": "fixed",
+      "version": "0.5.35",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H225",
+      "id": "GHSA-97pv-4338-r5vp",
+      "package": "file-upload-with-preview",
+      "variant": "vulnerable",
+      "version": "4.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H225",
+      "id": "GHSA-97pv-4338-r5vp",
+      "package": "file-upload-with-preview",
+      "variant": "fixed",
+      "version": "4.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H226",
+      "id": "GHSA-8cpw-73f2-w58m",
+      "package": "selectize-plugin-a11y",
+      "variant": "vulnerable",
+      "version": "1.0.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H226",
+      "id": "GHSA-8cpw-73f2-w58m",
+      "package": "selectize-plugin-a11y",
+      "variant": "fixed",
+      "version": "1.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H227",
+      "id": "GHSA-c36v-fmgq-m8hx",
+      "package": "immer",
+      "variant": "vulnerable",
+      "version": "9.0.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H227",
+      "id": "GHSA-c36v-fmgq-m8hx",
+      "package": "immer",
+      "variant": "fixed",
+      "version": "9.0.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H228",
+      "id": "GHSA-j63v-mwhm-56jx",
+      "package": "@sigstore/oci",
+      "variant": "vulnerable",
+      "version": "0.7.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H228",
+      "id": "GHSA-j63v-mwhm-56jx",
+      "package": "@sigstore/oci",
+      "variant": "fixed",
+      "version": "0.7.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H229",
+      "id": "GHSA-8v8x-cx79-35w7",
+      "package": "@remix-run/react",
+      "variant": "vulnerable",
+      "version": "2.17.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H229",
+      "id": "GHSA-8v8x-cx79-35w7",
+      "package": "@remix-run/react",
+      "variant": "fixed",
+      "version": "2.17.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H230",
+      "id": "GHSA-vcjj-xf2r-mwvc",
+      "package": "knockout",
+      "variant": "vulnerable",
+      "version": "3.4.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H230",
+      "id": "GHSA-vcjj-xf2r-mwvc",
+      "package": "knockout",
+      "variant": "fixed",
+      "version": "3.5.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H231",
+      "id": "GHSA-9jm3-5835-537m",
+      "package": "apex-publish-static-files",
+      "variant": "vulnerable",
+      "version": "2.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H231",
+      "id": "GHSA-9jm3-5835-537m",
+      "package": "apex-publish-static-files",
+      "variant": "fixed",
+      "version": "2.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H232",
+      "id": "GHSA-72gr-qfp7-vwhw",
+      "package": "h3",
+      "variant": "vulnerable",
+      "version": "1.15.8",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H232",
+      "id": "GHSA-72gr-qfp7-vwhw",
+      "package": "h3",
+      "variant": "fixed",
+      "version": "1.15.9",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H233",
+      "id": "GHSA-mp66-8ww2-pcwm",
+      "package": "@graphql-tools/executor-legacy-ws",
+      "variant": "vulnerable",
+      "version": "1.1.35",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H233",
+      "id": "GHSA-mp66-8ww2-pcwm",
+      "package": "@graphql-tools/executor-legacy-ws",
+      "variant": "fixed",
+      "version": "1.1.36",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H234",
+      "id": "GHSA-g68x-vvqq-pvw3",
+      "package": "ckeditor",
+      "variant": "vulnerable",
+      "version": "4.10.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H234",
+      "id": "GHSA-g68x-vvqq-pvw3",
+      "package": "ckeditor",
+      "variant": "fixed",
+      "version": "4.11.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H235",
+      "id": "GHSA-fh39-c73x-5pjv",
+      "package": "@quasar/app-vite",
+      "variant": "vulnerable",
+      "version": "3.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H235",
+      "id": "GHSA-fh39-c73x-5pjv",
+      "package": "@quasar/app-vite",
+      "variant": "fixed",
+      "version": "3.3.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H236",
+      "id": "GHSA-2ghc-6v89-pw9j",
+      "package": "body-parser-xml",
+      "variant": "vulnerable",
+      "version": "2.0.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H236",
+      "id": "GHSA-2ghc-6v89-pw9j",
+      "package": "body-parser-xml",
+      "variant": "fixed",
+      "version": "2.0.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H237",
+      "id": "GHSA-f7f6-9jq7-3rqj",
+      "package": "estree-util-value-to-estree",
+      "variant": "vulnerable",
+      "version": "3.3.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H237",
+      "id": "GHSA-f7f6-9jq7-3rqj",
+      "package": "estree-util-value-to-estree",
+      "variant": "fixed",
+      "version": "3.3.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H238",
+      "id": "GHSA-2cmg-v53w-8xfp",
+      "package": "@backstage/plugin-scaffolder-backend-module-confluence-to-markdown",
+      "variant": "vulnerable",
+      "version": "0.3.24",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H238",
+      "id": "GHSA-2cmg-v53w-8xfp",
+      "package": "@backstage/plugin-scaffolder-backend-module-confluence-to-markdown",
+      "variant": "fixed",
+      "version": "0.3.25",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H239",
+      "id": "GHSA-3p92-886g-qxpq",
+      "package": "floody",
+      "variant": "vulnerable",
+      "version": "0.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H239",
+      "id": "GHSA-3p92-886g-qxpq",
+      "package": "floody",
+      "variant": "fixed",
+      "version": "0.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H240",
+      "id": "GHSA-53rv-hcvm-rpp9",
+      "package": "@lodestar/reqresp",
+      "variant": "vulnerable",
+      "version": "1.24.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H240",
+      "id": "GHSA-53rv-hcvm-rpp9",
+      "package": "@lodestar/reqresp",
+      "variant": "fixed",
+      "version": "1.25.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H241",
+      "id": "GHSA-w6v7-w58j-pg5r",
+      "package": "@theia/plugin-ext",
+      "variant": "vulnerable",
+      "version": "1.17.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H241",
+      "id": "GHSA-w6v7-w58j-pg5r",
+      "package": "@theia/plugin-ext",
+      "variant": "fixed",
+      "version": "1.18.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H242",
+      "id": "GHSA-55xv-f85c-248q",
+      "package": "jsx-slack",
+      "variant": "vulnerable",
+      "version": "4.5.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H242",
+      "id": "GHSA-55xv-f85c-248q",
+      "package": "jsx-slack",
+      "variant": "fixed",
+      "version": "4.5.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H243",
+      "id": "GHSA-q333-f498-w2x7",
+      "package": "@backstage/plugin-auth-backend-module-cloudflare-access-provider",
+      "variant": "vulnerable",
+      "version": "0.4.19",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H243",
+      "id": "GHSA-q333-f498-w2x7",
+      "package": "@backstage/plugin-auth-backend-module-cloudflare-access-provider",
+      "variant": "fixed",
+      "version": "0.5.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H244",
+      "id": "GHSA-4vvg-x86p-mvqc",
+      "package": "sysend",
+      "variant": "vulnerable",
+      "version": "1.9.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H244",
+      "id": "GHSA-4vvg-x86p-mvqc",
+      "package": "sysend",
+      "variant": "fixed",
+      "version": "1.10.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H245",
+      "id": "GHSA-r67j-r569-jrwp",
+      "package": "thrift",
+      "variant": "vulnerable",
+      "version": "0.22.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H245",
+      "id": "GHSA-r67j-r569-jrwp",
+      "package": "thrift",
+      "variant": "fixed",
+      "version": "0.23.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H246",
+      "id": "GHSA-6cgh-hjpw-q3gq",
+      "package": "stellar-sdk",
+      "variant": "vulnerable",
+      "version": "8.2.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H246",
+      "id": "GHSA-6cgh-hjpw-q3gq",
+      "package": "stellar-sdk",
+      "variant": "fixed",
+      "version": "8.2.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H247",
+      "id": "GHSA-vr7g-88fq-vhq3",
+      "package": "@paperclipai/server",
+      "variant": "vulnerable",
+      "version": "2026.403.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H247",
+      "id": "GHSA-vr7g-88fq-vhq3",
+      "package": "@paperclipai/server",
+      "variant": "fixed",
+      "version": "2026.416.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H248",
+      "id": "GHSA-w868-4576-rv24",
+      "package": "ntesseract",
+      "variant": "vulnerable",
+      "version": "0.2.8",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H248",
+      "id": "GHSA-w868-4576-rv24",
+      "package": "ntesseract",
+      "variant": "fixed",
+      "version": "0.2.9",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H249",
+      "id": "GHSA-7mc5-chhp-fmc3",
+      "package": "negotiator",
+      "variant": "vulnerable",
+      "version": "0.6.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H249",
+      "id": "GHSA-7mc5-chhp-fmc3",
+      "package": "negotiator",
+      "variant": "fixed",
+      "version": "0.6.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H250",
+      "id": "GHSA-6vc5-vf29-ffr2",
+      "package": "@nx/docker",
+      "variant": "vulnerable",
+      "version": "22.7.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H250",
+      "id": "GHSA-6vc5-vf29-ffr2",
+      "package": "@nx/docker",
+      "variant": "fixed",
+      "version": "22.7.8",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H251",
+      "id": "GHSA-q54r-r9pr-w7qv",
+      "package": "hexo",
+      "variant": "vulnerable",
+      "version": "5.4.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H251",
+      "id": "GHSA-q54r-r9pr-w7qv",
+      "package": "hexo",
+      "variant": "fixed",
+      "version": "6.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H252",
+      "id": "GHSA-jrqm-vmqc-gm93",
+      "package": "ckeditor5",
+      "variant": "vulnerable",
+      "version": "47.5.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H252",
+      "id": "GHSA-jrqm-vmqc-gm93",
+      "package": "ckeditor5",
+      "variant": "fixed",
+      "version": "47.6.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H253",
+      "id": "GHSA-5j3g-jfq3-7jwx",
+      "package": "bassmaster",
+      "variant": "vulnerable",
+      "version": "1.5.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H253",
+      "id": "GHSA-5j3g-jfq3-7jwx",
+      "package": "bassmaster",
+      "variant": "fixed",
+      "version": "1.5.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H254",
+      "id": "GHSA-9ghw-48h5-v2w5",
+      "package": "@backstage/plugin-proxy-backend",
+      "variant": "vulnerable",
+      "version": "0.6.16",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H254",
+      "id": "GHSA-9ghw-48h5-v2w5",
+      "package": "@backstage/plugin-proxy-backend",
+      "variant": "fixed",
+      "version": "0.6.17",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H255",
+      "id": "GHSA-g5cg-6c7v-mmpw",
+      "package": "hackmd-mcp",
+      "variant": "vulnerable",
+      "version": "1.4.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H255",
+      "id": "GHSA-g5cg-6c7v-mmpw",
+      "package": "hackmd-mcp",
+      "variant": "fixed",
+      "version": "1.5.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H256",
+      "id": "GHSA-2r5q-h53f-9rp3",
+      "package": "@yeger/turbo-graph",
+      "variant": "vulnerable",
+      "version": "2.8.11",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H256",
+      "id": "GHSA-2r5q-h53f-9rp3",
+      "package": "@yeger/turbo-graph",
+      "variant": "fixed",
+      "version": "2.8.12",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H257",
+      "id": "GHSA-829q-m3qg-ph8r",
+      "package": "vega-selections",
+      "variant": "vulnerable",
+      "version": "5.6.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H257",
+      "id": "GHSA-829q-m3qg-ph8r",
+      "package": "vega-selections",
+      "variant": "fixed",
+      "version": "5.6.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H258",
+      "id": "GHSA-mjf5-7g4m-gx5w",
+      "package": "storybook",
+      "variant": "vulnerable",
+      "version": "9.1.18",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H258",
+      "id": "GHSA-mjf5-7g4m-gx5w",
+      "package": "storybook",
+      "variant": "fixed",
+      "version": "9.1.19",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H259",
+      "id": "GHSA-7942-2fx8-qhpf",
+      "package": "raneto",
+      "variant": "vulnerable",
+      "version": "0.17.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H259",
+      "id": "GHSA-7942-2fx8-qhpf",
+      "package": "raneto",
+      "variant": "fixed",
+      "version": "0.17.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H260",
+      "id": "GHSA-68fv-2mgg-jv7q",
+      "package": "source-map-js",
+      "variant": "vulnerable",
+      "version": "1.2.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H260",
+      "id": "GHSA-68fv-2mgg-jv7q",
+      "package": "source-map-js",
+      "variant": "fixed",
+      "version": "1.2.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H261",
+      "id": "GHSA-rjmf-p882-645m",
+      "package": "mongodb-client-encryption",
+      "variant": "vulnerable",
+      "version": "1.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H261",
+      "id": "GHSA-rjmf-p882-645m",
+      "package": "mongodb-client-encryption",
+      "variant": "fixed",
+      "version": "1.2.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H262",
+      "id": "GHSA-23wx-cgxq-vpwx",
+      "package": "dset",
+      "variant": "vulnerable",
+      "version": "3.1.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H262",
+      "id": "GHSA-23wx-cgxq-vpwx",
+      "package": "dset",
+      "variant": "fixed",
+      "version": "3.1.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H263",
+      "id": "GHSA-m6mg-jvjf-w44x",
+      "package": "conf-cfg-ini",
+      "variant": "vulnerable",
+      "version": "1.2.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H263",
+      "id": "GHSA-m6mg-jvjf-w44x",
+      "package": "conf-cfg-ini",
+      "variant": "fixed",
+      "version": "1.2.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H264",
+      "id": "GHSA-qw6h-vgh9-j6wx",
+      "package": "express",
+      "variant": "vulnerable",
+      "version": "4.19.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H264",
+      "id": "GHSA-qw6h-vgh9-j6wx",
+      "package": "express",
+      "variant": "fixed",
+      "version": "4.20.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H265",
+      "id": "GHSA-mfcp-34xw-p57x",
+      "package": "saml2-js",
+      "variant": "vulnerable",
+      "version": "2.0.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H265",
+      "id": "GHSA-mfcp-34xw-p57x",
+      "package": "saml2-js",
+      "variant": "fixed",
+      "version": "2.0.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H266",
+      "id": "GHSA-9534-h433-2rjf",
+      "package": "utilitify",
+      "variant": "vulnerable",
+      "version": "1.0.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H266",
+      "id": "GHSA-9534-h433-2rjf",
+      "package": "utilitify",
+      "variant": "fixed",
+      "version": "1.0.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H267",
+      "id": "GHSA-g78m-2chm-r7qv",
+      "package": "websocket-extensions",
+      "variant": "vulnerable",
+      "version": "0.1.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H267",
+      "id": "GHSA-g78m-2chm-r7qv",
+      "package": "websocket-extensions",
+      "variant": "fixed",
+      "version": "0.1.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H268",
+      "id": "GHSA-5mx2-w598-339m",
+      "package": "@langchain/langgraph-checkpoint-redis",
+      "variant": "vulnerable",
+      "version": "1.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H268",
+      "id": "GHSA-5mx2-w598-339m",
+      "package": "@langchain/langgraph-checkpoint-redis",
+      "variant": "fixed",
+      "version": "1.0.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H269",
+      "id": "GHSA-cv96-5348-p5p8",
+      "package": "@budibase/server",
+      "variant": "vulnerable",
+      "version": "3.35.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H269",
+      "id": "GHSA-cv96-5348-p5p8",
+      "package": "@budibase/server",
+      "variant": "fixed",
+      "version": "3.35.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H270",
+      "id": "GHSA-wm5r-5qp3-5vxf",
+      "package": "dbgate-api",
+      "variant": "vulnerable",
+      "version": "7.1.8",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H270",
+      "id": "GHSA-wm5r-5qp3-5vxf",
+      "package": "dbgate-api",
+      "variant": "fixed",
+      "version": "7.1.9",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H271",
+      "id": "GHSA-9crc-q9x8-hgqq",
+      "package": "vitest",
+      "variant": "vulnerable",
+      "version": "3.0.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H271",
+      "id": "GHSA-9crc-q9x8-hgqq",
+      "package": "vitest",
+      "variant": "fixed",
+      "version": "3.0.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H272",
+      "id": "GHSA-p95v-992w-h6c3",
+      "package": "@toon-format/toon",
+      "variant": "vulnerable",
+      "version": "2.3.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H272",
+      "id": "GHSA-p95v-992w-h6c3",
+      "package": "@toon-format/toon",
+      "variant": "fixed",
+      "version": "2.3.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H273",
+      "id": "GHSA-35q2-47q7-3pc3",
+      "package": "redis",
+      "variant": "vulnerable",
+      "version": "3.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H273",
+      "id": "GHSA-35q2-47q7-3pc3",
+      "package": "redis",
+      "variant": "fixed",
+      "version": "3.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H274",
+      "id": "GHSA-wwg2-2crq-6grr",
+      "package": "@strikeentco/set",
+      "variant": "vulnerable",
+      "version": "1.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H274",
+      "id": "GHSA-wwg2-2crq-6grr",
+      "package": "@strikeentco/set",
+      "variant": "fixed",
+      "version": "1.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H275",
+      "id": "GHSA-w7h5-55jg-cq2f",
+      "package": "@tygo-van-den-hurk/slyde",
+      "variant": "vulnerable",
+      "version": "0.0.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H275",
+      "id": "GHSA-w7h5-55jg-cq2f",
+      "package": "@tygo-van-den-hurk/slyde",
+      "variant": "fixed",
+      "version": "0.0.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H276",
+      "id": "GHSA-fwr7-v2mv-hh25",
+      "package": "async",
+      "variant": "vulnerable",
+      "version": "2.6.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H276",
+      "id": "GHSA-fwr7-v2mv-hh25",
+      "package": "async",
+      "variant": "fixed",
+      "version": "2.6.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H277",
+      "id": "GHSA-xhq9-whgq-49j5",
+      "package": "@vendure/dashboard",
+      "variant": "vulnerable",
+      "version": "3.6.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H277",
+      "id": "GHSA-xhq9-whgq-49j5",
+      "package": "@vendure/dashboard",
+      "variant": "fixed",
+      "version": "3.6.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H278",
+      "id": "GHSA-3xgx-r9j4-qw9w",
+      "package": "dexie",
+      "variant": "vulnerable",
+      "version": "3.2.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H278",
+      "id": "GHSA-3xgx-r9j4-qw9w",
+      "package": "dexie",
+      "variant": "fixed",
+      "version": "3.2.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H279",
+      "id": "GHSA-j3mm-wmfm-mwvh",
+      "package": "@ckeditor/ckeditor5-real-time-collaboration",
+      "variant": "vulnerable",
+      "version": "44.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H279",
+      "id": "GHSA-j3mm-wmfm-mwvh",
+      "package": "@ckeditor/ckeditor5-real-time-collaboration",
+      "variant": "fixed",
+      "version": "44.2.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H280",
+      "id": "GHSA-px4h-xg32-q955",
+      "package": "normalize-url",
+      "variant": "vulnerable",
+      "version": "6.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H280",
+      "id": "GHSA-px4h-xg32-q955",
+      "package": "normalize-url",
+      "variant": "fixed",
+      "version": "6.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H281",
+      "id": "GHSA-gfqf-9w98-7jmx",
+      "package": "stimulsoft-dashboards-js",
+      "variant": "vulnerable",
+      "version": "2024.1.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H281",
+      "id": "GHSA-gfqf-9w98-7jmx",
+      "package": "stimulsoft-dashboards-js",
+      "variant": "fixed",
+      "version": "2024.1.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H282",
+      "id": "GHSA-3hvj-2783-34x2",
+      "package": "njwt",
+      "variant": "vulnerable",
+      "version": "2.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H282",
+      "id": "GHSA-3hvj-2783-34x2",
+      "package": "njwt",
+      "variant": "fixed",
+      "version": "2.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H283",
+      "id": "GHSA-g452-6rfc-vrvx",
+      "package": "open-graph",
+      "variant": "vulnerable",
+      "version": "0.2.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H283",
+      "id": "GHSA-g452-6rfc-vrvx",
+      "package": "open-graph",
+      "variant": "fixed",
+      "version": "0.2.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H284",
+      "id": "GHSA-65h7-9wrw-629c",
+      "package": "frontmcp",
+      "variant": "vulnerable",
+      "version": "1.4.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H284",
+      "id": "GHSA-65h7-9wrw-629c",
+      "package": "frontmcp",
+      "variant": "fixed",
+      "version": "1.5.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H285",
+      "id": "GHSA-pj96-35fp-cfcc",
+      "package": "exifreader",
+      "variant": "vulnerable",
+      "version": "4.41.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H285",
+      "id": "GHSA-pj96-35fp-cfcc",
+      "package": "exifreader",
+      "variant": "fixed",
+      "version": "4.41.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H286",
+      "id": "GHSA-qrmc-fj45-qfc2",
+      "package": "extend",
+      "variant": "vulnerable",
+      "version": "2.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H286",
+      "id": "GHSA-qrmc-fj45-qfc2",
+      "package": "extend",
+      "variant": "fixed",
+      "version": "2.0.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H287",
+      "id": "GHSA-2g7v-hghf-grg4",
+      "package": "mcp-maigret",
+      "variant": "vulnerable",
+      "version": "1.0.12",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H287",
+      "id": "GHSA-2g7v-hghf-grg4",
+      "package": "mcp-maigret",
+      "variant": "fixed",
+      "version": "1.0.13",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H288",
+      "id": "GHSA-p2ph-7g93-hw3m",
+      "package": "@intlify/message-resolver",
+      "variant": "vulnerable",
+      "version": "9.1.10",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H288",
+      "id": "GHSA-p2ph-7g93-hw3m",
+      "package": "@intlify/message-resolver",
+      "variant": "fixed",
+      "version": "9.1.11",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H289",
+      "id": "GHSA-fv7c-fp4j-7gwp",
+      "package": "@babel/plugin-transform-modules-systemjs",
+      "variant": "vulnerable",
+      "version": "7.29.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H289",
+      "id": "GHSA-fv7c-fp4j-7gwp",
+      "package": "@babel/plugin-transform-modules-systemjs",
+      "variant": "fixed",
+      "version": "7.29.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H290",
+      "id": "GHSA-4v96-m8xv-x83v",
+      "package": "atlassian-connect-express",
+      "variant": "vulnerable",
+      "version": "6.5.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H290",
+      "id": "GHSA-4v96-m8xv-x83v",
+      "package": "atlassian-connect-express",
+      "variant": "fixed",
+      "version": "6.6.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H291",
+      "id": "GHSA-hg2p-2cvq-4ppv",
+      "package": "lazysizes",
+      "variant": "vulnerable",
+      "version": "5.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H291",
+      "id": "GHSA-hg2p-2cvq-4ppv",
+      "package": "lazysizes",
+      "variant": "fixed",
+      "version": "5.2.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H292",
+      "id": "GHSA-796p-j2gh-9m2q",
+      "package": "@phala/dcap-qvl",
+      "variant": "vulnerable",
+      "version": "0.3.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H292",
+      "id": "GHSA-796p-j2gh-9m2q",
+      "package": "@phala/dcap-qvl",
+      "variant": "fixed",
+      "version": "0.3.9",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H293",
+      "id": "GHSA-vm6g-8r4h-22x8",
+      "package": "@builder.io/qwik-city",
+      "variant": "vulnerable",
+      "version": "1.11.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H293",
+      "id": "GHSA-vm6g-8r4h-22x8",
+      "package": "@builder.io/qwik-city",
+      "variant": "fixed",
+      "version": "1.12.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H294",
+      "id": "GHSA-m4w9-gch5-c2g4",
+      "package": "client-certificate-auth",
+      "variant": "vulnerable",
+      "version": "0.3.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H294",
+      "id": "GHSA-m4w9-gch5-c2g4",
+      "package": "client-certificate-auth",
+      "variant": "fixed",
+      "version": "1.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H295",
+      "id": "GHSA-hw4r-xr38-hm8j",
+      "package": "unicode-json",
+      "variant": "vulnerable",
+      "version": "1.0.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H295",
+      "id": "GHSA-hw4r-xr38-hm8j",
+      "package": "unicode-json",
+      "variant": "fixed",
+      "version": "2.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H296",
+      "id": "GHSA-84fq-6626-w5fg",
+      "package": "crumb",
+      "variant": "vulnerable",
+      "version": "2.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H296",
+      "id": "GHSA-84fq-6626-w5fg",
+      "package": "crumb",
+      "variant": "fixed",
+      "version": "3.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H297",
+      "id": "GHSA-6chw-6frg-f759",
+      "package": "acorn",
+      "variant": "vulnerable",
+      "version": "6.4.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H297",
+      "id": "GHSA-6chw-6frg-f759",
+      "package": "acorn",
+      "variant": "fixed",
+      "version": "6.4.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H298",
+      "id": "GHSA-v52w-28xh-v562",
+      "package": "@kozou/api",
+      "variant": "vulnerable",
+      "version": "1.8.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H298",
+      "id": "GHSA-v52w-28xh-v562",
+      "package": "@kozou/api",
+      "variant": "fixed",
+      "version": "1.8.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H299",
+      "id": "GHSA-5x6v-p487-7qh2",
+      "package": "@langchain/redis",
+      "variant": "vulnerable",
+      "version": "1.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H299",
+      "id": "GHSA-5x6v-p487-7qh2",
+      "package": "@langchain/redis",
+      "variant": "fixed",
+      "version": "1.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H300",
+      "id": "GHSA-g29v-q6h7-76wh",
+      "package": "electerm",
+      "variant": "vulnerable",
+      "version": "3.8.15",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H300",
+      "id": "GHSA-g29v-q6h7-76wh",
+      "package": "electerm",
+      "variant": "fixed",
+      "version": "3.9.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H301",
+      "id": "GHSA-cwc9-cp4j-mcvv",
+      "package": "@libp2p/gossipsub",
+      "variant": "vulnerable",
+      "version": "15.0.23",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H301",
+      "id": "GHSA-cwc9-cp4j-mcvv",
+      "package": "@libp2p/gossipsub",
+      "variant": "fixed",
+      "version": "16.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H302",
+      "id": "GHSA-49q7-c7j4-3p7m",
+      "package": "elliptic",
+      "variant": "vulnerable",
+      "version": "6.5.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H302",
+      "id": "GHSA-49q7-c7j4-3p7m",
+      "package": "elliptic",
+      "variant": "fixed",
+      "version": "6.5.7",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H303",
+      "id": "GHSA-5w8q-x7hc-jhp6",
+      "package": "node-simple-router",
+      "variant": "vulnerable",
+      "version": "0.10.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H303",
+      "id": "GHSA-5w8q-x7hc-jhp6",
+      "package": "node-simple-router",
+      "variant": "fixed",
+      "version": "0.10.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H304",
+      "id": "GHSA-9xr8-8hmc-389f",
+      "package": "vant",
+      "variant": "vulnerable",
+      "version": "2.1.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H304",
+      "id": "GHSA-9xr8-8hmc-389f",
+      "package": "vant",
+      "variant": "fixed",
+      "version": "2.1.8",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H305",
+      "id": "GHSA-8g7p-74h8-hg48",
+      "package": "https-proxy-agent",
+      "variant": "vulnerable",
+      "version": "2.1.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H305",
+      "id": "GHSA-8g7p-74h8-hg48",
+      "package": "https-proxy-agent",
+      "variant": "fixed",
+      "version": "2.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H306",
+      "id": "GHSA-jjmg-x456-w976",
+      "package": "csrf-csrf",
+      "variant": "vulnerable",
+      "version": "2.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H306",
+      "id": "GHSA-jjmg-x456-w976",
+      "package": "csrf-csrf",
+      "variant": "fixed",
+      "version": "2.2.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H307",
+      "id": "GHSA-5c8j-xr24-2665",
+      "package": "printer",
+      "variant": "vulnerable",
+      "version": "0.0.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H307",
+      "id": "GHSA-5c8j-xr24-2665",
+      "package": "printer",
+      "variant": "fixed",
+      "version": "0.0.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H308",
+      "id": "GHSA-2977-5php-6789",
+      "package": "erxes",
+      "variant": "vulnerable",
+      "version": "1.5.10",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H308",
+      "id": "GHSA-2977-5php-6789",
+      "package": "erxes",
+      "variant": "fixed",
+      "version": "1.6.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H309",
+      "id": "GHSA-8m36-62rw-9mxw",
+      "package": "mapshaper",
+      "variant": "vulnerable",
+      "version": "0.6.43",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H309",
+      "id": "GHSA-8m36-62rw-9mxw",
+      "package": "mapshaper",
+      "variant": "fixed",
+      "version": "0.6.44",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H310",
+      "id": "GHSA-gvwq-6fmx-28xm",
+      "package": "node-opcua-alarm-condition",
+      "variant": "vulnerable",
+      "version": "2.134.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H310",
+      "id": "GHSA-gvwq-6fmx-28xm",
+      "package": "node-opcua-alarm-condition",
+      "variant": "fixed",
+      "version": "2.137.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H311",
+      "id": "GHSA-9qj9-36jm-prpv",
+      "package": "fresh",
+      "variant": "vulnerable",
+      "version": "0.5.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H311",
+      "id": "GHSA-9qj9-36jm-prpv",
+      "package": "fresh",
+      "variant": "fixed",
+      "version": "0.5.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H312",
+      "id": "GHSA-3627-w2qr-5fxr",
+      "package": "fuseki",
+      "variant": "vulnerable",
+      "version": "1.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H312",
+      "id": "GHSA-3627-w2qr-5fxr",
+      "package": "fuseki",
+      "variant": "fixed",
+      "version": "1.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H313",
+      "id": "GHSA-pq96-jpmf-w254",
+      "package": "quasar",
+      "variant": "vulnerable",
+      "version": "2.21.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H313",
+      "id": "GHSA-pq96-jpmf-w254",
+      "package": "quasar",
+      "variant": "fixed",
+      "version": "2.22.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H314",
+      "id": "GHSA-96h4-vgxj-gvm2",
+      "package": "@nestjs/microservices",
+      "variant": "vulnerable",
+      "version": "11.2.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H314",
+      "id": "GHSA-96h4-vgxj-gvm2",
+      "package": "@nestjs/microservices",
+      "variant": "fixed",
+      "version": "11.2.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H315",
+      "id": "GHSA-gg2g-m5wc-vccq",
+      "package": "projen",
+      "variant": "vulnerable",
+      "version": "0.16.40",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H315",
+      "id": "GHSA-gg2g-m5wc-vccq",
+      "package": "projen",
+      "variant": "fixed",
+      "version": "0.16.41",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H316",
+      "id": "GHSA-x9gp-vjh6-3wv6",
+      "package": "@ckeditor/ckeditor5-clipboard",
+      "variant": "vulnerable",
+      "version": "46.0.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H316",
+      "id": "GHSA-x9gp-vjh6-3wv6",
+      "package": "@ckeditor/ckeditor5-clipboard",
+      "variant": "fixed",
+      "version": "46.0.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H317",
+      "id": "GHSA-j377-2x76-558h",
+      "package": "is-email",
+      "variant": "vulnerable",
+      "version": "1.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H317",
+      "id": "GHSA-j377-2x76-558h",
+      "package": "is-email",
+      "variant": "fixed",
+      "version": "1.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H318",
+      "id": "GHSA-6jcc-5g8w-32mx",
+      "package": "i18next",
+      "variant": "vulnerable",
+      "version": "26.3.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H318",
+      "id": "GHSA-6jcc-5g8w-32mx",
+      "package": "i18next",
+      "variant": "fixed",
+      "version": "26.3.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H319",
+      "id": "GHSA-43fj-qp3h-hrh5",
+      "package": "@sync-in/server",
+      "variant": "vulnerable",
+      "version": "2.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H319",
+      "id": "GHSA-43fj-qp3h-hrh5",
+      "package": "@sync-in/server",
+      "variant": "fixed",
+      "version": "2.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H320",
+      "id": "GHSA-qxrj-hx23-xp82",
+      "package": "@koa/cors",
+      "variant": "vulnerable",
+      "version": "4.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H320",
+      "id": "GHSA-qxrj-hx23-xp82",
+      "package": "@koa/cors",
+      "variant": "fixed",
+      "version": "5.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H321",
+      "id": "GHSA-f9j6-8p6x-r9j6",
+      "package": "@sd-jwt/core",
+      "variant": "vulnerable",
+      "version": "0.19.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H321",
+      "id": "GHSA-f9j6-8p6x-r9j6",
+      "package": "@sd-jwt/core",
+      "variant": "fixed",
+      "version": "0.20.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H322",
+      "id": "GHSA-vmqq-7qvx-68qx",
+      "package": "promise-probe",
+      "variant": "vulnerable",
+      "version": "0.1.9",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H322",
+      "id": "GHSA-vmqq-7qvx-68qx",
+      "package": "promise-probe",
+      "variant": "fixed",
+      "version": "0.1.10",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H323",
+      "id": "GHSA-jrc7-96c5-q579",
+      "package": "maplibre-gl",
+      "variant": "vulnerable",
+      "version": "6.4.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H323",
+      "id": "GHSA-jrc7-96c5-q579",
+      "package": "maplibre-gl",
+      "variant": "fixed",
+      "version": "6.4.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H324",
+      "id": "GHSA-gv74-j8m3-fg5f",
+      "package": "@better-auth/sso",
+      "variant": "vulnerable",
+      "version": "1.6.10",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H324",
+      "id": "GHSA-gv74-j8m3-fg5f",
+      "package": "@better-auth/sso",
+      "variant": "fixed",
+      "version": "1.6.11",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H325",
+      "id": "GHSA-hrpp-f84w-xhfg",
+      "package": "vue-moment",
+      "variant": "vulnerable",
+      "version": "4.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H325",
+      "id": "GHSA-hrpp-f84w-xhfg",
+      "package": "vue-moment",
+      "variant": "fixed",
+      "version": "4.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H326",
+      "id": "GHSA-8r69-3cvp-wxc3",
+      "package": "@apollo/server",
+      "variant": "vulnerable",
+      "version": "4.0.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H326",
+      "id": "GHSA-8r69-3cvp-wxc3",
+      "package": "@apollo/server",
+      "variant": "fixed",
+      "version": "4.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H327",
+      "id": "GHSA-v5v3-8jqf-vg27",
+      "package": "aerospike",
+      "variant": "vulnerable",
+      "version": "2.4.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H327",
+      "id": "GHSA-v5v3-8jqf-vg27",
+      "package": "aerospike",
+      "variant": "fixed",
+      "version": "2.4.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H328",
+      "id": "GHSA-3ch2-jxxc-v4xf",
+      "package": "@akoskm/create-mcp-server-stdio",
+      "variant": "vulnerable",
+      "version": "0.0.12",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H328",
+      "id": "GHSA-3ch2-jxxc-v4xf",
+      "package": "@akoskm/create-mcp-server-stdio",
+      "variant": "fixed",
+      "version": "0.0.13",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H329",
+      "id": "GHSA-qm28-7hqv-wg5j",
+      "package": "ng-packagr",
+      "variant": "vulnerable",
+      "version": "10.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H329",
+      "id": "GHSA-qm28-7hqv-wg5j",
+      "package": "ng-packagr",
+      "variant": "fixed",
+      "version": "10.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H330",
+      "id": "GHSA-x8qp-wqqm-57ph",
+      "package": "@intlify/core-base",
+      "variant": "vulnerable",
+      "version": "11.1.9",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H330",
+      "id": "GHSA-x8qp-wqqm-57ph",
+      "package": "@intlify/core-base",
+      "variant": "fixed",
+      "version": "11.1.10",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H331",
+      "id": "GHSA-2xwv-3cc9-fp7c",
+      "package": "seneca",
+      "variant": "vulnerable",
+      "version": "3.8.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H331",
+      "id": "GHSA-2xwv-3cc9-fp7c",
+      "package": "seneca",
+      "variant": "fixed",
+      "version": "3.9.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H332",
+      "id": "GHSA-769c-qphh-g3wm",
+      "package": "macaca-chromedriver",
+      "variant": "vulnerable",
+      "version": "1.0.28",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H332",
+      "id": "GHSA-769c-qphh-g3wm",
+      "package": "macaca-chromedriver",
+      "variant": "fixed",
+      "version": "1.0.29",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H333",
+      "id": "GHSA-v9wp-8r97-v6xg",
+      "package": "jquery.json-viewer",
+      "variant": "vulnerable",
+      "version": "1.2.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H333",
+      "id": "GHSA-v9wp-8r97-v6xg",
+      "package": "jquery.json-viewer",
+      "variant": "fixed",
+      "version": "1.3.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H334",
+      "id": "GHSA-hg78-c92r-hvwr",
+      "package": "mqtt",
+      "variant": "vulnerable",
+      "version": "0.3.13",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H334",
+      "id": "GHSA-hg78-c92r-hvwr",
+      "package": "mqtt",
+      "variant": "fixed",
+      "version": "1.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H335",
+      "id": "GHSA-h6ch-v84p-w6p9",
+      "package": "diff",
+      "variant": "vulnerable",
+      "version": "3.4.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H335",
+      "id": "GHSA-h6ch-v84p-w6p9",
+      "package": "diff",
+      "variant": "fixed",
+      "version": "3.5.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H336",
+      "id": "GHSA-wvr2-q86m-6whp",
+      "package": "baobab",
+      "variant": "vulnerable",
+      "version": "2.6.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H336",
+      "id": "GHSA-wvr2-q86m-6whp",
+      "package": "baobab",
+      "variant": "fixed",
+      "version": "2.6.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H337",
+      "id": "GHSA-89qm-hm2x-mxm3",
+      "package": "progressbar.js",
+      "variant": "vulnerable",
+      "version": "1.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H337",
+      "id": "GHSA-89qm-hm2x-mxm3",
+      "package": "progressbar.js",
+      "variant": "fixed",
+      "version": "1.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H338",
+      "id": "GHSA-vpcf-gvg4-6qwr",
+      "package": "n8n-workflow",
+      "variant": "vulnerable",
+      "version": "2.10.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H338",
+      "id": "GHSA-vpcf-gvg4-6qwr",
+      "package": "n8n-workflow",
+      "variant": "fixed",
+      "version": "2.10.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H339",
+      "id": "GHSA-rcrx-fpjp-mfrw",
+      "package": "hummus",
+      "variant": "vulnerable",
+      "version": "1.0.110",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H339",
+      "id": "GHSA-rcrx-fpjp-mfrw",
+      "package": "hummus",
+      "variant": "fixed",
+      "version": "1.0.111",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H340",
+      "id": "GHSA-7mwh-4pqv-wmr8",
+      "package": "scss-tokenizer",
+      "variant": "vulnerable",
+      "version": "0.4.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H340",
+      "id": "GHSA-7mwh-4pqv-wmr8",
+      "package": "scss-tokenizer",
+      "variant": "fixed",
+      "version": "0.4.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H341",
+      "id": "GHSA-hwmc-4c8j-xxj7",
+      "package": "sveltekit-superforms",
+      "variant": "vulnerable",
+      "version": "2.27.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H341",
+      "id": "GHSA-hwmc-4c8j-xxj7",
+      "package": "sveltekit-superforms",
+      "variant": "fixed",
+      "version": "2.27.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H342",
+      "id": "GHSA-5844-q3fc-56rh",
+      "package": "pubnub",
+      "variant": "vulnerable",
+      "version": "7.3.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H342",
+      "id": "GHSA-5844-q3fc-56rh",
+      "package": "pubnub",
+      "variant": "fixed",
+      "version": "7.4.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H343",
+      "id": "GHSA-wjmj-h3xc-hxp8",
+      "package": "zsa",
+      "variant": "vulnerable",
+      "version": "0.3.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H343",
+      "id": "GHSA-wjmj-h3xc-hxp8",
+      "package": "zsa",
+      "variant": "fixed",
+      "version": "0.3.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H344",
+      "id": "GHSA-52f5-9888-hmc6",
+      "package": "tmp",
+      "variant": "vulnerable",
+      "version": "0.2.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H344",
+      "id": "GHSA-52f5-9888-hmc6",
+      "package": "tmp",
+      "variant": "fixed",
+      "version": "0.2.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H345",
+      "id": "GHSA-8r88-6cj9-9fh5",
+      "package": "@supabase/auth-js",
+      "variant": "vulnerable",
+      "version": "2.69.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H345",
+      "id": "GHSA-8r88-6cj9-9fh5",
+      "package": "@supabase/auth-js",
+      "variant": "fixed",
+      "version": "2.70.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H346",
+      "id": "GHSA-r2pf-9cw4-5j65",
+      "package": "node-opcua-transport",
+      "variant": "vulnerable",
+      "version": "2.169.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H346",
+      "id": "GHSA-r2pf-9cw4-5j65",
+      "package": "node-opcua-transport",
+      "variant": "fixed",
+      "version": "2.170.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H347",
+      "id": "GHSA-wmw4-mw6x-6vfm",
+      "package": "@fecommunity/reactpress",
+      "variant": "vulnerable",
+      "version": "3.0.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H347",
+      "id": "GHSA-wmw4-mw6x-6vfm",
+      "package": "@fecommunity/reactpress",
+      "variant": "fixed",
+      "version": "3.7.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H348",
+      "id": "GHSA-c9g6-9335-x697",
+      "package": "sockjs",
+      "variant": "vulnerable",
+      "version": "0.3.19",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H348",
+      "id": "GHSA-c9g6-9335-x697",
+      "package": "sockjs",
+      "variant": "fixed",
+      "version": "0.3.20",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H349",
+      "id": "GHSA-8cxp-cjm8-fj36",
+      "package": "blamer",
+      "variant": "vulnerable",
+      "version": "0.1.13",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H349",
+      "id": "GHSA-8cxp-cjm8-fj36",
+      "package": "blamer",
+      "variant": "fixed",
+      "version": "1.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H350",
+      "id": "GHSA-q6jf-24jf-m3cg",
+      "package": "@microsoft/aspire-cli-linux-musl-x64",
+      "variant": "vulnerable",
+      "version": "13.6.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H350",
+      "id": "GHSA-q6jf-24jf-m3cg",
+      "package": "@microsoft/aspire-cli-linux-musl-x64",
+      "variant": "fixed",
+      "version": "13.6.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H351",
+      "id": "GHSA-39pj-gq8q-9pfj",
+      "package": "keystone",
+      "variant": "vulnerable",
+      "version": "0.3.15",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H351",
+      "id": "GHSA-39pj-gq8q-9pfj",
+      "package": "keystone",
+      "variant": "fixed",
+      "version": "0.3.16",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H352",
+      "id": "GHSA-vfj8-5pj7-2f9g",
+      "package": "@openc3/tool-common",
+      "variant": "vulnerable",
+      "version": "5.18.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H352",
+      "id": "GHSA-vfj8-5pj7-2f9g",
+      "package": "@openc3/tool-common",
+      "variant": "fixed",
+      "version": "5.19.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H353",
+      "id": "GHSA-8v63-cqqc-6r2c",
+      "package": "object-path",
+      "variant": "vulnerable",
+      "version": "0.11.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H353",
+      "id": "GHSA-8v63-cqqc-6r2c",
+      "package": "object-path",
+      "variant": "fixed",
+      "version": "0.11.8",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H354",
+      "id": "GHSA-c567-44rc-m5hq",
+      "package": "@rvf/set-get",
+      "variant": "vulnerable",
+      "version": "6.0.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H354",
+      "id": "GHSA-c567-44rc-m5hq",
+      "package": "@rvf/set-get",
+      "variant": "fixed",
+      "version": "6.0.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H355",
+      "id": "GHSA-753c-phhg-cj29",
+      "package": "madge",
+      "variant": "vulnerable",
+      "version": "4.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H355",
+      "id": "GHSA-753c-phhg-cj29",
+      "package": "madge",
+      "variant": "fixed",
+      "version": "4.0.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H356",
+      "id": "GHSA-4662-j96g-mv46",
+      "package": "reduce-css-calc",
+      "variant": "vulnerable",
+      "version": "1.2.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H356",
+      "id": "GHSA-4662-j96g-mv46",
+      "package": "reduce-css-calc",
+      "variant": "fixed",
+      "version": "1.2.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H357",
+      "id": "GHSA-wpxw-5xfm-x22v",
+      "package": "meshcentral",
+      "variant": "vulnerable",
+      "version": "1.1.16",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H357",
+      "id": "GHSA-wpxw-5xfm-x22v",
+      "package": "meshcentral",
+      "variant": "fixed",
+      "version": "1.1.17",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H358",
+      "id": "GHSA-rg9r-hr7g-5gc2",
+      "package": "@backstage/plugin-techdocs-backend",
+      "variant": "vulnerable",
+      "version": "2.2.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H358",
+      "id": "GHSA-rg9r-hr7g-5gc2",
+      "package": "@backstage/plugin-techdocs-backend",
+      "variant": "fixed",
+      "version": "2.2.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H359",
+      "id": "GHSA-j259-6c58-9m58",
+      "package": "loopback-connector-postgresql",
+      "variant": "vulnerable",
+      "version": "5.5.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H359",
+      "id": "GHSA-j259-6c58-9m58",
+      "package": "loopback-connector-postgresql",
+      "variant": "fixed",
+      "version": "5.5.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H360",
+      "id": "GHSA-rf54-44jr-q5vf",
+      "package": "url-js",
+      "variant": "vulnerable",
+      "version": "2.0.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H360",
+      "id": "GHSA-rf54-44jr-q5vf",
+      "package": "url-js",
+      "variant": "fixed",
+      "version": "2.1.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H361",
+      "id": "GHSA-ff7x-qrg7-qggm",
+      "package": "dot-prop",
+      "variant": "vulnerable",
+      "version": "5.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H361",
+      "id": "GHSA-ff7x-qrg7-qggm",
+      "package": "dot-prop",
+      "variant": "fixed",
+      "version": "5.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H362",
+      "id": "GHSA-jggr-w7fw-pc2j",
+      "package": "fast-copy",
+      "variant": "vulnerable",
+      "version": "2.1.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H362",
+      "id": "GHSA-jggr-w7fw-pc2j",
+      "package": "fast-copy",
+      "variant": "fixed",
+      "version": "2.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H363",
+      "id": "GHSA-2p3c-p3qw-69r4",
+      "package": "apollo-server",
+      "variant": "vulnerable",
+      "version": "2.25.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H363",
+      "id": "GHSA-2p3c-p3qw-69r4",
+      "package": "apollo-server",
+      "variant": "fixed",
+      "version": "2.25.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H364",
+      "id": "GHSA-pj3v-9cm8-gvj8",
+      "package": "@trpc/server",
+      "variant": "vulnerable",
+      "version": "11.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H364",
+      "id": "GHSA-pj3v-9cm8-gvj8",
+      "package": "@trpc/server",
+      "variant": "fixed",
+      "version": "11.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H365",
+      "id": "GHSA-p495-jxh2-wrfg",
+      "package": "rfc6902",
+      "variant": "vulnerable",
+      "version": "4.0.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H365",
+      "id": "GHSA-p495-jxh2-wrfg",
+      "package": "rfc6902",
+      "variant": "fixed",
+      "version": "5.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H366",
+      "id": "GHSA-vc6r-4x6g-mmqc",
+      "package": "m-server",
+      "variant": "vulnerable",
+      "version": "1.4.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H366",
+      "id": "GHSA-vc6r-4x6g-mmqc",
+      "package": "m-server",
+      "variant": "fixed",
+      "version": "1.4.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H367",
+      "id": "GHSA-53wg-r69p-v3r7",
+      "package": "graphql-modules",
+      "variant": "vulnerable",
+      "version": "2.4.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H367",
+      "id": "GHSA-53wg-r69p-v3r7",
+      "package": "graphql-modules",
+      "variant": "fixed",
+      "version": "2.4.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H368",
+      "id": "GHSA-h3cq-j957-vhxg",
+      "package": "fullpage.js",
+      "variant": "vulnerable",
+      "version": "4.0.4",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H368",
+      "id": "GHSA-h3cq-j957-vhxg",
+      "package": "fullpage.js",
+      "variant": "fixed",
+      "version": "4.0.5",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H369",
+      "id": "GHSA-gvq6-hvvp-h34h",
+      "package": "@adonisjs/bodyparser",
+      "variant": "vulnerable",
+      "version": "10.1.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H369",
+      "id": "GHSA-gvq6-hvvp-h34h",
+      "package": "@adonisjs/bodyparser",
+      "variant": "fixed",
+      "version": "10.1.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H370",
+      "id": "GHSA-w22m-hvvm-xmwx",
+      "package": "fabric",
+      "variant": "vulnerable",
+      "version": "7.3.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H370",
+      "id": "GHSA-w22m-hvvm-xmwx",
+      "package": "fabric",
+      "variant": "fixed",
+      "version": "7.4.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H371",
+      "id": "GHSA-jf75-q64q-g65r",
+      "package": "@waline/vercel",
+      "variant": "vulnerable",
+      "version": "1.40.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H371",
+      "id": "GHSA-jf75-q64q-g65r",
+      "package": "@waline/vercel",
+      "variant": "fixed",
+      "version": "1.41.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H372",
+      "id": "GHSA-6898-wx94-8jq8",
+      "package": "libnotify",
+      "variant": "vulnerable",
+      "version": "1.0.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H372",
+      "id": "GHSA-6898-wx94-8jq8",
+      "package": "libnotify",
+      "variant": "fixed",
+      "version": "1.0.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H373",
+      "id": "GHSA-2jf5-6wwv-vhxx",
+      "package": "inngest",
+      "variant": "vulnerable",
+      "version": "3.53.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H373",
+      "id": "GHSA-2jf5-6wwv-vhxx",
+      "package": "inngest",
+      "variant": "fixed",
+      "version": "3.54.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H374",
+      "id": "GHSA-8f64-q7jc-ccgp",
+      "package": "metascraper",
+      "variant": "vulnerable",
+      "version": "5.1.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H374",
+      "id": "GHSA-8f64-q7jc-ccgp",
+      "package": "metascraper",
+      "variant": "fixed",
+      "version": "5.2.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H375",
+      "id": "GHSA-gch2-phqh-fg9q",
+      "package": "@orval/core",
+      "variant": "vulnerable",
+      "version": "7.20.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H375",
+      "id": "GHSA-gch2-phqh-fg9q",
+      "package": "@orval/core",
+      "variant": "fixed",
+      "version": "7.21.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H376",
+      "id": "GHSA-4hv7-3q38-97m8",
+      "package": "djv",
+      "variant": "vulnerable",
+      "version": "2.1.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H376",
+      "id": "GHSA-4hv7-3q38-97m8",
+      "package": "djv",
+      "variant": "fixed",
+      "version": "2.1.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H377",
+      "id": "GHSA-q43m-ffwr-rpcc",
+      "package": "electron-packager",
+      "variant": "vulnerable",
+      "version": "6.0.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H377",
+      "id": "GHSA-q43m-ffwr-rpcc",
+      "package": "electron-packager",
+      "variant": "fixed",
+      "version": "7.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H378",
+      "id": "GHSA-q52j-4q2q-hcj6",
+      "package": "console-io",
+      "variant": "vulnerable",
+      "version": "2.2.13",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H378",
+      "id": "GHSA-q52j-4q2q-hcj6",
+      "package": "console-io",
+      "variant": "fixed",
+      "version": "2.3.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H379",
+      "id": "GHSA-8qjv-jj2q-x832",
+      "package": "auth0-js",
+      "variant": "vulnerable",
+      "version": "9.32.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H379",
+      "id": "GHSA-8qjv-jj2q-x832",
+      "package": "auth0-js",
+      "variant": "fixed",
+      "version": "10.0.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H380",
+      "id": "GHSA-73wf-gq98-2v4g",
+      "package": "browserslist",
+      "variant": "vulnerable",
+      "version": "4.28.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H380",
+      "id": "GHSA-73wf-gq98-2v4g",
+      "package": "browserslist",
+      "variant": "fixed",
+      "version": "4.28.7",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H381",
+      "id": "GHSA-2rcp-jvr4-r259",
+      "package": "@tauri-apps/cli",
+      "variant": "vulnerable",
+      "version": "1.5.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H381",
+      "id": "GHSA-2rcp-jvr4-r259",
+      "package": "@tauri-apps/cli",
+      "variant": "fixed",
+      "version": "1.5.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H382",
+      "id": "GHSA-89vx-jh4q-vg3w",
+      "package": "@deepstream/server",
+      "variant": "vulnerable",
+      "version": "10.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H382",
+      "id": "GHSA-89vx-jh4q-vg3w",
+      "package": "@deepstream/server",
+      "variant": "fixed",
+      "version": "10.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H383",
+      "id": "GHSA-hc55-p739-j48w",
+      "package": "@modelcontextprotocol/server-filesystem",
+      "variant": "vulnerable",
+      "version": "2025.3.28",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H383",
+      "id": "GHSA-hc55-p739-j48w",
+      "package": "@modelcontextprotocol/server-filesystem",
+      "variant": "fixed",
+      "version": "2025.7.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H384",
+      "id": "GHSA-hjwq-mjwj-4x6c",
+      "package": "@intlify/shared",
+      "variant": "vulnerable",
+      "version": "9.14.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H384",
+      "id": "GHSA-hjwq-mjwj-4x6c",
+      "package": "@intlify/shared",
+      "variant": "fixed",
+      "version": "9.14.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H385",
+      "id": "GHSA-98xf-r82g-9mhx",
+      "package": "@langchain/langgraph-checkpoint-mongodb",
+      "variant": "vulnerable",
+      "version": "1.3.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H385",
+      "id": "GHSA-98xf-r82g-9mhx",
+      "package": "@langchain/langgraph-checkpoint-mongodb",
+      "variant": "fixed",
+      "version": "1.3.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H386",
+      "id": "GHSA-x3m3-4wpv-5vgc",
+      "package": "requirejs",
+      "variant": "vulnerable",
+      "version": "2.3.6",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H386",
+      "id": "GHSA-x3m3-4wpv-5vgc",
+      "package": "requirejs",
+      "variant": "fixed",
+      "version": "2.3.7",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H387",
+      "id": "GHSA-hc94-2wfr-4pwf",
+      "package": "appium-chromedriver",
+      "variant": "vulnerable",
+      "version": "2.9.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H387",
+      "id": "GHSA-hc94-2wfr-4pwf",
+      "package": "appium-chromedriver",
+      "variant": "fixed",
+      "version": "2.9.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H388",
+      "id": "GHSA-jjff-q3q4-5hh8",
+      "package": "@andrei-tatar/nora-firebase-common",
+      "variant": "vulnerable",
+      "version": "1.12.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H388",
+      "id": "GHSA-jjff-q3q4-5hh8",
+      "package": "@andrei-tatar/nora-firebase-common",
+      "variant": "fixed",
+      "version": "1.12.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H389",
+      "id": "GHSA-3vx2-vqx8-jxfg",
+      "package": "@steipete/summarize",
+      "variant": "vulnerable",
+      "version": "0.16.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H389",
+      "id": "GHSA-3vx2-vqx8-jxfg",
+      "package": "@steipete/summarize",
+      "variant": "fixed",
+      "version": "0.17.0",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H390",
+      "id": "GHSA-g956-2f74-rmv7",
+      "package": "hashi-vault-js",
+      "variant": "vulnerable",
+      "version": "0.5.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H390",
+      "id": "GHSA-g956-2f74-rmv7",
+      "package": "hashi-vault-js",
+      "variant": "fixed",
+      "version": "0.5.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H391",
+      "id": "GHSA-rch3-82jr-f9w9",
+      "package": "@jupyter-notebook/help-extension",
+      "variant": "vulnerable",
+      "version": "7.5.5",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H391",
+      "id": "GHSA-rch3-82jr-f9w9",
+      "package": "@jupyter-notebook/help-extension",
+      "variant": "fixed",
+      "version": "7.5.6",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H392",
+      "id": "GHSA-h89v-g948-47vp",
+      "package": "moleculer",
+      "variant": "vulnerable",
+      "version": "0.15.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H392",
+      "id": "GHSA-h89v-g948-47vp",
+      "package": "moleculer",
+      "variant": "fixed",
+      "version": "0.15.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H393",
+      "id": "GHSA-jr64-pggr-j8xj",
+      "package": "shiba",
+      "variant": "vulnerable",
+      "version": "1.1.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H393",
+      "id": "GHSA-jr64-pggr-j8xj",
+      "package": "shiba",
+      "variant": "fixed",
+      "version": "1.1.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H394",
+      "id": "GHSA-cwfw-4gq5-mrqx",
+      "package": "braces",
+      "variant": "vulnerable",
+      "version": "2.3.0",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H394",
+      "id": "GHSA-cwfw-4gq5-mrqx",
+      "package": "braces",
+      "variant": "fixed",
+      "version": "2.3.1",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H395",
+      "id": "GHSA-6h67-934r-82g7",
+      "package": "strapi-plugin-protected-populate",
+      "variant": "vulnerable",
+      "version": "1.3.3",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H395",
+      "id": "GHSA-6h67-934r-82g7",
+      "package": "strapi-plugin-protected-populate",
+      "variant": "fixed",
+      "version": "1.3.4",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H396",
+      "id": "GHSA-xcxh-6cv4-q8p8",
+      "package": "hfs",
+      "variant": "vulnerable",
+      "version": "0.57.9",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H396",
+      "id": "GHSA-xcxh-6cv4-q8p8",
+      "package": "hfs",
+      "variant": "fixed",
+      "version": "0.57.10",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H397",
+      "id": "GHSA-vqx2-fgx2-5wq9",
+      "package": "@clerk/nuxt",
+      "variant": "vulnerable",
+      "version": "2.2.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H397",
+      "id": "GHSA-vqx2-fgx2-5wq9",
+      "package": "@clerk/nuxt",
+      "variant": "fixed",
+      "version": "2.2.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H398",
+      "id": "GHSA-p6jh-p7q8-pcrg",
+      "package": "nodee-utils",
+      "variant": "vulnerable",
+      "version": "1.2.2",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H398",
+      "id": "GHSA-p6jh-p7q8-pcrg",
+      "package": "nodee-utils",
+      "variant": "fixed",
+      "version": "1.2.3",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H399",
+      "id": "GHSA-884p-74jh-xrg2",
+      "package": "tree-kill",
+      "variant": "vulnerable",
+      "version": "1.2.1",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H399",
+      "id": "GHSA-884p-74jh-xrg2",
+      "package": "tree-kill",
+      "variant": "fixed",
+      "version": "1.2.2",
+      "expected": false,
+      "referenceHit": false
+    },
+    {
+      "caseKey": "H400",
+      "id": "GHSA-9xg4-3qfm-9w8f",
+      "package": "@strapi/database",
+      "variant": "vulnerable",
+      "version": "4.10.7",
+      "expected": true,
+      "referenceHit": true
+    },
+    {
+      "caseKey": "H400",
+      "id": "GHSA-9xg4-3qfm-9w8f",
+      "package": "@strapi/database",
+      "variant": "fixed",
+      "version": "4.10.8",
+      "expected": false,
+      "referenceHit": false
+    }
+  ],
+  "labelsSha256": "ab30a368d08b56b15b0f3eb2a672a1922e54841db9414a97fdb3df8b2d02de94"
+}

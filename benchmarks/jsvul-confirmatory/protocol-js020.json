@@ -1,0 +1,52 @@
+{
+  "version": "jsvul-confirmatory-20261204-v1-js020-v1",
+  "createdAt": "2026-12-04T13:01:51.070Z",
+  "targetAdvisories": 250,
+  "minimumAdvisories": 200,
+  "seed": "20261204",
+  "source": "JsVul paired-only, Zenodo 18195839; all original partitions used as an externally sourced assessment corpus, not as a new temporal train/test split.",
+  "selection": "Five pre-existing risk families; published npm advisory match in OSV snapshot. Exclude previous 100 and pilot advisory identities. Seeded SHA-256 order, interleaved families, one advisory and one fix commit per target, prefer one project, cap two per project. At most one annotated function per target, chosen without detector output. Full original files must contain exactly one syntax-equivalent vulnerable and fixed function; no fabricated wrappers are scanned.",
+  "matching": "Same CWE-family + source-region overlap protocol as the 100-advisory study; referenced regex regions are added before scans. Only the selected function is a target, not all alerts in the full file.",
+  "validation": "OSV corroborates advisory identity and npm scope. JsVul authors provide paired function labels and commit provenance; whole-file syntax matching validates localization, not exploitability. No exploit execution or independent second expert.",
+  "detectorHashes": {
+    "src/security-rules.ts": "a62922ff1fcc5b39ddf1e542adfe39b50ed2e2eea0d04be71c584ec3e0a32b22",
+    "src/ast-helpers.ts": "5f5a852ac2f8395e801538882070b546e5c47527e036bc5f64d73ce07faf25f0",
+    "src/extended-rules.ts": "454c528bca439f89d90c705e6285b136e56817b260d913664037e302798d01f3",
+    "src/expanded-rules.ts": "3c6ce485709a096a65ba9c7b4b952156f3929dd59bd7dc4b97c19e46861f3306",
+    "src/aggregate.ts": "411bdb9e1d54a6082b6387a1c7e8033b6e0935603377e1251a1400c438caa6ca",
+    "apps/web/analyzers/semgrep.yml": "7f3315c7786981b054b94f5cc0e55fafef04385caeffcf2db1f4a65808b5273a",
+    "src/parse-source.ts": "a6d4687cc4e8ed63cb02835fe48f5d59cbf80cfe8259431fa0ff0b3ae815a01e",
+    "src/source-scan.ts": "cb1c608268bd8e8894e9d61f85eb710a6d28bafbb473cff42382f49c7f21a349",
+    "src/prototype-writes.ts": "a2cc6a6becbc64ebe6cc882a5df27ad512389e2fa17a591a48136e6201a576a1",
+    "src/rule-catalog.ts": "8ffa2b50bcab1ab185619a54c89d34d5b51430bc6c138b617ec451d13679c0f6"
+  },
+  "cweFamilies": {
+    "code-injection": [
+      94,
+      95
+    ],
+    "command-injection": [
+      78,
+      77,
+      88
+    ],
+    "path-traversal": [
+      22,
+      23,
+      36,
+      73
+    ],
+    "prototype-pollution": [
+      1321,
+      471
+    ],
+    "redos": [
+      1333,
+      400
+    ]
+  },
+  "annotationNormalization": "Localization only: ignore formatting/comments and root declaration-vs-expression form; normalize variable declaration kind and split adjacent multi-declarations, add uniform blocks to if branches, ignore object shorthand flag. These observed JsVul ESLint transformations are never applied to the scanned original files. Security expressions, conditions and operation order remain part of the matching signature.",
+  "detectorFrozenAt": "2026-12-04T13:19:26.966Z",
+  "parentVersion": "jsvul-confirmatory-20261204-v1",
+  "developmentCorpus": "Previous 100-advisory SecBench corpus and 15 authored regression tests; no confirmatory detector findings reviewed."
+}

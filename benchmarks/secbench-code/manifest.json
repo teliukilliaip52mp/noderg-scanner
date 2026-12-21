@@ -1,0 +1,1786 @@
+{
+  "preparedAt": "2026-11-20T23:42:54.300Z",
+  "secbenchCommit": "5d362353550a8baa42bba34edd26e5fb86d41b60",
+  "selection": "First two distinct packages per class in lexicographic metadata path order among the first forty entries of each class with a nonempty id, sinkLocation and fixedVersion; no detector results used for selection.",
+  "scope": "Same nine CVEs and vulnerable/fixed npm versions as the prior dependency pilot; source analysis evaluated separately. Not a random or held-out sample.",
+  "source": "C:\\Users\\BOSS\\Documents\\ChatGPT\\Diploma\\benchmarks\\secbench-code\\source",
+  "semgrepRules": {
+    "repository": "semgrep/semgrep-rules",
+    "commit": "a5ad1714f00c9f7fde980cab0ea1d6dc6d414fd2",
+    "archiveSha256": "e5a7ec33035fc7707b87385cb99e1228c76b1604efe5439e92891f3005714cc3",
+    "files": 182,
+    "config": "C:\\Users\\BOSS\\Documents\\ChatGPT\\Diploma\\benchmarks\\secbench-code\\semgrep-community"
+  },
+  "cases": [
+    {
+      "id": "CVE-2020-28464",
+      "family": "code-injection",
+      "package": "djv",
+      "variant": "vulnerable",
+      "version": "2.0.0",
+      "directory": "djv/vulnerable",
+      "sink": "lib/utils/template.js:110:15",
+      "metadataPath": "code-injection/djv_2.0.0/package.json",
+      "fixCommit": "n/a",
+      "tarball": "https://registry.npmjs.org/djv/-/djv-2.0.0.tgz",
+      "tarSha256": "edff37ee6491a06b152e1bed074d1432dc81536c35f5200a5298f8c4c82798a2",
+      "files": [
+        {
+          "path": "djv.js",
+          "sha256": "6efe4094926dbe22297900e1010ae78bc5fa51204cb5ce019bd2bd6fb6955ec8"
+        },
+        {
+          "path": "lib/djv.js",
+          "sha256": "80b6375069e515198b917f7f5ddbf5bc7959ad717e05e52a959f9108c05657f8"
+        },
+        {
+          "path": "lib/utils/environment.js",
+          "sha256": "43d4ecce888863f822ffac6c3dbaaf62cffe3e90e3fe839b5d2d1e6455ebb89b"
+        },
+        {
+          "path": "lib/utils/formats.js",
+          "sha256": "d6128c21248794e48576bf4b8bc202b953fd9beb501ffca55675d6d62a96d99c"
+        },
+        {
+          "path": "lib/utils/index.js",
+          "sha256": "33046213796a860a36e239b8cb80623e168dfcf610d202f424e7a591133a70b0"
+        },
+        {
+          "path": "lib/utils/keywords.js",
+          "sha256": "ea513f967603add9fffc40feb06a7867770934933b264234fb1f9c6dbbb1e9db"
+        },
+        {
+          "path": "lib/utils/properties.js",
+          "sha256": "055bb5bc9de113167c26bca36e4821fe6947d4ff12fefb5aaa093ecb7cbb652f"
+        },
+        {
+          "path": "lib/utils/schema.js",
+          "sha256": "17025ddacb635edb312d9fee0fc76972b030653726021f56388887c677a7de83"
+        },
+        {
+          "path": "lib/utils/state.js",
+          "sha256": "91d8e87b86c972fe84c025231bb056b474e707a715f1d1242ce0057fbc2bea1c"
+        },
+        {
+          "path": "lib/utils/template.js",
+          "sha256": "f495cc08746bb58bc713fbc467dbe965c3b01921d716a01c50d7d9c488e32ccb"
+        },
+        {
+          "path": "lib/utils/types.js",
+          "sha256": "39633104c61a4da69bc6df4cfd813615f8c24da5d56a5d15435c1ecb30511553"
+        },
+        {
+          "path": "lib/utils/uri.js",
+          "sha256": "51e361eb510c075c5dbe6849453c0dfb60f2f51b48597bc19749528d53bf5413"
+        },
+        {
+          "path": "lib/validators/$ref.js",
+          "sha256": "395ed19fdb918f70f03f0d71a331c3e67b4bdb718448464573841dce796affa7"
+        },
+        {
+          "path": "lib/validators/dependencies.js",
+          "sha256": "3fa18bdd4ac37c8a25b6073b4cf16345aa6a3b8158a8675214e5d2f3065b6ae3"
+        },
+        {
+          "path": "lib/validators/format.js",
+          "sha256": "2f4af007aff6b0d039d9edddf035e1e6ed84aae75cce247aea506b282f66edab"
+        },
+        {
+          "path": "lib/validators/index.js",
+          "sha256": "28ed01c97f880174427b19c36de04d83101e6d1d99b617f5f25c65ce9442a4e3"
+        },
+        {
+          "path": "lib/validators/contains.js",
+          "sha256": "2dc0d7fcd78205acb01dbd5279147ebab2fa586f543f776d4b813d6b70de86b0"
+        },
+        {
+          "path": "lib/validators/not.js",
+          "sha256": "07e8804c41e102d54b90e772f28acdd9e62909a65ba2c1307009367d4a7bed3e"
+        },
+        {
+          "path": "lib/validators/oneOf.js",
+          "sha256": "f1fd5b95fb18b242529cd6d3d984bf210dd5a740e0ab40397e3b92cbda126341"
+        },
+        {
+          "path": "lib/validators/patternProperties.js",
+          "sha256": "3dce50d6575e9ffcc81a246ec1c9a45c89d98b3140150cd6f2d844a2d1998be3"
+        },
+        {
+          "path": "lib/validators/properties.js",
+          "sha256": "a4b528889ed411e2787512127ec6119062cda838f1a8a363af40b38e3a843b0e"
+        },
+        {
+          "path": "lib/validators/property.js",
+          "sha256": "feb9d780eeb1441dc48ecb08e7831d686afeaa7c1d2283dc020344ee90478356"
+        },
+        {
+          "path": "lib/validators/const.js",
+          "sha256": "1d98495b0f92bdc9fca690e79ac1e8a94fe1c051f265cb7bd14537e9a0fdb83d"
+        },
+        {
+          "path": "lib/validators/propertyNames.js",
+          "sha256": "ccdcb33677dc5b8a15a631b16644ab18b78a7798f4d3fd63b957397503b89c8b"
+        },
+        {
+          "path": "lib/validators/anyOf.js",
+          "sha256": "34233f0d1603033f66eaff3ce6b5f59d01b7a4240870565f142ebdf7947df68e"
+        },
+        {
+          "path": "lib/validators/required.js",
+          "sha256": "ef446a9dca2944bdbc8386c5920e47341b72aa33099b845d63b2b0d20b1819ff"
+        },
+        {
+          "path": "lib/validators/allOf.js",
+          "sha256": "9824a2fdbce60ce4c7e2345bc529afff72b37e43bfc9609053e8dba6a2cd2cee"
+        },
+        {
+          "path": "lib/validators/type.js",
+          "sha256": "cf9f46c46cd0039a101ad315c5f2c5f8cf80e5b65b45950275c1aa3d3521061e"
+        },
+        {
+          "path": "lib/validators/items.js",
+          "sha256": "d9399e67d9d514b0e9d44e7cca6d21f283f2a7c42b90a302e5476b795fe89be6"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-28464",
+      "family": "code-injection",
+      "package": "djv",
+      "variant": "fixed",
+      "version": "2.1.4",
+      "directory": "djv/fixed",
+      "sink": "lib/utils/template.js:110:15",
+      "metadataPath": "code-injection/djv_2.0.0/package.json",
+      "fixCommit": "n/a",
+      "tarball": "https://registry.npmjs.org/djv/-/djv-2.1.4.tgz",
+      "tarSha256": "ee94106e56f9efec8dac011159ad7c629a8abaaa76d9f04febebd3d3bcbd4bbe",
+      "files": [
+        {
+          "path": "lib/validators/$ref.js",
+          "sha256": "76baab79201ed3144577e8c46946164226320e306a507f14e03ad840843ff78a"
+        },
+        {
+          "path": "lib/validators/allOf.js",
+          "sha256": "90401489628cf6a8094e604a2c840eaa22f93de1e28e4b542eb895cff1a8bc86"
+        },
+        {
+          "path": "lib/validators/anyOf.js",
+          "sha256": "f34abfee2bc2a5587e28fbbdf6aa7b989b046279801402ef4763cd63af871d28"
+        },
+        {
+          "path": "lib/validators/const.js",
+          "sha256": "1d98495b0f92bdc9fca690e79ac1e8a94fe1c051f265cb7bd14537e9a0fdb83d"
+        },
+        {
+          "path": "lib/validators/contains.js",
+          "sha256": "8b47f90da42be92d92c5bd90ae076fd68bc0b6d9fbe6cffa5397f01f64def508"
+        },
+        {
+          "path": "lib/validators/dependencies.js",
+          "sha256": "cb6f6d96b00e8db94742cb1f6a0d8d284d6cf50dd7ddf30349f4b033eca859ee"
+        },
+        {
+          "path": "djv.js",
+          "sha256": "b7de2951fce4254cca31cf5c98f52279c9ddeb3e0442b837638b5e66671ab374"
+        },
+        {
+          "path": "lib/djv.js",
+          "sha256": "62973642fc1138a57e29466c61c1c0c4017bbeaad158b0c56de3550be990649e"
+        },
+        {
+          "path": "lib/utils/environment.js",
+          "sha256": "45c1f2d34a4b20c9e4de24caa817b8d8728f13161dd68ee77a3a87d25f1992fd"
+        },
+        {
+          "path": "lib/validators/format.js",
+          "sha256": "087c349e9d74400959d7077c338b6279899bda8a8daec8babebe8bc1760908aa"
+        },
+        {
+          "path": "lib/utils/formats.js",
+          "sha256": "94a90f5d4ff1aeeecfcefb1f9a613aea1b10a9144c699d13577af6ddd8540097"
+        },
+        {
+          "path": "lib/utils/index.js",
+          "sha256": "33046213796a860a36e239b8cb80623e168dfcf610d202f424e7a591133a70b0"
+        },
+        {
+          "path": "lib/validators/index.js",
+          "sha256": "28ed01c97f880174427b19c36de04d83101e6d1d99b617f5f25c65ce9442a4e3"
+        },
+        {
+          "path": "lib/validators/items.js",
+          "sha256": "04edc4026c06e6f78720fd2eb728bc79c8e1d0f4643000d370e73ba859bf6340"
+        },
+        {
+          "path": "lib/utils/keywords.js",
+          "sha256": "ea513f967603add9fffc40feb06a7867770934933b264234fb1f9c6dbbb1e9db"
+        },
+        {
+          "path": "lib/validators/not.js",
+          "sha256": "141fa1698048ceec970d7e845b10af0636b8c285d585576866fbf02bbfad74ae"
+        },
+        {
+          "path": "lib/validators/oneOf.js",
+          "sha256": "4b6da4047d484fff0749711cb82dc16855cb30749b11dbbf191b4f5ce4e84754"
+        },
+        {
+          "path": "lib/validators/patternProperties.js",
+          "sha256": "347bcada5f9766bc5b6bff5ad4416e5efc4855f2d8ba5795cced51af5b34e333"
+        },
+        {
+          "path": "lib/utils/properties.js",
+          "sha256": "83c125e3c89e2bcdb7bc50ea51c5b64e5b219bb84ee5671431492901a7825ed1"
+        },
+        {
+          "path": "lib/validators/properties.js",
+          "sha256": "09d77710a69e1002ab95f969b273aecc959dbac834185aa833fce7d48a51607a"
+        },
+        {
+          "path": "lib/validators/property.js",
+          "sha256": "feb9d780eeb1441dc48ecb08e7831d686afeaa7c1d2283dc020344ee90478356"
+        },
+        {
+          "path": "lib/validators/propertyNames.js",
+          "sha256": "829eaaa4a5cd01a57a93635687d3292deba694c02da5fb5a9f285af06a9f04d4"
+        },
+        {
+          "path": "lib/validators/required.js",
+          "sha256": "fd3922881f0a1a1e90695aa20984c0208ef8ae58ac30fd0af09d0e7dc9cab1cf"
+        },
+        {
+          "path": "lib/utils/schema.js",
+          "sha256": "faa37c3bc4f4137e592847fab4ccecd13f015f04a945ef0091daeb7738bf650d"
+        },
+        {
+          "path": "lib/utils/state.js",
+          "sha256": "c60fc76198b781f058dde7f19f077ef08400701d3d13407c636389bb8f8fe06c"
+        },
+        {
+          "path": "lib/utils/template.js",
+          "sha256": "fd78e9237874b6d98de12291c48ffcfaf7c8e727b62f5629bb2c0bcdde00b567"
+        },
+        {
+          "path": "lib/validators/type.js",
+          "sha256": "37fd1b91802972934f27e2b29825a7f26d074cb88632b04bd96ebf9e2bf1f713"
+        },
+        {
+          "path": "lib/utils/types.js",
+          "sha256": "39633104c61a4da69bc6df4cfd813615f8c24da5d56a5d15435c1ecb30511553"
+        },
+        {
+          "path": "lib/utils/uri.js",
+          "sha256": "51e361eb510c075c5dbe6849453c0dfb60f2f51b48597bc19749528d53bf5413"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-6836",
+      "family": "code-injection",
+      "package": "hot-formula-parser",
+      "variant": "vulnerable",
+      "version": "3.0.0",
+      "directory": "hot-formula-parser/vulnerable",
+      "sink": "lib/grammar-parser/grammar-parser.js:258:31",
+      "metadataPath": "code-injection/hot-formula-parser_3.0.0/package.json",
+      "fixCommit": "https://github.com/handsontable/formula-parser/commit/396b089738d4bf30eb570a4fe6a188affa95cd5e",
+      "tarball": "https://registry.npmjs.org/hot-formula-parser/-/hot-formula-parser-3.0.0.tgz",
+      "tarSha256": "2001aea41c7b09cc3f105ccbfd72d37196d25b8a9cfa73c11dc1b16c7b23415a",
+      "files": [
+        {
+          "path": "dist/formula-parser.js",
+          "sha256": "b7a18bcbfaead559835cf3190fb20fb11ab3a40c8987e24298172c4c1f88b457"
+        },
+        {
+          "path": "es/error.js",
+          "sha256": "39ae7fc1e0c4e68b692435c8f6ff8e9bbeace307fa00758e45be9370e56b40b2"
+        },
+        {
+          "path": "es/evaluate-by-operator/evaluate-by-operator.js",
+          "sha256": "6cbff5600ec63110c11e98a6681140f451b80fa12432d3ea66268d71506df4bc"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/add.js",
+          "sha256": "a57e269dcb82b9e1b3b13dfff772babc1904bc0e2bf8ba61843fff3967f92980"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/ampersand.js",
+          "sha256": "22ce4699d6f7d87e5440508b5c90f203afef0e374bdb82eddc896f8dffb2243b"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/divide.js",
+          "sha256": "5fc0303fe82d04f5bf52fa1d9f5e94e42152bc9d8bc9d4ddd5aafd1aeb6682dd"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/equal.js",
+          "sha256": "0e6ca61519f7cb8556dc54ac76776d0d202c102553023458998e80b6bfba8db3"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/formula-function.js",
+          "sha256": "b0e79b0f26b5d170cca0c32e43fde6f749f38693c348231d35843eeff1eff5cb"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/greater-than-or-equal.js",
+          "sha256": "0b0c4b3c0fb89621e3bd0d6c134bb1affb216c847229b98d0a6bed1678673ae1"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/greater-than.js",
+          "sha256": "ac8cde613fe25adc3a032ecc5a7f53831b02e26187d18c0ec97afc6352348b3e"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/less-than-or-equal.js",
+          "sha256": "490040d196691d643fb98423924c30221577a75668a535c4882bbbd46b9b631e"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/less-than.js",
+          "sha256": "1bfcdb80af63d8b5477a85079c4de039f8e78c67ecee749c88eace5d617eee0b"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/minus.js",
+          "sha256": "b9d29c186501a49488b5ce7a160b5fca030ceba83b845e75271b3d137b551483"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/multiply.js",
+          "sha256": "ed1e4710ac16f692d12f02f5d227ea827932893b0b7e9d7cda362428195c2080"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/not-equal.js",
+          "sha256": "e4376ae897c762267c62226e807c36f2c7aa665b81de0f94c593d466fc467d49"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/power.js",
+          "sha256": "026d9a294873ab2afe80a1b74c18db9de3070ead97eef4e0f5723b71ec1dddab"
+        },
+        {
+          "path": "es/grammar-parser/grammar-parser.js",
+          "sha256": "1a39d1c6c5ad14e5be0bf9fdc0e611cdfa480e774c85b714f8753947178d3894"
+        },
+        {
+          "path": "es/helper/cell.js",
+          "sha256": "821d578a2445d1977f32375a6ae3727efcce379c2c1e9c66e34daad1b1ec37ab"
+        },
+        {
+          "path": "es/helper/number.js",
+          "sha256": "490ca367a5ecca096ead05e92d2fdd0df26371af23934351017dedea0e940d58"
+        },
+        {
+          "path": "es/helper/string.js",
+          "sha256": "b1d99e75bd5048eecc950bdc43d1420af165a6d5c5624c6d71bf5aa266ab88d5"
+        },
+        {
+          "path": "es/index.js",
+          "sha256": "9c0730d2a4bc14f442e6cbe2f317d75909359c36e21262822e1df14fa5768569"
+        },
+        {
+          "path": "es/parser.js",
+          "sha256": "232320980fc711c1933fd3853202b4450df250163a00d574bd13e085843211d0"
+        },
+        {
+          "path": "es/supported-formulas.js",
+          "sha256": "895f3e2d0df62079a25af166e9da9946d57ad88a0594d75f238363bc731c618c"
+        },
+        {
+          "path": "lib/error.js",
+          "sha256": "ef02d06e888818240c88d8e723deb79642d702ac9c780f9c04ee72fa8a14e4cd"
+        },
+        {
+          "path": "lib/evaluate-by-operator/evaluate-by-operator.js",
+          "sha256": "539c4b14b646e769a35a05ee0e53eb75d1819d061c583fd37ff8a0342db44001"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/add.js",
+          "sha256": "e8298c9f34a2bddc13b0f7e6cc73374c3a31d9e1d0c5d373261faa73557843fb"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/ampersand.js",
+          "sha256": "fc157eae3695a448e2c13fe5d20946a333b8ac20b92b36a4755565554d4f5b6e"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/divide.js",
+          "sha256": "379601bfefd2757b3bdfca21ab503e817ee639e1b6ee19a058fd5958c2fbc6d2"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/equal.js",
+          "sha256": "03bf82ed06966041da854a689fb20ece4509dc3b4a33c27b4a3514400202730d"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/formula-function.js",
+          "sha256": "60bf027269b4c3b391690e7033add73332e3eb3b0295953b7d96fe22fb482eb0"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/greater-than-or-equal.js",
+          "sha256": "f3dfc8b249a599a12dfafa62f749d839f9299dce4203587181f8de33ce927dca"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/greater-than.js",
+          "sha256": "2eef912deb44e14ef71090931aeb87bfde14661148166908980c972de26d7a46"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/less-than-or-equal.js",
+          "sha256": "a9bc6daad9aef46afa6f3fcaeb6a043720c393272b7df83d5c61d3503183e868"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/less-than.js",
+          "sha256": "4dbf6800d77e2e58adb0b9334acb5e3fc655f3792ec6510bd2f493ce06e209d4"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/minus.js",
+          "sha256": "d548cc0057527f16a6cb75a47c050286219975d53b96bde5688a2b3e7bd2d0ae"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/multiply.js",
+          "sha256": "ac94e3cd7ff313db918275620a75e30955c92c9ebffead12873fbaa0093f87d9"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/not-equal.js",
+          "sha256": "f143efcd06ae441d1378db353b5b8269454d0919205f2e88d4693492e1dd3ae6"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/power.js",
+          "sha256": "c37906bcf8fa5eb075f01a75a4410a8025bb3ca8119a4480af65231e23d4babf"
+        },
+        {
+          "path": "lib/grammar-parser/grammar-parser.js",
+          "sha256": "10233f27d287deabe8d819a1cd3f9a3ebfcc2881df0e441153c3e062d90133ec"
+        },
+        {
+          "path": "lib/helper/cell.js",
+          "sha256": "3ca6e662f12a65afc9b4f8bae442fded19d558e499126e93898439cc8d908da8"
+        },
+        {
+          "path": "lib/helper/number.js",
+          "sha256": "968c6ce100d8d57766666d4634bdf0ce63c2b6a932944591ad013cac3560a0aa"
+        },
+        {
+          "path": "lib/helper/string.js",
+          "sha256": "0f44f068dcf928a80d00475fe8f7cb7342844e7701f7db6339c3d3e68a7ddde2"
+        },
+        {
+          "path": "lib/index.js",
+          "sha256": "d95db4f503e5e09c68e6cc4c81e0b6dc87f94ee46b5cb760245dbbc2c6f006a0"
+        },
+        {
+          "path": "lib/parser.js",
+          "sha256": "541085dfb340dec36e73434b77bf242439c71b84d42702073f910c8b92b1b920"
+        },
+        {
+          "path": "lib/supported-formulas.js",
+          "sha256": "32651c930e558e0a21a8763227f1e756d639df3ef51e88468cdb2472b6557eff"
+        },
+        {
+          "path": "loader/empty-loader.js",
+          "sha256": "986cfff55ccdab3b68ce4ea28e4fba4e72706eedf5f5f454353622ce483f81f2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-6836",
+      "family": "code-injection",
+      "package": "hot-formula-parser",
+      "variant": "fixed",
+      "version": "3.0.1",
+      "directory": "hot-formula-parser/fixed",
+      "sink": "lib/grammar-parser/grammar-parser.js:258:31",
+      "metadataPath": "code-injection/hot-formula-parser_3.0.0/package.json",
+      "fixCommit": "https://github.com/handsontable/formula-parser/commit/396b089738d4bf30eb570a4fe6a188affa95cd5e",
+      "tarball": "https://registry.npmjs.org/hot-formula-parser/-/hot-formula-parser-3.0.1.tgz",
+      "tarSha256": "f8b030099506e9760afa00f0e575ec1f0d9d1648cf6e77720516e9e84787674d",
+      "files": [
+        {
+          "path": "dist/formula-parser.js",
+          "sha256": "8bd69d0e6875a18bd0091dd9c065f96b26e01f6557d335a5a4377bebb1559733"
+        },
+        {
+          "path": "es/error.js",
+          "sha256": "39ae7fc1e0c4e68b692435c8f6ff8e9bbeace307fa00758e45be9370e56b40b2"
+        },
+        {
+          "path": "es/evaluate-by-operator/evaluate-by-operator.js",
+          "sha256": "6cbff5600ec63110c11e98a6681140f451b80fa12432d3ea66268d71506df4bc"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/add.js",
+          "sha256": "a57e269dcb82b9e1b3b13dfff772babc1904bc0e2bf8ba61843fff3967f92980"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/ampersand.js",
+          "sha256": "22ce4699d6f7d87e5440508b5c90f203afef0e374bdb82eddc896f8dffb2243b"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/divide.js",
+          "sha256": "5fc0303fe82d04f5bf52fa1d9f5e94e42152bc9d8bc9d4ddd5aafd1aeb6682dd"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/equal.js",
+          "sha256": "0e6ca61519f7cb8556dc54ac76776d0d202c102553023458998e80b6bfba8db3"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/formula-function.js",
+          "sha256": "b0e79b0f26b5d170cca0c32e43fde6f749f38693c348231d35843eeff1eff5cb"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/greater-than-or-equal.js",
+          "sha256": "0b0c4b3c0fb89621e3bd0d6c134bb1affb216c847229b98d0a6bed1678673ae1"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/greater-than.js",
+          "sha256": "ac8cde613fe25adc3a032ecc5a7f53831b02e26187d18c0ec97afc6352348b3e"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/less-than-or-equal.js",
+          "sha256": "490040d196691d643fb98423924c30221577a75668a535c4882bbbd46b9b631e"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/less-than.js",
+          "sha256": "1bfcdb80af63d8b5477a85079c4de039f8e78c67ecee749c88eace5d617eee0b"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/minus.js",
+          "sha256": "b9d29c186501a49488b5ce7a160b5fca030ceba83b845e75271b3d137b551483"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/multiply.js",
+          "sha256": "ed1e4710ac16f692d12f02f5d227ea827932893b0b7e9d7cda362428195c2080"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/not-equal.js",
+          "sha256": "e4376ae897c762267c62226e807c36f2c7aa665b81de0f94c593d466fc467d49"
+        },
+        {
+          "path": "es/evaluate-by-operator/operator/power.js",
+          "sha256": "026d9a294873ab2afe80a1b74c18db9de3070ead97eef4e0f5723b71ec1dddab"
+        },
+        {
+          "path": "es/grammar-parser/grammar-parser.js",
+          "sha256": "a494ed186fddb321716979b7b514efbfee6476423c011c0e29c5c71bd7e24073"
+        },
+        {
+          "path": "es/helper/cell.js",
+          "sha256": "821d578a2445d1977f32375a6ae3727efcce379c2c1e9c66e34daad1b1ec37ab"
+        },
+        {
+          "path": "es/helper/number.js",
+          "sha256": "490ca367a5ecca096ead05e92d2fdd0df26371af23934351017dedea0e940d58"
+        },
+        {
+          "path": "es/helper/string.js",
+          "sha256": "b1d99e75bd5048eecc950bdc43d1420af165a6d5c5624c6d71bf5aa266ab88d5"
+        },
+        {
+          "path": "es/index.js",
+          "sha256": "9c0730d2a4bc14f442e6cbe2f317d75909359c36e21262822e1df14fa5768569"
+        },
+        {
+          "path": "es/parser.js",
+          "sha256": "232320980fc711c1933fd3853202b4450df250163a00d574bd13e085843211d0"
+        },
+        {
+          "path": "es/supported-formulas.js",
+          "sha256": "895f3e2d0df62079a25af166e9da9946d57ad88a0594d75f238363bc731c618c"
+        },
+        {
+          "path": "lib/error.js",
+          "sha256": "ef02d06e888818240c88d8e723deb79642d702ac9c780f9c04ee72fa8a14e4cd"
+        },
+        {
+          "path": "lib/evaluate-by-operator/evaluate-by-operator.js",
+          "sha256": "539c4b14b646e769a35a05ee0e53eb75d1819d061c583fd37ff8a0342db44001"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/add.js",
+          "sha256": "e8298c9f34a2bddc13b0f7e6cc73374c3a31d9e1d0c5d373261faa73557843fb"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/ampersand.js",
+          "sha256": "fc157eae3695a448e2c13fe5d20946a333b8ac20b92b36a4755565554d4f5b6e"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/divide.js",
+          "sha256": "379601bfefd2757b3bdfca21ab503e817ee639e1b6ee19a058fd5958c2fbc6d2"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/equal.js",
+          "sha256": "03bf82ed06966041da854a689fb20ece4509dc3b4a33c27b4a3514400202730d"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/formula-function.js",
+          "sha256": "60bf027269b4c3b391690e7033add73332e3eb3b0295953b7d96fe22fb482eb0"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/greater-than-or-equal.js",
+          "sha256": "f3dfc8b249a599a12dfafa62f749d839f9299dce4203587181f8de33ce927dca"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/greater-than.js",
+          "sha256": "2eef912deb44e14ef71090931aeb87bfde14661148166908980c972de26d7a46"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/less-than-or-equal.js",
+          "sha256": "a9bc6daad9aef46afa6f3fcaeb6a043720c393272b7df83d5c61d3503183e868"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/less-than.js",
+          "sha256": "4dbf6800d77e2e58adb0b9334acb5e3fc655f3792ec6510bd2f493ce06e209d4"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/minus.js",
+          "sha256": "d548cc0057527f16a6cb75a47c050286219975d53b96bde5688a2b3e7bd2d0ae"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/multiply.js",
+          "sha256": "ac94e3cd7ff313db918275620a75e30955c92c9ebffead12873fbaa0093f87d9"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/not-equal.js",
+          "sha256": "f143efcd06ae441d1378db353b5b8269454d0919205f2e88d4693492e1dd3ae6"
+        },
+        {
+          "path": "lib/evaluate-by-operator/operator/power.js",
+          "sha256": "c37906bcf8fa5eb075f01a75a4410a8025bb3ca8119a4480af65231e23d4babf"
+        },
+        {
+          "path": "lib/grammar-parser/grammar-parser.js",
+          "sha256": "b1469d00054af115c9eed47c6e77872c9d08f8fab117366edb93061a8c065a7b"
+        },
+        {
+          "path": "lib/helper/cell.js",
+          "sha256": "3ca6e662f12a65afc9b4f8bae442fded19d558e499126e93898439cc8d908da8"
+        },
+        {
+          "path": "lib/helper/number.js",
+          "sha256": "968c6ce100d8d57766666d4634bdf0ce63c2b6a932944591ad013cac3560a0aa"
+        },
+        {
+          "path": "lib/helper/string.js",
+          "sha256": "0f44f068dcf928a80d00475fe8f7cb7342844e7701f7db6339c3d3e68a7ddde2"
+        },
+        {
+          "path": "lib/index.js",
+          "sha256": "d95db4f503e5e09c68e6cc4c81e0b6dc87f94ee46b5cb760245dbbc2c6f006a0"
+        },
+        {
+          "path": "lib/parser.js",
+          "sha256": "541085dfb340dec36e73434b77bf242439c71b84d42702073f910c8b92b1b920"
+        },
+        {
+          "path": "lib/supported-formulas.js",
+          "sha256": "32651c930e558e0a21a8763227f1e756d639df3ef51e88468cdb2472b6557eff"
+        },
+        {
+          "path": "loader/empty-loader.js",
+          "sha256": "986cfff55ccdab3b68ce4ea28e4fba4e72706eedf5f5f454353622ce483f81f2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2018-16462",
+      "family": "command-injection",
+      "package": "apex-publish-static-files",
+      "variant": "vulnerable",
+      "version": "2.0.0",
+      "directory": "apex-publish-static-files/vulnerable",
+      "sink": "index.js:54:25",
+      "metadataPath": "command-injection/apex-publish-static-files_2.0.0/package.json",
+      "fixCommit": "https://github.com/vincentmorneau/apex-publish-static-files/commit/2209af8f2b65c24aa55ab757e0e05b958c16f063",
+      "tarball": "https://registry.npmjs.org/apex-publish-static-files/-/apex-publish-static-files-2.0.0.tgz",
+      "tarSha256": "5231272bd6ac34344a6975554656609d9494580591c68d681132d48371be7897",
+      "files": [
+        {
+          "path": "index.js",
+          "sha256": "a880ed1cd5a655ef4ef6a80598522c208c8fd4b8379467c61040d561df0e189f"
+        },
+        {
+          "path": "test.js",
+          "sha256": "9b606e27184a7f327359a0a4974b82d8552ee7c4448c4d6243b4cdeff40d2ac3"
+        },
+        {
+          "path": "lib/distUpload.js",
+          "sha256": "4c75f46b66641d2b585d34e531d0ebd312e7da87fd2b96d4e9ad14fc1c3601e2"
+        },
+        {
+          "path": "lib/util.js",
+          "sha256": "4cc239f16d1d7650edf5a67f8808bb6e9efd7ddf6515b490dcdb6fb2a928f661"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2018-16462",
+      "family": "command-injection",
+      "package": "apex-publish-static-files",
+      "variant": "fixed",
+      "version": "2.0.1",
+      "directory": "apex-publish-static-files/fixed",
+      "sink": "index.js:54:25",
+      "metadataPath": "command-injection/apex-publish-static-files_2.0.0/package.json",
+      "fixCommit": "https://github.com/vincentmorneau/apex-publish-static-files/commit/2209af8f2b65c24aa55ab757e0e05b958c16f063",
+      "tarball": "https://registry.npmjs.org/apex-publish-static-files/-/apex-publish-static-files-2.0.1.tgz",
+      "tarSha256": "20ba77bd4a96d9c9b84c1dd44280d97489d192c62dff1820e660739e00ec0194",
+      "files": [
+        {
+          "path": "index.js",
+          "sha256": "dd68941a1affb9cf5fda21d4474a8397b13b816081c49dfb47e942e34945b8d6"
+        },
+        {
+          "path": "test.js",
+          "sha256": "9abb8cf9744b945c34f3b7a3e71de609864cd9f6df49ce178b4cdde332ec5559"
+        },
+        {
+          "path": "demo/demo-working/js/app.js",
+          "sha256": "b71b349a72244a95a3ecbf4a8761d67ec27ac47086ab35aa995d3665c7215a8b"
+        },
+        {
+          "path": "lib/distUpload.js",
+          "sha256": "4c75f46b66641d2b585d34e531d0ebd312e7da87fd2b96d4e9ad14fc1c3601e2"
+        },
+        {
+          "path": "lib/util.js",
+          "sha256": "4cc239f16d1d7650edf5a67f8808bb6e9efd7ddf6515b490dcdb6fb2a928f661"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-28490",
+      "family": "command-injection",
+      "package": "async-git",
+      "variant": "vulnerable",
+      "version": "1.13.1",
+      "directory": "async-git/vulnerable",
+      "sink": "lib/reset/index.js:11:16",
+      "metadataPath": "command-injection/async-git_1.13.1/package.json",
+      "fixCommit": "https://github.com/omrilotan/async-git/commit/d1950a5021f4e19d92f347614be0d85ce991510d",
+      "tarball": "https://registry.npmjs.org/async-git/-/async-git-1.13.1.tgz",
+      "tarSha256": "0db74ccf62e9346fddbafecb947a1b944dcdd0e112507f498da011ca8aba4640",
+      "files": [
+        {
+          "path": "index.js",
+          "sha256": "8d2b162a1f6dca9ed15a58aa419fc024db7e76fdb75b4219099e35f24f0164af"
+        },
+        {
+          "path": "lib/index.js",
+          "sha256": "818c579432b6aae1dd554bb8b6fac677b6f61026b1b5ea55416d2714ec99a917"
+        },
+        {
+          "path": "lib/list/index.js",
+          "sha256": "b7c1dbe5b1f54fe41b7b1b4709479a4bc8f565f8b22beba9a24104611b787c44"
+        },
+        {
+          "path": "lib/modified/index.js",
+          "sha256": "c89699999ef7e1fe0106f826be679218e2efce36a64b73cb631b6fc7f97f2f80"
+        },
+        {
+          "path": "lib/remote/index.js",
+          "sha256": "b2c280a9edb24f780d5dbcb6c0b7e1a2a36683e7bc824020fc3499047a0e3407"
+        },
+        {
+          "path": "lib/reset/index.js",
+          "sha256": "0818f3c7b00f3c71bd22d9e33307eba5f64e221ac0bc5edb0437a7d8c99df044"
+        },
+        {
+          "path": "lib/tag/index.js",
+          "sha256": "9e2040e818cf249d6e9faea7520eb0714a8d76dad8e45eb8985b3a13a1046028"
+        },
+        {
+          "path": "lib/unadded/index.js",
+          "sha256": "bbfc78bcde6f0a37ee0ab8499c703682e205480b3f60b74e2a67888bf1731f6f"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-28490",
+      "family": "command-injection",
+      "package": "async-git",
+      "variant": "fixed",
+      "version": "1.13.2",
+      "directory": "async-git/fixed",
+      "sink": "lib/reset/index.js:11:16",
+      "metadataPath": "command-injection/async-git_1.13.1/package.json",
+      "fixCommit": "https://github.com/omrilotan/async-git/commit/d1950a5021f4e19d92f347614be0d85ce991510d",
+      "tarball": "https://registry.npmjs.org/async-git/-/async-git-1.13.2.tgz",
+      "tarSha256": "276a491b0d2d96abde65b7c669349cfe63ceeb69eaccb9213f140d3882bdb6f2",
+      "files": [
+        {
+          "path": "helpers/spawn/index.js",
+          "sha256": "0277c4d4fa6221497272f0fa2f6afbe0924424535a63b0ed7260f8e9301d0326"
+        },
+        {
+          "path": "index.js",
+          "sha256": "bc9401d0a96ec94edbf4ab2822c9bb431b10c1d3256155428ca29e6ef8953488"
+        },
+        {
+          "path": "lib/index.js",
+          "sha256": "e48417383d87d6de04b66216996218648f45a2bc149ccc6640cdac45104a9cbf"
+        },
+        {
+          "path": "lib/modified/index.js",
+          "sha256": "d163aca71c18b90d6cc31f94734186d1361e545db8204a989e4b165e2f70d3de"
+        },
+        {
+          "path": "lib/remote/index.js",
+          "sha256": "bff9f27fc9f646a307451f6584b9060e2c5ec110586564b8bb0558e0d17b571e"
+        },
+        {
+          "path": "lib/reset/index.js",
+          "sha256": "29986e8593d1240dadd9b7cbdd661ef5d486b69cb91effad9ebe5df58594ab03"
+        },
+        {
+          "path": "lib/tag/index.js",
+          "sha256": "3c6a3124c8fbd09b7b8d5f4bdf407c302193779572513688b34d30ecf9c5dc90"
+        },
+        {
+          "path": "lib/unadded/index.js",
+          "sha256": "6a8e2d6743c7020f25172fe045c84943939e4d1139b4d388f1431fc2bdd94803"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2018-3733",
+      "family": "path-traversal",
+      "package": "crud-file-server",
+      "variant": "vulnerable",
+      "version": "0.7.0",
+      "directory": "crud-file-server/vulnerable",
+      "sink": "crud-file-server.js:170:14",
+      "metadataPath": "path-traversal/crud-file-server_0.7.0/package.json",
+      "fixCommit": "https://github.com/omphalos/crud-file-server/commit/4fc3b404f718abb789f4ce4272c39c7a138c7a82",
+      "tarball": "https://registry.npmjs.org/crud-file-server/-/crud-file-server-0.7.0.tgz",
+      "tarSha256": "d542f94c53820571689354ad532f3dde375f0e10d50432ae0ae86a4bf911bf00",
+      "files": [
+        {
+          "path": "crud-file-server.js",
+          "sha256": "495bec9f8d5744d1526de76e2815fa1fc641ba1399cdaf4937523bd887e7cecc"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2018-3733",
+      "family": "path-traversal",
+      "package": "crud-file-server",
+      "variant": "fixed",
+      "version": "0.9.0",
+      "directory": "crud-file-server/fixed",
+      "sink": "crud-file-server.js:170:14",
+      "metadataPath": "path-traversal/crud-file-server_0.7.0/package.json",
+      "fixCommit": "https://github.com/omphalos/crud-file-server/commit/4fc3b404f718abb789f4ce4272c39c7a138c7a82",
+      "tarball": "https://registry.npmjs.org/crud-file-server/-/crud-file-server-0.9.0.tgz",
+      "tarSha256": "3dc3f847bf00f773b32116477a00d4cb5ef306f2ffb772d513b87604dbc12d5e",
+      "files": [
+        {
+          "path": "crud-file-server.js",
+          "sha256": "6c0b77587820d9e7f0270756b7db9588696ce9697aa2c0bd92ba03a3c6ee12ae"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2021-23433",
+      "family": "prototype-pollution",
+      "package": "algoliasearch-helper",
+      "variant": "vulnerable",
+      "version": "3.6.0",
+      "directory": "algoliasearch-helper/vulnerable",
+      "sink": "src/functions/merge.js:38:19",
+      "metadataPath": "prototype-pollution/algoliasearch-helper_3.6.0/package.json",
+      "fixCommit": "https://github.com/algolia/algoliasearch-helper-js/commit/4ff542b70b92a6b81cce8b9255700b0bc0817edd",
+      "tarball": "https://registry.npmjs.org/algoliasearch-helper/-/algoliasearch-helper-3.6.0.tgz",
+      "tarSha256": "a11771855120c77f48317c7ec95dcf81a109918c4fe7ed75f024fa69c4d195e3",
+      "files": [
+        {
+          "path": "dist/algoliasearch.helper.js",
+          "sha256": "3de226ed8e8146cd9c9cb1b4b63d6f44cc520a91f54b1df75eff8e32050f0287"
+        },
+        {
+          "path": "src/algoliasearch.helper.js",
+          "sha256": "51afe055ff4aa4b63f3c97bc4210b3591049ad21dba4df730fcd1628070eb3bf"
+        },
+        {
+          "path": "src/functions/compact.js",
+          "sha256": "d32bc6259e845f990fe784932dada56c52eb0aa6c61e7157fd03e206ca860004"
+        },
+        {
+          "path": "src/functions/defaultsPure.js",
+          "sha256": "39611aad076c853d8a4cd5e603441fe3e6996ab69dcab4e64535d3d18df1f25d"
+        },
+        {
+          "path": "src/functions/find.js",
+          "sha256": "aec9dac1fff0cfbff87b6739f1346950580c8639b78d03a401231eb58570e48c"
+        },
+        {
+          "path": "src/functions/findIndex.js",
+          "sha256": "ac0fd6d89e5933d2a4da8429d1b69d58bf9bb0516bf92b43b78c6cc2bbb1ecff"
+        },
+        {
+          "path": "src/functions/formatSort.js",
+          "sha256": "edbd67b7052620caeab814e9cd9a988b9e645fa5f3a740ea0bc67ebb4f558620"
+        },
+        {
+          "path": "src/SearchResults/generate-hierarchical-tree.js",
+          "sha256": "6fb45fe9687064e88d390d9ac8e47feddb58f2cd49b0153b3195f2cb6601c091"
+        },
+        {
+          "path": "index.js",
+          "sha256": "8293945d26f985660a0cd68086cd9e8212658d9d3122d468aa4b12b88792b871"
+        },
+        {
+          "path": "src/DerivedHelper/index.js",
+          "sha256": "f0188efb928d08777748f275de04b838a7f25719a68fb44d26de91faf126bf52"
+        },
+        {
+          "path": "src/SearchParameters/index.js",
+          "sha256": "84667be74321ee2f9dd810a9f0bde6fae4dbe1db097733c16b30e38e0e6ce4f3"
+        },
+        {
+          "path": "src/SearchResults/index.js",
+          "sha256": "c4d7e5e33a199d942ea9764202a2e571d2ab51697d39e2b5534dbbcb7aacef53"
+        },
+        {
+          "path": "src/functions/inherits.js",
+          "sha256": "ebfe9b9fc34b3b4fe68f45929c3225b762204d5ba5a17f0b309a0e58eda9bd90"
+        },
+        {
+          "path": "src/functions/intersection.js",
+          "sha256": "2a7c42d32a843b625c4956b1949957991d9e0bb79f00b8063f387c4a09e9fde2"
+        },
+        {
+          "path": "src/utils/isValidUserToken.js",
+          "sha256": "623b30eaa2b63953f6a3c8b9622b785b0de4698f3738830c22457c2261914317"
+        },
+        {
+          "path": "src/functions/merge.js",
+          "sha256": "e28bacdd344f542eb198abbf7a44d47ea13f745ac563e186a2ba6513d10d0035"
+        },
+        {
+          "path": "src/functions/objectHasKeys.js",
+          "sha256": "b1c1e8ca814082f8c0e52b847eee132d5f0671de279b48583bd4b57ff29d8bfa"
+        },
+        {
+          "path": "src/functions/omit.js",
+          "sha256": "1068978d848eb7cdcac24088b16f0d978a79b254637f20d5202aa39869c0dc50"
+        },
+        {
+          "path": "src/functions/orderBy.js",
+          "sha256": "f67e75df2e87de64b155c8dd7d0412d11c5dccf623db0d1f586467b8f5b5a55b"
+        },
+        {
+          "path": "src/SearchParameters/RefinementList.js",
+          "sha256": "c6faaa018e6c465ec12fc0c3a3c4e386289682230e1eee97de0a06762a9dcfc3"
+        },
+        {
+          "path": "src/requestBuilder.js",
+          "sha256": "7146da8d5299374c9bdffe093077dd8fd77ad8bd261dddea234a207ab0091cee"
+        },
+        {
+          "path": "src/functions/valToNumber.js",
+          "sha256": "223d6265b98c4c9976a05c9883015b1750f8cb7d7940049fb28b25ec31916135"
+        },
+        {
+          "path": "src/version.js",
+          "sha256": "44e8eb063b877bbd7eaa718d06833e687fe47f13d8ba6864060226f3a8ad55ed"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2021-23433",
+      "family": "prototype-pollution",
+      "package": "algoliasearch-helper",
+      "variant": "fixed",
+      "version": "3.6.2",
+      "directory": "algoliasearch-helper/fixed",
+      "sink": "src/functions/merge.js:38:19",
+      "metadataPath": "prototype-pollution/algoliasearch-helper_3.6.0/package.json",
+      "fixCommit": "https://github.com/algolia/algoliasearch-helper-js/commit/4ff542b70b92a6b81cce8b9255700b0bc0817edd",
+      "tarball": "https://registry.npmjs.org/algoliasearch-helper/-/algoliasearch-helper-3.6.2.tgz",
+      "tarSha256": "d4a88a571fc0cbe0cb681ae78c1280c38b563043f772c4fe164b6b75efa53e84",
+      "files": [
+        {
+          "path": "dist/algoliasearch.helper.js",
+          "sha256": "6f978165c77f3ad126af95c17325f9b9cb4ebd1af8ea8860cb4a4b08f364009d"
+        },
+        {
+          "path": "src/algoliasearch.helper.js",
+          "sha256": "51afe055ff4aa4b63f3c97bc4210b3591049ad21dba4df730fcd1628070eb3bf"
+        },
+        {
+          "path": "src/functions/compact.js",
+          "sha256": "d32bc6259e845f990fe784932dada56c52eb0aa6c61e7157fd03e206ca860004"
+        },
+        {
+          "path": "src/functions/defaultsPure.js",
+          "sha256": "39611aad076c853d8a4cd5e603441fe3e6996ab69dcab4e64535d3d18df1f25d"
+        },
+        {
+          "path": "src/functions/find.js",
+          "sha256": "aec9dac1fff0cfbff87b6739f1346950580c8639b78d03a401231eb58570e48c"
+        },
+        {
+          "path": "src/functions/findIndex.js",
+          "sha256": "ac0fd6d89e5933d2a4da8429d1b69d58bf9bb0516bf92b43b78c6cc2bbb1ecff"
+        },
+        {
+          "path": "src/functions/formatSort.js",
+          "sha256": "edbd67b7052620caeab814e9cd9a988b9e645fa5f3a740ea0bc67ebb4f558620"
+        },
+        {
+          "path": "src/SearchResults/generate-hierarchical-tree.js",
+          "sha256": "6fb45fe9687064e88d390d9ac8e47feddb58f2cd49b0153b3195f2cb6601c091"
+        },
+        {
+          "path": "index.js",
+          "sha256": "8293945d26f985660a0cd68086cd9e8212658d9d3122d468aa4b12b88792b871"
+        },
+        {
+          "path": "src/DerivedHelper/index.js",
+          "sha256": "f0188efb928d08777748f275de04b838a7f25719a68fb44d26de91faf126bf52"
+        },
+        {
+          "path": "src/SearchParameters/index.js",
+          "sha256": "84667be74321ee2f9dd810a9f0bde6fae4dbe1db097733c16b30e38e0e6ce4f3"
+        },
+        {
+          "path": "src/SearchResults/index.js",
+          "sha256": "4a9b60ef088f054efc11b397b3a670836a320c8d965148f88ffc6c7c33442f9a"
+        },
+        {
+          "path": "src/functions/inherits.js",
+          "sha256": "ebfe9b9fc34b3b4fe68f45929c3225b762204d5ba5a17f0b309a0e58eda9bd90"
+        },
+        {
+          "path": "src/functions/intersection.js",
+          "sha256": "2a7c42d32a843b625c4956b1949957991d9e0bb79f00b8063f387c4a09e9fde2"
+        },
+        {
+          "path": "src/utils/isValidUserToken.js",
+          "sha256": "623b30eaa2b63953f6a3c8b9622b785b0de4698f3738830c22457c2261914317"
+        },
+        {
+          "path": "src/functions/merge.js",
+          "sha256": "ac4562e3cf2a700bd20d0475a8dac3fa20432df9448b9ac2382aaae6eb444f75"
+        },
+        {
+          "path": "src/functions/objectHasKeys.js",
+          "sha256": "b1c1e8ca814082f8c0e52b847eee132d5f0671de279b48583bd4b57ff29d8bfa"
+        },
+        {
+          "path": "src/functions/omit.js",
+          "sha256": "1068978d848eb7cdcac24088b16f0d978a79b254637f20d5202aa39869c0dc50"
+        },
+        {
+          "path": "src/functions/orderBy.js",
+          "sha256": "f67e75df2e87de64b155c8dd7d0412d11c5dccf623db0d1f586467b8f5b5a55b"
+        },
+        {
+          "path": "src/SearchParameters/RefinementList.js",
+          "sha256": "c6faaa018e6c465ec12fc0c3a3c4e386289682230e1eee97de0a06762a9dcfc3"
+        },
+        {
+          "path": "src/requestBuilder.js",
+          "sha256": "7146da8d5299374c9bdffe093077dd8fd77ad8bd261dddea234a207ab0091cee"
+        },
+        {
+          "path": "src/functions/valToNumber.js",
+          "sha256": "223d6265b98c4c9976a05c9883015b1750f8cb7d7940049fb28b25ec31916135"
+        },
+        {
+          "path": "src/version.js",
+          "sha256": "fa19a8c17cf305d8c682c96eaa08eb9cd4749473f144bce07a22fbf9732f7208"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-7771",
+      "family": "prototype-pollution",
+      "package": "asciitable.js",
+      "variant": "vulnerable",
+      "version": "1.0.2",
+      "directory": "asciitable.js/vulnerable",
+      "sink": "asciitable.umd.js:50:104",
+      "metadataPath": "prototype-pollution/asciitable.js_1.0.2/package.json",
+      "fixCommit": "n/a",
+      "tarball": "https://registry.npmjs.org/asciitable.js/-/asciitable.js-1.0.2.tgz",
+      "tarSha256": "c0e041bf6f959a3c1dcdf4205f9082d2c9c7487d20b66d902f2f15a62e4af6a4",
+      "files": [
+        {
+          "path": "asciitable.js",
+          "sha256": "4a823dc3e2cf9a27475db9b43ab220e553fe655869eb34cf285f184d2507fa03"
+        },
+        {
+          "path": "asciitable.umd.js",
+          "sha256": "4e52a36a5b3fd1acf5845f8c14d01b7f364873b17bb41ab60765b519fc352461"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-7771",
+      "family": "prototype-pollution",
+      "package": "asciitable.js",
+      "variant": "fixed",
+      "version": "1.0.3",
+      "directory": "asciitable.js/fixed",
+      "sink": "asciitable.umd.js:50:104",
+      "metadataPath": "prototype-pollution/asciitable.js_1.0.2/package.json",
+      "fixCommit": "n/a",
+      "tarball": "https://registry.npmjs.org/asciitable.js/-/asciitable.js-1.0.3.tgz",
+      "tarSha256": "25335b3b51e4d6da98cb962141980d84376caf35eef015dde525588fdf4d0272",
+      "files": [
+        {
+          "path": "asciitable.js",
+          "sha256": "f29dd74dd2cad4dc244de82b73ce640cc092177b423212b015354f5e82007f21"
+        },
+        {
+          "path": "asciitable.umd.js",
+          "sha256": "6bf96e482f1ba16948caa113a49f62097ce7a4eca904c87be65cc770b49821ae"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-15366",
+      "family": "redos",
+      "package": "ajv",
+      "variant": "vulnerable",
+      "version": "5.2.2",
+      "directory": "ajv/vulnerable",
+      "sink": "util.js:143:14",
+      "metadataPath": "redos/ajv_5.2.2/package.json",
+      "fixCommit": "n/a",
+      "tarball": "https://registry.npmjs.org/ajv/-/ajv-5.2.2.tgz",
+      "tarSha256": "e2267fafc738d769ad86f599bc465839b662d7cf89a6c6728927c80136a72d69",
+      "files": [
+        {
+          "path": ".tonic_example.js",
+          "sha256": "6df193499f7d9f042775bc44c78e586f332b114bbc066aaea6f6ff5ba91dd22b"
+        },
+        {
+          "path": "dist/ajv.bundle.js",
+          "sha256": "81641141688d49ba02548c6874ecf684948071bc8cd72f0316bc82d6dea31917"
+        },
+        {
+          "path": "lib/$data.js",
+          "sha256": "e0f50b837e6a182f96733ab1f20ca296235217761159f1cd453559bf6b0c9874"
+        },
+        {
+          "path": "lib/ajv.js",
+          "sha256": "12a98a42c48d4ede839b99d1e81a2dfcb4a946fdf09370269ef26f5ec8e1fe48"
+        },
+        {
+          "path": "lib/cache.js",
+          "sha256": "e46dcc11c6e844f644ca331bf7d5caeb3ad1357ca540215da9668f6c58c6aa89"
+        },
+        {
+          "path": "lib/keyword.js",
+          "sha256": "f90f9afba64779782dba9bf0ce84fdcb6a2aa5f4c7011d9d5ad4169a20accb52"
+        },
+        {
+          "path": "lib/patternGroups.js",
+          "sha256": "882a5fde5f0ae2aaa9b7cac602383a1415c0fba07b4fd7798824ea40794aed9e"
+        },
+        {
+          "path": "lib/compile/_rules.js",
+          "sha256": "9ca4e7ee657d3884080cbfa260b663e7a27d978566df5293aeb22a83dee6fbe4"
+        },
+        {
+          "path": "lib/compile/equal.js",
+          "sha256": "fc3ba5808a270858962e3ee00feffd9393e6b7e217c1c3962924728ccca4685f"
+        },
+        {
+          "path": "lib/compile/error_classes.js",
+          "sha256": "dd1dec6c510cd07e796c6ba1b746cf1efc4eed57c79ef790417d50497ee9af02"
+        },
+        {
+          "path": "lib/compile/formats.js",
+          "sha256": "d317a77319265439c3f657026f53ea7e51bbd01780982dfb5835703b8b73b1a1"
+        },
+        {
+          "path": "lib/compile/async.js",
+          "sha256": "4bfa8664a637f31818f9a88b5151ed7e8fd986bc0664b674654b610d5e4c80d2"
+        },
+        {
+          "path": "lib/compile/resolve.js",
+          "sha256": "a576c2cb44dd9d5ac4ca465dd5bf09e1348fae1dcaa3dbe4d8e4b9c11af01296"
+        },
+        {
+          "path": "lib/compile/rules.js",
+          "sha256": "34e2809ad50e03a56ff448ca573c5e48fde566beef79aaa703c4c638ee8f3b8f"
+        },
+        {
+          "path": "lib/compile/schema_obj.js",
+          "sha256": "42e3892ff6d470c9fb601dc7bbde42c6909fcf00c0d86fdbbab0deaf9c37b598"
+        },
+        {
+          "path": "lib/compile/ucs2length.js",
+          "sha256": "b60efae2495d93ce8db6eb79c690448038269e720d89b846bae2fc1f7ae764cc"
+        },
+        {
+          "path": "lib/compile/util.js",
+          "sha256": "b32f52181e09330b72451f3102204d9bb89bbe82e0775f6c5c2bc8c1fbb624bc"
+        },
+        {
+          "path": "lib/compile/index.js",
+          "sha256": "628ee7e5e5109521186da981a155cc9cd9e001146311c7cbafbd366ea180edc3"
+        },
+        {
+          "path": "lib/dotjs/contains.js",
+          "sha256": "b95c04fca3eead55a4e02ccf02898a734d9c148c63364446a7b21081e20dcbc5"
+        },
+        {
+          "path": "lib/dotjs/custom.js",
+          "sha256": "03f9853e8ef7618e7c219caec2bed9538126e52bdea13f39f1b400f343d29079"
+        },
+        {
+          "path": "lib/dotjs/dependencies.js",
+          "sha256": "fa16d45b781f94134c77f2c37711c11bb9bd22d6c4b93c56e30d6069efac0a2c"
+        },
+        {
+          "path": "lib/dotjs/enum.js",
+          "sha256": "829bbf7eea1eb99111d9e0a1080480db01789fd2077e571e76fc0eb8814d7331"
+        },
+        {
+          "path": "lib/dotjs/const.js",
+          "sha256": "a079b133ee287d4274d5b929a0e00c38832d1d795cede44f8b14fd74a16de456"
+        },
+        {
+          "path": "lib/dotjs/items.js",
+          "sha256": "c50d3fa1b08453c0dc0d94f6fabbb0076a30732507a8dc311ca8a153e3b7339f"
+        },
+        {
+          "path": "lib/dotjs/multipleOf.js",
+          "sha256": "337a8dc92159a8499e6dd554018571013337bf0e860a19cff4e608fdb64d9507"
+        },
+        {
+          "path": "lib/dotjs/not.js",
+          "sha256": "99aa8e2f504f1901680db5fed19cfafccaa6245d71cb42ecd4e95e7cfd8545e0"
+        },
+        {
+          "path": "lib/dotjs/oneOf.js",
+          "sha256": "ca84573556aa119a1e26d4d977ee9a17d9e7958ffde4ff1b6e828701c5391ceb"
+        },
+        {
+          "path": "lib/dotjs/pattern.js",
+          "sha256": "1ff61e816727ad1462a99c5d146740411b33aa1cb7de78402131e00d820a9d64"
+        },
+        {
+          "path": "lib/dotjs/anyOf.js",
+          "sha256": "80774b38be3c13ce83141d9d1a8351a579c930a84628175399de9220b6ee0bd7"
+        },
+        {
+          "path": "lib/dotjs/properties.js",
+          "sha256": "460d49a86636bd6420b159c689ee56bbb77c1391d51c107f39484d502d96c936"
+        },
+        {
+          "path": "lib/dotjs/allOf.js",
+          "sha256": "6d06d8dbde6fbe308b55ba0a4a081f82b71305375ace50e39500d11e796114cd"
+        },
+        {
+          "path": "lib/dotjs/propertyNames.js",
+          "sha256": "5f4a746023cc0a557b844d927013393ad61f9319512fff8657a1292e47598cde"
+        },
+        {
+          "path": "lib/dotjs/_limitProperties.js",
+          "sha256": "cc0c728a0608d4ae9b3030faa60e2d50184d4c14554b4e4253877d6cd05e11a4"
+        },
+        {
+          "path": "lib/dotjs/ref.js",
+          "sha256": "02385639bfdf2d70202626b631b4faabf5b3c01f8045c4553a90f05012629c4f"
+        },
+        {
+          "path": "lib/dotjs/_limitLength.js",
+          "sha256": "0ae5e6921bcbc45de89758efa68a79a40c367139658a984a981ca0ed03e6e830"
+        },
+        {
+          "path": "lib/dotjs/required.js",
+          "sha256": "b8143c2ea7ba5b777a189063c0f39bc3710b20c81183c2d8d2bd30a5934d3ec8"
+        },
+        {
+          "path": "lib/dotjs/_limitItems.js",
+          "sha256": "2bfc1c632935e9259ce88ab8afe030f8aa19cb65023a94380702cd016b13688b"
+        },
+        {
+          "path": "lib/dotjs/uniqueItems.js",
+          "sha256": "cd07e4f2b7987264d63ec6bcee34f72766c4198e3e9ac416fe3342a9adbf2b55"
+        },
+        {
+          "path": "lib/dotjs/_limit.js",
+          "sha256": "0ba7d1fa7b7843af80d0caa53125008ded592d931d1e00970dfbd20cc0f89068"
+        },
+        {
+          "path": "lib/dotjs/validate.js",
+          "sha256": "8e15b6dc8646e774e4adb990396879aa246eb375821c7549225881062a509876"
+        },
+        {
+          "path": "lib/dotjs/format.js",
+          "sha256": "9945ebfdd8d9417d632cdcc0542209f4b322d75af05b91b7359eed582ab13302"
+        },
+        {
+          "path": "scripts/bundle.js",
+          "sha256": "572324063ceb1b1a6c80658110863b0dfe75d7d801030f5fd1838c8519d29264"
+        },
+        {
+          "path": "scripts/compile-dots.js",
+          "sha256": "80618e4ac58cddc6a0c8989b3b29534ff1f32c279ba385332bdffdbe96380eb2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-15366",
+      "family": "redos",
+      "package": "ajv",
+      "variant": "fixed",
+      "version": "6.12.3",
+      "directory": "ajv/fixed",
+      "sink": "util.js:143:14",
+      "metadataPath": "redos/ajv_5.2.2/package.json",
+      "fixCommit": "n/a",
+      "tarball": "https://registry.npmjs.org/ajv/-/ajv-6.12.3.tgz",
+      "tarSha256": "0d2f99fe41b710d69fe4eae4203d0bbcc0ee428448aec1d06dd2f1d89de9963f",
+      "files": [
+        {
+          "path": ".tonic_example.js",
+          "sha256": "6df193499f7d9f042775bc44c78e586f332b114bbc066aaea6f6ff5ba91dd22b"
+        },
+        {
+          "path": "dist/ajv.bundle.js",
+          "sha256": "5519d03e5cf9568a17a241e07c6dd25cc57fb2f79c37b5e5e94fa7eb5373cb96"
+        },
+        {
+          "path": "lib/ajv.js",
+          "sha256": "cc30899a3c8232e1183d6f4d26a54396213f68f7476c3492f783d08e25401023"
+        },
+        {
+          "path": "lib/cache.js",
+          "sha256": "e46dcc11c6e844f644ca331bf7d5caeb3ad1357ca540215da9668f6c58c6aa89"
+        },
+        {
+          "path": "lib/compile/async.js",
+          "sha256": "4bfa8664a637f31818f9a88b5151ed7e8fd986bc0664b674654b610d5e4c80d2"
+        },
+        {
+          "path": "lib/compile/equal.js",
+          "sha256": "a32f0fd0f8794ed157804169c7a32ac9a89e2e5762d427bb2b424a70ba2be763"
+        },
+        {
+          "path": "lib/compile/error_classes.js",
+          "sha256": "dd1dec6c510cd07e796c6ba1b746cf1efc4eed57c79ef790417d50497ee9af02"
+        },
+        {
+          "path": "lib/compile/formats.js",
+          "sha256": "7f5f71009a60f6a8d7ca67575f5cc61a12db92b2ba555ffbf03663d0318ff3ed"
+        },
+        {
+          "path": "lib/compile/index.js",
+          "sha256": "5afb00bf8c7ef96446bf2ae11cdb56bc62dea4668deb21aa0549907cb1773ed3"
+        },
+        {
+          "path": "lib/compile/resolve.js",
+          "sha256": "61735e559ac4ff73d3b5a85d0f7e7d248bf53eaa47f9fd80cb950f59a9aca80c"
+        },
+        {
+          "path": "lib/compile/rules.js",
+          "sha256": "ee1d720ece5b85634762672652cb1daf4074ab3535da2cc8b8c002eb4dd536ba"
+        },
+        {
+          "path": "lib/compile/schema_obj.js",
+          "sha256": "42e3892ff6d470c9fb601dc7bbde42c6909fcf00c0d86fdbbab0deaf9c37b598"
+        },
+        {
+          "path": "lib/compile/ucs2length.js",
+          "sha256": "b60efae2495d93ce8db6eb79c690448038269e720d89b846bae2fc1f7ae764cc"
+        },
+        {
+          "path": "lib/compile/util.js",
+          "sha256": "329aa7f0b435a37096f1a1c4dc8f06f56110d68d69189ad5d4809de86422f651"
+        },
+        {
+          "path": "lib/data.js",
+          "sha256": "c8540b06ec80ba7ab9078d38c4818b82097a282159981f377fa283186cc64492"
+        },
+        {
+          "path": "lib/definition_schema.js",
+          "sha256": "d050d4982e55cbf963425bf8a42ab1b9d365e2a53e1cc03208a6d2b30bdfccdf"
+        },
+        {
+          "path": "lib/dotjs/_limit.js",
+          "sha256": "1cf617f09077f153168137651a53abc2088d80591d5d577e276d1b7023523ba1"
+        },
+        {
+          "path": "lib/dotjs/_limitItems.js",
+          "sha256": "a20128ce95a4267bc026f72da633d8f81f23d5d6d664a5503529279b1fe98574"
+        },
+        {
+          "path": "lib/dotjs/_limitLength.js",
+          "sha256": "abc90262f31f548f6593855e82cbea1a0a5d7199a511c43e766357af39af93cc"
+        },
+        {
+          "path": "lib/dotjs/_limitProperties.js",
+          "sha256": "36c8b6512cc53fe730990c9cdc0d9da2fbbfb10b9a60d96ac3b35d75ef66503b"
+        },
+        {
+          "path": "lib/dotjs/allOf.js",
+          "sha256": "52d306f7e1a73d03ce281762e937c4a52faf05e5560570229b55c4e094b7ad83"
+        },
+        {
+          "path": "lib/dotjs/anyOf.js",
+          "sha256": "57f79a883077cd5d815835416e4671f0466d4df47dd8be38d14998d15177f4bd"
+        },
+        {
+          "path": "lib/dotjs/comment.js",
+          "sha256": "7f96f44c08b52e9b4658d40fd65382dc89cf4e73116479c6211582147c4b0048"
+        },
+        {
+          "path": "lib/dotjs/const.js",
+          "sha256": "1bcb376424595c3b2be687118bc7a2ace072cc87f31363b28892c6b28c3b160e"
+        },
+        {
+          "path": "lib/dotjs/contains.js",
+          "sha256": "4514404088ae033fda4cd4d4533d018771fed83c291cd46cb12fb6df1e4d5594"
+        },
+        {
+          "path": "lib/dotjs/custom.js",
+          "sha256": "3e42bc285568af0fa8977ce2fd14b592ff8b8716921868a46e18d4dc4e21a81b"
+        },
+        {
+          "path": "lib/dotjs/dependencies.js",
+          "sha256": "4f395820c4ca85fd7d497392135a7c060d0117a3ae2791f84f327c9b422a070b"
+        },
+        {
+          "path": "lib/dotjs/enum.js",
+          "sha256": "7ed0f983a5d98c2bf8980b04cc49d80a4a4c543b99eb4c0296e6fce84075ec9c"
+        },
+        {
+          "path": "lib/dotjs/format.js",
+          "sha256": "652a1fb810cb4cb7b19907e58da3433336197f7c8b28db458fce75b473cd51cb"
+        },
+        {
+          "path": "lib/dotjs/if.js",
+          "sha256": "3313b36bfcbd40c56aad1ff49ebf3b81f50157b9892320a6d774fe5f6a50f4af"
+        },
+        {
+          "path": "lib/dotjs/index.js",
+          "sha256": "5370d6a29859f9eca7e989aabb4a377bc030af34a77960aff373478a30c26c1e"
+        },
+        {
+          "path": "lib/dotjs/items.js",
+          "sha256": "2deddd70ef1c811a7a1ff090e4a18148613c461f65ad06af5dca4a1f41055681"
+        },
+        {
+          "path": "lib/dotjs/multipleOf.js",
+          "sha256": "a7331e809a6c3f968f2b8aa507ad6a6cca91eeff693e141620b8b9170a83bf4f"
+        },
+        {
+          "path": "lib/dotjs/not.js",
+          "sha256": "8b1df8aa9145fa77874deb1e49ce86d9f3f2c2650000290f403e428925feba56"
+        },
+        {
+          "path": "lib/dotjs/oneOf.js",
+          "sha256": "aaa6258e4a7d7bab21dc2b481c704dd9e29ddcfe282c85cbfcf3d22e53efbaf5"
+        },
+        {
+          "path": "lib/dotjs/pattern.js",
+          "sha256": "d3917c7e7c8a7b6cc05190181322541f379fe5f5cd684b7a3469ccf5ce9d7297"
+        },
+        {
+          "path": "lib/dotjs/properties.js",
+          "sha256": "5e89a158416cc60cf484052a61488580a540773e37ea5538eb9ba7d7f6017969"
+        },
+        {
+          "path": "lib/dotjs/propertyNames.js",
+          "sha256": "10da4a7402bb241eebd8e399c3e6c435d8a8de3ebe51ded5ef7e0786a075f531"
+        },
+        {
+          "path": "lib/dotjs/ref.js",
+          "sha256": "efdf5f24dd240a9aa6cd9cd757b82e7b7cb3d2d9c21730734516223fcb416021"
+        },
+        {
+          "path": "lib/dotjs/required.js",
+          "sha256": "7c133fbc99a65e6b5c9245cf4d8e6fead862088ef92fb36b965c942a8e6b6c78"
+        },
+        {
+          "path": "lib/dotjs/uniqueItems.js",
+          "sha256": "5c5a4de99d43a2afc530ef356f97d9d64420dad276c7c2302763a122df4a48bd"
+        },
+        {
+          "path": "lib/dotjs/validate.js",
+          "sha256": "0d635798a3b985652e324f0c9d998389f869d5ebd12ee3c361e15e87927c41a7"
+        },
+        {
+          "path": "lib/keyword.js",
+          "sha256": "28b5706754b43356efd830465bb2b4b0f68e94cc56cb068020c7a96b2a432e3d"
+        },
+        {
+          "path": "scripts/bundle.js",
+          "sha256": "572324063ceb1b1a6c80658110863b0dfe75d7d801030f5fd1838c8519d29264"
+        },
+        {
+          "path": "scripts/compile-dots.js",
+          "sha256": "80618e4ac58cddc6a0c8989b3b29534ff1f32c279ba385332bdffdbe96380eb2"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2021-3749",
+      "family": "redos",
+      "package": "axios",
+      "variant": "vulnerable",
+      "version": "0.21.0",
+      "directory": "axios/vulnerable",
+      "sink": "utils.js:190:34",
+      "metadataPath": "redos/axios_0.21.0/package.json",
+      "fixCommit": "https://github.com/axios/axios/commit/5b457116e31db0e88fede6c428e969e87f290929",
+      "tarball": "https://registry.npmjs.org/axios/-/axios-0.21.0.tgz",
+      "tarSha256": "7d629e4c6ed7c34aee7be1f34983c3876b2f7fa1e4b8f820938c0d6d50aaaed5",
+      "files": [
+        {
+          "path": "dist/axios.js",
+          "sha256": "c02263986e7b8df1981907d83a199376a81b4a4467f45f64769f3d6a994a73bc"
+        },
+        {
+          "path": "lib/axios.js",
+          "sha256": "ab359fe50fceb7c3c6e9df45e55daaa59ec770ca59ebd744bad345c356e83356"
+        },
+        {
+          "path": "lib/core/Axios.js",
+          "sha256": "a8a10f3617acea193c3dbc30a8c1f2c704cddec8da757b9422e8d1086b15c473"
+        },
+        {
+          "path": "lib/helpers/bind.js",
+          "sha256": "eeacfadec59cfdabe0ba8299a7f4e3e24df4776ef8667e5bc90c4a5c8d67b12e"
+        },
+        {
+          "path": "lib/core/buildFullPath.js",
+          "sha256": "0638de5fcbc775b6f5201831791fb9ecfb89a2b690b3fe814c8e3de80bf2affb"
+        },
+        {
+          "path": "lib/helpers/buildURL.js",
+          "sha256": "8d9552a2965dd0c29214e4bfc1765bfb8186e2f67d84c718d26e0f481a1bfd83"
+        },
+        {
+          "path": "lib/cancel/Cancel.js",
+          "sha256": "1f9a7c6171f0112f617f883927623169a52d2b1c3deddcce2d36c1a823362af3"
+        },
+        {
+          "path": "lib/cancel/CancelToken.js",
+          "sha256": "1473527ab8a4ea64d6ed42b9f3c6fa0b3ee9db778b1f4b079329834f0f548f97"
+        },
+        {
+          "path": "lib/helpers/combineURLs.js",
+          "sha256": "0993a77790c955a9d536f10682d3a6943f1ecfb715cf78d6747ce8d5592a5518"
+        },
+        {
+          "path": "lib/helpers/cookies.js",
+          "sha256": "a8cea4cf13b48254ee77a7fef59b1b030dd40262a9adecb52d3a8583cca0f41c"
+        },
+        {
+          "path": "lib/core/createError.js",
+          "sha256": "fa8ebe583fdc730e1189239195ee8b0ded0abe7a5e50320496f6718e5b96f764"
+        },
+        {
+          "path": "lib/defaults.js",
+          "sha256": "76ef690891a8ea44473fcd87b436f4760910860bd3440e432aba36bac965ff89"
+        },
+        {
+          "path": "lib/helpers/deprecatedMethod.js",
+          "sha256": "12e9a9bb1931c31811d1a6f21a81b7a230a61beb8d5bc286cc23727f03c01dc5"
+        },
+        {
+          "path": "lib/core/dispatchRequest.js",
+          "sha256": "b35a0205c45a0f5f3009340c401213816f983fa22b19058510faf407340f78e1"
+        },
+        {
+          "path": "lib/core/enhanceError.js",
+          "sha256": "2d292ea7a94c8b5200526ce9ee441fc513972743c513b4e8e7172699fc2459da"
+        },
+        {
+          "path": "lib/adapters/http.js",
+          "sha256": "82050712458869c60a73ee5ec68249f5fdb24a87d014832bd45c542a6647b2c2"
+        },
+        {
+          "path": "index.js",
+          "sha256": "8b785b48db6ae7996d6cefc4bf461e1c35eb893b20c3acfd0a17d9888cfa0663"
+        },
+        {
+          "path": "lib/core/InterceptorManager.js",
+          "sha256": "78a7130fad5942fa7e7d1baa0bc30c3c94e1fc6da9abe29e8554f3b1ff5614b2"
+        },
+        {
+          "path": "lib/helpers/isAbsoluteURL.js",
+          "sha256": "bd55820cfafe317ea5a6a5eff296d50228bb433bb1ad4bb2c132f6024dbee9ef"
+        },
+        {
+          "path": "lib/cancel/isCancel.js",
+          "sha256": "2357b93dae3ead850f3f61ce960a90dc6275f67b339a68da6f50348149081222"
+        },
+        {
+          "path": "lib/helpers/isURLSameOrigin.js",
+          "sha256": "9ee48fcc923e1d2dfd1b013575c6e1779dac2cde8bb44a6f552470b0af9718e7"
+        },
+        {
+          "path": "lib/core/mergeConfig.js",
+          "sha256": "d67a950d8ec2f6036e153af0f769881219991d149e4433417fb793cf95f82e36"
+        },
+        {
+          "path": "lib/helpers/normalizeHeaderName.js",
+          "sha256": "64e9c46d4438800ab23965ccfcc2730fbd0cc49fad3f9caa1df1459a08a0b63e"
+        },
+        {
+          "path": "lib/helpers/parseHeaders.js",
+          "sha256": "6350505d1fb8d550707baa7cae667fd395d8dedf17edb303b05892d855b13c64"
+        },
+        {
+          "path": "lib/core/settle.js",
+          "sha256": "8b9cdd20f12dd87d035de99f2c9edc5762cae78e0d79aebd8fe018423c7635f2"
+        },
+        {
+          "path": "lib/helpers/spread.js",
+          "sha256": "b5198dc9dcf0a51dbe7fdef1393d917e871994ae08c192d7de8f1960f6a6aee2"
+        },
+        {
+          "path": "lib/core/transformData.js",
+          "sha256": "a203f106b1fff9fdb9a792c8fdd0c8f9272c286d00cf82811e6803eb8bc4e44c"
+        },
+        {
+          "path": "lib/utils.js",
+          "sha256": "0b23bf92e8ad4d31ffe0249e958b94f0c245c6f8489303ae7522ebd581e9dad9"
+        },
+        {
+          "path": "lib/adapters/xhr.js",
+          "sha256": "aae9fcb7ac75af2372032448efd34d87216470be1fa73d58057d66fd11c59748"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2021-3749",
+      "family": "redos",
+      "package": "axios",
+      "variant": "fixed",
+      "version": "0.21.3",
+      "directory": "axios/fixed",
+      "sink": "utils.js:190:34",
+      "metadataPath": "redos/axios_0.21.0/package.json",
+      "fixCommit": "https://github.com/axios/axios/commit/5b457116e31db0e88fede6c428e969e87f290929",
+      "tarball": "https://registry.npmjs.org/axios/-/axios-0.21.3.tgz",
+      "tarSha256": "f3ec75319026a5f35cad6868fd7acd3f577685a21a2cf43d8767dc34434d3fd4",
+      "files": [
+        {
+          "path": "dist/axios.js",
+          "sha256": "636c254cf5ffd1fe05ae1fbdfd11f14d80a0c56f092ecc75750f546654a9788d"
+        },
+        {
+          "path": "lib/axios.js",
+          "sha256": "ae636efcdf110dcd8cf9c3fc02c88d00433aaf5a111ddf11fad6a9640302edf6"
+        },
+        {
+          "path": "lib/core/Axios.js",
+          "sha256": "da7ddc09d0982c821f2ffe464ee5a930127905257951f4a83232e2b8c03e02ff"
+        },
+        {
+          "path": "lib/helpers/bind.js",
+          "sha256": "eeacfadec59cfdabe0ba8299a7f4e3e24df4776ef8667e5bc90c4a5c8d67b12e"
+        },
+        {
+          "path": "lib/core/buildFullPath.js",
+          "sha256": "0638de5fcbc775b6f5201831791fb9ecfb89a2b690b3fe814c8e3de80bf2affb"
+        },
+        {
+          "path": "lib/helpers/buildURL.js",
+          "sha256": "8d9552a2965dd0c29214e4bfc1765bfb8186e2f67d84c718d26e0f481a1bfd83"
+        },
+        {
+          "path": "lib/cancel/Cancel.js",
+          "sha256": "1f9a7c6171f0112f617f883927623169a52d2b1c3deddcce2d36c1a823362af3"
+        },
+        {
+          "path": "lib/cancel/CancelToken.js",
+          "sha256": "1473527ab8a4ea64d6ed42b9f3c6fa0b3ee9db778b1f4b079329834f0f548f97"
+        },
+        {
+          "path": "lib/helpers/combineURLs.js",
+          "sha256": "0993a77790c955a9d536f10682d3a6943f1ecfb715cf78d6747ce8d5592a5518"
+        },
+        {
+          "path": "lib/helpers/cookies.js",
+          "sha256": "a8cea4cf13b48254ee77a7fef59b1b030dd40262a9adecb52d3a8583cca0f41c"
+        },
+        {
+          "path": "lib/core/createError.js",
+          "sha256": "fa8ebe583fdc730e1189239195ee8b0ded0abe7a5e50320496f6718e5b96f764"
+        },
+        {
+          "path": "lib/defaults.js",
+          "sha256": "b8bf96586e11fa9853acdb619578a51c8f7ca2005430edc2c42a68e238d3c251"
+        },
+        {
+          "path": "lib/helpers/deprecatedMethod.js",
+          "sha256": "12e9a9bb1931c31811d1a6f21a81b7a230a61beb8d5bc286cc23727f03c01dc5"
+        },
+        {
+          "path": "lib/core/dispatchRequest.js",
+          "sha256": "bb46f47dda0a2a79216e6fb4ffdadd488b574b8b95e6ed53705154547d6bbf69"
+        },
+        {
+          "path": "lib/core/enhanceError.js",
+          "sha256": "2d292ea7a94c8b5200526ce9ee441fc513972743c513b4e8e7172699fc2459da"
+        },
+        {
+          "path": "lib/adapters/http.js",
+          "sha256": "04e6a3dfebc8375e949dcc2a6864dc5910a55bb488ab3fce2c0f80e1d8632e3d"
+        },
+        {
+          "path": "index.js",
+          "sha256": "8b785b48db6ae7996d6cefc4bf461e1c35eb893b20c3acfd0a17d9888cfa0663"
+        },
+        {
+          "path": "lib/core/InterceptorManager.js",
+          "sha256": "db8154428c6365e4c6a84d6098c12be35794218034dc251a6407c7d550981257"
+        },
+        {
+          "path": "lib/helpers/isAbsoluteURL.js",
+          "sha256": "bd55820cfafe317ea5a6a5eff296d50228bb433bb1ad4bb2c132f6024dbee9ef"
+        },
+        {
+          "path": "lib/helpers/isAxiosError.js",
+          "sha256": "f3bd5fe3df8960d251f8ca86ff0af4d62f6109898cbf6a4068b0f93b279af4b4"
+        },
+        {
+          "path": "lib/cancel/isCancel.js",
+          "sha256": "2357b93dae3ead850f3f61ce960a90dc6275f67b339a68da6f50348149081222"
+        },
+        {
+          "path": "lib/helpers/isURLSameOrigin.js",
+          "sha256": "9ee48fcc923e1d2dfd1b013575c6e1779dac2cde8bb44a6f552470b0af9718e7"
+        },
+        {
+          "path": "lib/core/mergeConfig.js",
+          "sha256": "d67a950d8ec2f6036e153af0f769881219991d149e4433417fb793cf95f82e36"
+        },
+        {
+          "path": "lib/helpers/normalizeHeaderName.js",
+          "sha256": "64e9c46d4438800ab23965ccfcc2730fbd0cc49fad3f9caa1df1459a08a0b63e"
+        },
+        {
+          "path": "lib/helpers/parseHeaders.js",
+          "sha256": "6350505d1fb8d550707baa7cae667fd395d8dedf17edb303b05892d855b13c64"
+        },
+        {
+          "path": "lib/core/settle.js",
+          "sha256": "8b9cdd20f12dd87d035de99f2c9edc5762cae78e0d79aebd8fe018423c7635f2"
+        },
+        {
+          "path": "lib/helpers/spread.js",
+          "sha256": "b5198dc9dcf0a51dbe7fdef1393d917e871994ae08c192d7de8f1960f6a6aee2"
+        },
+        {
+          "path": "lib/core/transformData.js",
+          "sha256": "cdab6d3d428b4d5b0dc35f376e4b0ff7951b9a0baacb83bf83a51ffc02b85ad5"
+        },
+        {
+          "path": "lib/utils.js",
+          "sha256": "2b66b19f9a7242839357ce105a584666da8814754f7132ac243997b1f55596bd"
+        },
+        {
+          "path": "lib/helpers/validator.js",
+          "sha256": "3ed5556f15ddc80c72defa9a92ff75cb207a84e0573ef73bdb3c8346b29e8e24"
+        },
+        {
+          "path": "lib/adapters/xhr.js",
+          "sha256": "6f9e139beffc1565cc39e094392b647d2bd823aafde072a74b4d386c1587171e"
+        }
+      ]
+    }
+  ]
+}

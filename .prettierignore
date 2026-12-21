@@ -1,0 +1,13 @@
+node_modules
+.tools
+dist
+tmp
+package-lock.json
+apps/web/.next/
+apps/web/next-env.d.ts
+apps/web/package-lock.json
+reports/
+output/
+coverage/
+*.tsbuildinfo
+.data/

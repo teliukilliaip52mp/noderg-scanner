@@ -1,0 +1,505 @@
+{
+  "version": "jsvul-broad-20261206-v1",
+  "createdAt": "2026-12-05T22:15:22.011Z",
+  "targetAdvisories": 500,
+  "minimumAdvisories": 200,
+  "seed": "20261206",
+  "source": "JsVul paired-only, Zenodo 18195839; all original partitions used as an externally sourced assessment corpus, not as a new temporal train/test split.",
+  "selection": "All npm-linked CWE categories in the paired-only JsVul source, including unsupported categories; no removal based on detector ability. Keep five earlier compatible CWE families and exact CWE matching for additional categories. Exclude all previous 304 and pilot advisory identities and previous JsVul fixing commits. Seeded SHA-256 order, interleaved families, one advisory and one fix commit per target, prefer one project, cap two per project. At most one annotated function per target, chosen without detector output. Full original files must contain exactly one syntax-equivalent vulnerable and fixed function; no fabricated wrappers are scanned.",
+  "matching": "Same CWE-family + source-region overlap protocol as the 100-advisory study; referenced regex regions are added before scans. Only the selected function is a target, not all alerts in the full file.",
+  "validation": "OSV corroborates advisory identity and npm scope. JsVul authors provide paired function labels and commit provenance; whole-file syntax matching validates localization, not exploitability. No exploit execution or independent second expert.",
+  "detectorHashes": {
+    "src/security-rules.ts": "a62922ff1fcc5b39ddf1e542adfe39b50ed2e2eea0d04be71c584ec3e0a32b22",
+    "src/ast-helpers.ts": "5f5a852ac2f8395e801538882070b546e5c47527e036bc5f64d73ce07faf25f0",
+    "src/extended-rules.ts": "454c528bca439f89d90c705e6285b136e56817b260d913664037e302798d01f3",
+    "src/expanded-rules.ts": "3c6ce485709a096a65ba9c7b4b952156f3929dd59bd7dc4b97c19e46861f3306",
+    "src/aggregate.ts": "411bdb9e1d54a6082b6387a1c7e8033b6e0935603377e1251a1400c438caa6ca",
+    "apps/web/analyzers/semgrep.yml": "7f3315c7786981b054b94f5cc0e55fafef04385caeffcf2db1f4a65808b5273a",
+    "src/parse-source.ts": "a6d4687cc4e8ed63cb02835fe48f5d59cbf80cfe8259431fa0ff0b3ae815a01e",
+    "src/source-scan.ts": "cb1c608268bd8e8894e9d61f85eb710a6d28bafbb473cff42382f49c7f21a349",
+    "src/prototype-writes.ts": "a2cc6a6becbc64ebe6cc882a5df27ad512389e2fa17a591a48136e6201a576a1",
+    "src/rule-catalog.ts": "8ffa2b50bcab1ab185619a54c89d34d5b51430bc6c138b617ec451d13679c0f6"
+  },
+  "cweFamilies": {
+    "code-injection": [
+      94,
+      95
+    ],
+    "command-injection": [
+      78,
+      77,
+      88
+    ],
+    "path-traversal": [
+      22,
+      23,
+      36,
+      73
+    ],
+    "prototype-pollution": [
+      1321,
+      471
+    ],
+    "redos": [
+      1333,
+      400
+    ],
+    "cwe-79": [
+      79
+    ],
+    "cwe-22": [
+      22
+    ],
+    "cwe-78": [
+      78
+    ],
+    "cwe-89": [
+      89
+    ],
+    "cwe-94": [
+      94
+    ],
+    "cwe-88": [
+      88
+    ],
+    "cwe-211": [
+      211
+    ],
+    "cwe-400": [
+      400
+    ],
+    "cwe-254": [
+      254
+    ],
+    "cwe-255": [
+      255
+    ],
+    "cwe-295": [
+      295
+    ],
+    "cwe-300": [
+      300
+    ],
+    "cwe-20": [
+      20
+    ],
+    "cwe-330": [
+      330
+    ],
+    "cwe-19": [
+      19
+    ],
+    "cwe-494": [
+      494
+    ],
+    "cwe-284": [
+      284
+    ],
+    "cwe-116": [
+      116
+    ],
+    "cwe-1333": [
+      1333
+    ],
+    "cwe-338": [
+      338
+    ],
+    "cwe-730": [
+      730
+    ],
+    "cwe-755": [
+      755
+    ],
+    "cwe-77": [
+      77
+    ],
+    "cwe-23": [
+      23
+    ],
+    "cwe-36": [
+      36
+    ],
+    "cwe-73": [
+      73
+    ],
+    "cwe-99": [
+      99
+    ],
+    "cwe-185": [
+      185
+    ],
+    "cwe-471": [
+      471
+    ],
+    "cwe-732": [
+      732
+    ],
+    "cwe-915": [
+      915
+    ],
+    "cwe-310": [
+      310
+    ],
+    "cwe-311": [
+      311
+    ],
+    "cwe-770": [
+      770
+    ],
+    "cwe-601": [
+      601
+    ],
+    "cwe-918": [
+      918
+    ],
+    "cwe-200": [
+      200
+    ],
+    "cwe-347": [
+      347
+    ],
+    "cwe-532": [
+      532
+    ],
+    "cwe-352": [
+      352
+    ],
+    "cwe-208": [
+      208
+    ],
+    "cwe-829": [
+      829
+    ],
+    "cwe-399": [
+      399
+    ],
+    "cwe-1321": [
+      1321
+    ],
+    "cwe-287": [
+      287
+    ],
+    "cwe-345": [
+      345
+    ],
+    "cwe-444": [
+      444
+    ],
+    "cwe-16": [
+      16
+    ],
+    "cwe-362": [
+      362
+    ],
+    "cwe-552": [
+      552
+    ],
+    "cwe-290": [
+      290
+    ],
+    "cwe-807": [
+      807
+    ],
+    "cwe-59": [
+      59
+    ],
+    "cwe-668": [
+      668
+    ],
+    "cwe-74": [
+      74
+    ],
+    "cwe-502": [
+      502
+    ],
+    "cwe-522": [
+      522
+    ],
+    "cwe-209": [
+      209
+    ],
+    "cwe-697": [
+      697
+    ],
+    "cwe-312": [
+      312
+    ],
+    "cwe-862": [
+      862
+    ],
+    "cwe-125": [
+      125
+    ],
+    "cwe-126": [
+      126
+    ],
+    "cwe-1236": [
+      1236
+    ],
+    "cwe-327": [
+      327
+    ],
+    "cwe-913": [
+      913
+    ],
+    "cwe-754": [
+      754
+    ],
+    "cwe-613": [
+      613
+    ],
+    "cwe-565": [
+      565
+    ],
+    "cwe-303": [
+      303
+    ],
+    "cwe-306": [
+      306
+    ],
+    "cwe-91": [
+      91
+    ],
+    "cwe-843": [
+      843
+    ],
+    "cwe-610": [
+      610
+    ],
+    "cwe-203": [
+      203
+    ],
+    "cwe-269": [
+      269
+    ],
+    "cwe-863": [
+      863
+    ],
+    "cwe-212": [
+      212
+    ],
+    "cwe-436": [
+      436
+    ],
+    "cwe-346": [
+      346
+    ],
+    "cwe-639": [
+      639
+    ],
+    "cwe-1336": [
+      1336
+    ],
+    "cwe-27": [
+      27
+    ],
+    "cwe-248": [
+      248
+    ],
+    "cwe-276": [
+      276
+    ],
+    "cwe-367": [
+      367
+    ],
+    "cwe-288": [
+      288
+    ],
+    "cwe-1021": [
+      1021
+    ],
+    "cwe-285": [
+      285
+    ],
+    "cwe-835": [
+      835
+    ],
+    "cwe-670": [
+      670
+    ],
+    "cwe-93": [
+      93
+    ],
+    "cwe-319": [
+      319
+    ],
+    "cwe-356": [
+      356
+    ],
+    "cwe-707": [
+      707
+    ],
+    "cwe-1284": [
+      1284
+    ],
+    "cwe-404": [
+      404
+    ],
+    "cwe-80": [
+      80
+    ],
+    "cwe-184": [
+      184
+    ],
+    "cwe-798": [
+      798
+    ],
+    "cwe-250": [
+      250
+    ],
+    "cwe-331": [
+      331
+    ],
+    "cwe-150": [
+      150
+    ],
+    "cwe-693": [
+      693
+    ],
+    "cwe-241": [
+      241
+    ],
+    "cwe-328": [
+      328
+    ],
+    "cwe-916": [
+      916
+    ],
+    "cwe-307": [
+      307
+    ],
+    "cwe-922": [
+      922
+    ],
+    "cwe-1385": [
+      1385
+    ],
+    "cwe-1188": [
+      1188
+    ],
+    "cwe-538": [
+      538
+    ],
+    "cwe-272": [
+      272
+    ],
+    "cwe-1286": [
+      1286
+    ],
+    "cwe-674": [
+      674
+    ],
+    "cwe-402": [
+      402
+    ],
+    "cwe-294": [
+      294
+    ],
+    "cwe-598": [
+      598
+    ],
+    "cwe-29": [
+      29
+    ],
+    "cwe-476": [
+      476
+    ],
+    "cwe-201": [
+      201
+    ],
+    "cwe-280": [
+      280
+    ],
+    "cwe-154": [
+      154
+    ],
+    "cwe-326": [
+      326
+    ],
+    "cwe-440": [
+      440
+    ],
+    "cwe-354": [
+      354
+    ],
+    "cwe-35": [
+      35
+    ],
+    "cwe-451": [
+      451
+    ],
+    "cwe-147": [
+      147
+    ],
+    "cwe-434": [
+      434
+    ],
+    "cwe-671": [
+      671
+    ],
+    "cwe-83": [
+      83
+    ],
+    "cwe-115": [
+      115
+    ],
+    "cwe-87": [
+      87
+    ],
+    "cwe-1335": [
+      1335
+    ],
+    "cwe-179": [
+      179
+    ],
+    "cwe-1287": [
+      1287
+    ],
+    "cwe-1007": [
+      1007
+    ],
+    "cwe-665": [
+      665
+    ],
+    "cwe-669": [
+      669
+    ],
+    "cwe-441": [
+      441
+    ],
+    "cwe-497": [
+      497
+    ],
+    "cwe-401": [
+      401
+    ],
+    "cwe-134": [
+      134
+    ],
+    "cwe-779": [
+      779
+    ],
+    "cwe-703": [
+      703
+    ],
+    "cwe-524": [
+      524
+    ],
+    "cwe-706": [
+      706
+    ],
+    "cwe-61": [
+      61
+    ],
+    "cwe-384": [
+      384
+    ],
+    "cwe-273": [
+      273
+    ],
+    "cwe-274": [
+      274
+    ]
+  },
+  "annotationNormalization": "Localization only: ignore formatting/comments and root declaration-vs-expression form; normalize variable declaration kind and split adjacent multi-declarations, add uniform blocks to if branches, ignore object shorthand flag. These observed JsVul ESLint transformations are never applied to the scanned original files. Security expressions, conditions and operation order remain part of the matching signature."
+}

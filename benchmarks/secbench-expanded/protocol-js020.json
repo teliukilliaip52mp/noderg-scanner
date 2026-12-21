@@ -1,0 +1,50 @@
+{
+  "version": "expanded-20261202-v1-js020-v1",
+  "createdAt": "2026-12-02T04:01:49.631Z",
+  "secbenchCommit": "5d362353550a8baa42bba34edd26e5fb86d41b60",
+  "targetPairs": 100,
+  "selection": "Seeded SHA-256 order (seed 20261202) within each SecBench family, interleaved across families. Exclude prior pilot advisory identities. Prefer one advisory per package. Require independently published advisory identity, vulnerable/fixed release membership, available target source and corresponding target region. No detector output participates in selection.",
+  "fixedRelease": "Use SecBench exact fixed version when OSV confirms the target is absent. If absent or inconsistent, use the earliest OSV SEMVER fixed event greater than the vulnerable release, then independently query the chosen release.",
+  "annotation": "Target sink must resolve to the published package source. Corresponding enclosing functions are matched by syntax identity, or source line alignment is reviewed separately. These are target-level predictions, not an audit of all alerts.",
+  "detectorsFrozenBeforeSelection": true,
+  "detectorHashes": {
+    "src/security-rules.ts": "a62922ff1fcc5b39ddf1e542adfe39b50ed2e2eea0d04be71c584ec3e0a32b22",
+    "src/ast-helpers.ts": "5f5a852ac2f8395e801538882070b546e5c47527e036bc5f64d73ce07faf25f0",
+    "src/extended-rules.ts": "454c528bca439f89d90c705e6285b136e56817b260d913664037e302798d01f3",
+    "src/expanded-rules.ts": "3c6ce485709a096a65ba9c7b4b952156f3929dd59bd7dc4b97c19e46861f3306",
+    "src/aggregate.ts": "411bdb9e1d54a6082b6387a1c7e8033b6e0935603377e1251a1400c438caa6ca",
+    "apps/web/analyzers/semgrep.yml": "7f3315c7786981b054b94f5cc0e55fafef04385caeffcf2db1f4a65808b5273a",
+    "src/prototype-writes.ts": "a2cc6a6becbc64ebe6cc882a5df27ad512389e2fa17a591a48136e6201a576a1",
+    "src/rule-catalog.ts": "8ffa2b50bcab1ab185619a54c89d34d5b51430bc6c138b617ec451d13679c0f6"
+  },
+  "cweFamilies": {
+    "code-injection": [
+      94,
+      95
+    ],
+    "command-injection": [
+      78,
+      77,
+      88
+    ],
+    "path-traversal": [
+      22,
+      23,
+      36,
+      73
+    ],
+    "prototype-pollution": [
+      1321,
+      471
+    ],
+    "redos": [
+      1333,
+      400
+    ]
+  },
+  "expectedUnit": "100 distinct advisory identities, with one vulnerable and one patched released package version each. 200 target-level observations; pairs and multiple advisories in one package must remain clustered for uncertainty estimates.",
+  "caveat": "Programmatic advisory/range validation and source-assisted annotation, not an independent second expert or an executed exploit.",
+  "detectorFrozenAt": "2026-12-04T13:19:26.973Z",
+  "parentVersion": "expanded-20261202-v1",
+  "developmentCorpus": "Previous 100-advisory SecBench corpus and 15 authored regression tests; no confirmatory detector findings reviewed."
+}

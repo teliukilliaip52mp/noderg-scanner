@@ -1,0 +1,186 @@
+{
+  "benchmarkCommit": "5d362353550a8baa42bba34edd26e5fb86d41b60",
+  "selection": "First two distinct packages per class in lexicographic metadata path order among the first forty entries of each class with a nonempty id, sinkLocation and fixedVersion; no detector results used for selection.",
+  "cases": [
+    {
+      "family": "code-injection",
+      "metadataPath": "code-injection/djv_2.0.0/package.json",
+      "package": "djv",
+      "vulnerableVersion": "2.0.0",
+      "metadata": {
+        "id": "CVE-2020-28464",
+        "dependencies": {
+          "djv": "2.0.0"
+        },
+        "links": {
+          "source1": "https://github.com/advisories/GHSA-4hv7-3q38-97m8",
+          "source2": "https://security.snyk.io/vuln/SNYK-JS-DJV-1014545"
+        },
+        "fixedVersion": "2.1.4",
+        "fixCommit": "n/a",
+        "sink": "lib/utils/template.js:110:15",
+        "sinkLocation": "lib/utils/template.js:110:15"
+      }
+    },
+    {
+      "family": "code-injection",
+      "metadataPath": "code-injection/hot-formula-parser_3.0.0/package.json",
+      "package": "hot-formula-parser",
+      "vulnerableVersion": "3.0.0",
+      "metadata": {
+        "id": "CVE-2020-6836",
+        "dependencies": {
+          "hot-formula-parser": "3.0.0"
+        },
+        "links": {
+          "source1": "https://security.snyk.io/vuln/SNYK-JS-HOTFORMULAPARSER-541328",
+          "source2": "https://github.com/advisories/GHSA-rc77-xxq6-4mff"
+        },
+        "fixedVersion": "3.0.1",
+        "fixCommit": "https://github.com/handsontable/formula-parser/commit/396b089738d4bf30eb570a4fe6a188affa95cd5e",
+        "sink": "lib/grammar-parser/grammar-parser.js:258:31",
+        "sinkLocation": "lib/grammar-parser/grammar-parser.js:258:31"
+      }
+    },
+    {
+      "family": "command-injection",
+      "metadataPath": "command-injection/apex-publish-static-files_2.0.0/package.json",
+      "package": "apex-publish-static-files",
+      "vulnerableVersion": "2.0.0",
+      "metadata": {
+        "id": "CVE-2018-16462",
+        "dependencies": {
+          "apex-publish-static-files": "2.0.0"
+        },
+        "links": {
+          "source1": "https://security.snyk.io/vuln/SNYK-JS-APEXPUBLISHSTATICFILES-72552",
+          "source2": "https://github.com/advisories/GHSA-9jm3-5835-537m"
+        },
+        "fixedVersion": "2.0.1",
+        "fixCommit": "https://github.com/vincentmorneau/apex-publish-static-files/commit/2209af8f2b65c24aa55ab757e0e05b958c16f063",
+        "sink": "index.js:54:25",
+        "sinkLocation": "index.js:54:25"
+      }
+    },
+    {
+      "family": "command-injection",
+      "metadataPath": "command-injection/async-git_1.13.1/package.json",
+      "package": "async-git",
+      "vulnerableVersion": "1.13.1",
+      "metadata": {
+        "id": "CVE-2020-28490",
+        "dependencies": {
+          "async-git": "1.13.1"
+        },
+        "links": {
+          "source1": "https://security.snyk.io/vuln/SNYK-JS-ASYNCGIT-1064877",
+          "source2": "https://github.com/advisories/GHSA-6qpr-9mc5-7gch"
+        },
+        "fixedVersion": "1.13.2",
+        "fixCommit": "https://github.com/omrilotan/async-git/commit/d1950a5021f4e19d92f347614be0d85ce991510d",
+        "sink": "lib/reset/index.js:11:16",
+        "sinkLocation": "lib/reset/index.js:11:16"
+      }
+    },
+    {
+      "family": "path-traversal",
+      "metadataPath": "path-traversal/crud-file-server_0.7.0/package.json",
+      "package": "crud-file-server",
+      "vulnerableVersion": "0.7.0",
+      "metadata": {
+        "id": "CVE-2018-3733",
+        "dependencies": {
+          "crud-file-server": "0.7.0"
+        },
+        "links": {
+          "source1": "https://security.snyk.io/vuln/npm:crud-file-server:20180226",
+          "source2": "https://github.com/advisories/GHSA-vfp9-gwrh-wq9g"
+        },
+        "fixedVersion": "0.9.0",
+        "fixCommit": "https://github.com/omphalos/crud-file-server/commit/4fc3b404f718abb789f4ce4272c39c7a138c7a82",
+        "sink": "crud-file-server.js:170:14",
+        "sinkLocation": "crud-file-server.js:170:14"
+      }
+    },
+    {
+      "family": "prototype-pollution",
+      "metadataPath": "prototype-pollution/algoliasearch-helper_3.6.0/package.json",
+      "package": "algoliasearch-helper",
+      "vulnerableVersion": "3.6.0",
+      "metadata": {
+        "id": "CVE-2021-23433",
+        "dependencies": {
+          "algoliasearch-helper": "3.6.0"
+        },
+        "links": {
+          "source1": "https://security.snyk.io/vuln/SNYK-JS-ALGOLIASEARCHHELPER-1570421",
+          "source2": "https://github.com/advisories/GHSA-vpf5-82c8-9v36"
+        },
+        "fixedVersion": "3.6.2",
+        "fixCommit": "https://github.com/algolia/algoliasearch-helper-js/commit/4ff542b70b92a6b81cce8b9255700b0bc0817edd",
+        "sink": "src/functions/merge.js:38:19",
+        "sinkLocation": "src/functions/merge.js:38:19"
+      }
+    },
+    {
+      "family": "prototype-pollution",
+      "metadataPath": "prototype-pollution/asciitable.js_1.0.2/package.json",
+      "package": "asciitable.js",
+      "vulnerableVersion": "1.0.2",
+      "metadata": {
+        "id": "CVE-2020-7771",
+        "dependencies": {
+          "asciitable.js": "1.0.2"
+        },
+        "links": {
+          "source1": "https://security.snyk.io/vuln/SNYK-JS-ASCIITABLEJS-1039799",
+          "source2": "https://github.com/advisories/GHSA-5pxj-mhwj-x5gv"
+        },
+        "fixedVersion": "1.0.3",
+        "fixCommit": "n/a",
+        "sink": "asciitable.umd.js:50:104",
+        "sinkLocation": "asciitable.umd.js:50:104"
+      }
+    },
+    {
+      "family": "redos",
+      "metadataPath": "redos/ajv_5.2.2/package.json",
+      "package": "ajv",
+      "vulnerableVersion": "5.2.2",
+      "metadata": {
+        "id": "CVE-2020-15366",
+        "dependencies": {
+          "ajv": "5.2.2"
+        },
+        "links": {
+          "source1": "https://security.snyk.io/vuln/SNYK-JS-AJV-584908",
+          "source2": ""
+        },
+        "fixCommit": "n/a",
+        "sink": "util.js:143:14",
+        "fixedVersion": "6.12.3",
+        "sinkLocation": "util.js:143:14"
+      }
+    },
+    {
+      "family": "redos",
+      "metadataPath": "redos/axios_0.21.0/package.json",
+      "package": "axios",
+      "vulnerableVersion": "0.21.0",
+      "metadata": {
+        "id": "CVE-2021-3749",
+        "dependencies": {
+          "axios": "0.21.0"
+        },
+        "links": {
+          "source1": "https://security.snyk.io/vuln/SNYK-JS-AXIOS-1579269",
+          "source2": "https://github.com/advisories/GHSA-cph5-m8f7-6c5x"
+        },
+        "fixedVersion": "0.21.3",
+        "fixCommit": "https://github.com/axios/axios/commit/5b457116e31db0e88fede6c428e969e87f290929",
+        "sink": "utils.js:190:34",
+        "sinkLocation": "utils.js:190:34"
+      }
+    }
+  ]
+}

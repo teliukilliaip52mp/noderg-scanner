@@ -1,0 +1,8752 @@
+[
+  {
+    "caseKey": "E001",
+    "package": "safer-eval",
+    "id": "CVE-2019-10759",
+    "canonicalId": "GHSA-r3x4-wr4h-pw33",
+    "family": "code-injection",
+    "summary": "Sandbox Breakout / Arbitrary Code Execution in safer-eval",
+    "cwes": [
+      94
+    ],
+    "file": "lib/index.js",
+    "sink": "lib/index.js:60:17",
+    "functionKey": "function ()/runInContext",
+    "regions": {
+      "vulnerable": [
+        55,
+        61
+      ],
+      "fixed": [
+        55,
+        63
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 58,
+        "text": "      }"
+      },
+      {
+        "line": 59,
+        "text": ""
+      },
+      {
+        "line": 60,
+        "text": "      return vm.runInContext('(function () {\"use strict\"; return ' + code + '})()', this._context, this._options);"
+      },
+      {
+        "line": 61,
+        "text": "    }"
+      },
+      {
+        "line": 62,
+        "text": "  }]);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 55,
+        "text": "    value: function runInContext(code) {"
+      },
+      {
+        "line": 56,
+        "text": "      if (typeof code !== 'string') {"
+      },
+      {
+        "line": 57,
+        "text": "        throw new TypeError('not a string');"
+      },
+      {
+        "line": 58,
+        "text": "      }"
+      },
+      {
+        "line": 59,
+        "text": ""
+      },
+      {
+        "line": 60,
+        "text": "      var src = 'Object.constructor = function () {};\\n';"
+      },
+      {
+        "line": 61,
+        "text": "      src += 'return ' + code + ';\\n';"
+      },
+      {
+        "line": 62,
+        "text": "      return vm.runInContext('(function () {\"use strict\"; ' + src + '})()', this._context, this._options);"
+      },
+      {
+        "line": 63,
+        "text": "    }"
+      }
+    ]
+  },
+  {
+    "caseKey": "E002",
+    "package": "curling",
+    "id": "CVE-2019-10789",
+    "canonicalId": "GHSA-xmxh-g7wj-8m4m",
+    "family": "command-injection",
+    "summary": "OS Command Injection in curling",
+    "cwes": [
+      78
+    ],
+    "file": "lib/curl-transport.js",
+    "sink": "lib/curl-transport.js:56:3",
+    "functionKey": "/exports.run",
+    "regions": {
+      "vulnerable": [
+        55,
+        62
+      ],
+      "fixed": [
+        55,
+        70
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 54,
+        "text": ""
+      },
+      {
+        "line": 55,
+        "text": "exports.run = function (command, cb) {"
+      },
+      {
+        "line": 56,
+        "text": "  exec(\"curl \" + command, function (error, stdout, stderr) {"
+      },
+      {
+        "line": 57,
+        "text": "    cb(null, {payload: stdout, stats: parseStats(stderr)});"
+      },
+      {
+        "line": 58,
+        "text": "  })"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 55,
+        "text": "exports.run = function (command, cb) {"
+      },
+      {
+        "line": 56,
+        "text": "  if(/[`$&{}[;|]/g.test(command)) {"
+      },
+      {
+        "line": 57,
+        "text": "    console.log('Input Validation failed, Special Characters found');"
+      },
+      {
+        "line": 58,
+        "text": "  } else {"
+      },
+      {
+        "line": 59,
+        "text": "    exec(\"curl \" + command, {"
+      },
+      {
+        "line": 60,
+        "text": "      maxBuffer: 2048 * 1024"
+      },
+      {
+        "line": 61,
+        "text": "    }, function (_error, stdout, stderr) {"
+      },
+      {
+        "line": 62,
+        "text": "        cb(null, {"
+      },
+      {
+        "line": 63,
+        "text": "          payload: stdout, stats: parseStats(stderr)"
+      },
+      {
+        "line": 64,
+        "text": "        });"
+      }
+    ]
+  },
+  {
+    "caseKey": "E003",
+    "package": "tinyserver2",
+    "id": "CVE-2017-16085",
+    "canonicalId": "GHSA-g8wf-rcg3-qw4q",
+    "family": "path-traversal",
+    "summary": "Directory Traversal in tinyserver2",
+    "cwes": [
+      22
+    ],
+    "file": "tinyserver.js",
+    "sink": "tinyserver.js:27:6",
+    "functionKey": "/function(req,resp)",
+    "regions": {
+      "vulnerable": [
+        18,
+        33
+      ],
+      "fixed": [
+        18,
+        39
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 25,
+        "text": "  }"
+      },
+      {
+        "line": 26,
+        "text": "//  console.log(myurl);"
+      },
+      {
+        "line": 27,
+        "text": "  fs.readFile(path.join(process.cwd(),myurl.pathname),function(err,data)"
+      },
+      {
+        "line": 28,
+        "text": "  {"
+      },
+      {
+        "line": 29,
+        "text": "    setContentType(myurl.pathname,resp);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 18,
+        "text": "var server=http.createServer(function(req,resp)"
+      },
+      {
+        "line": 19,
+        "text": "{"
+      },
+      {
+        "line": 20,
+        "text": "  console.log(req.connection.remoteAddress,req.url, \"[\"+(new Date()).toLocaleString()+\"]\");"
+      },
+      {
+        "line": 21,
+        "text": "  var myurl=url.parse(req.url);"
+      },
+      {
+        "line": 22,
+        "text": "  myurl.pathname=myurl.pathname.replace(/\\.\\./g,\"\");"
+      },
+      {
+        "line": 23,
+        "text": "  if(myurl.pathname==\"/\")"
+      },
+      {
+        "line": 24,
+        "text": "  {"
+      },
+      {
+        "line": 25,
+        "text": "    myurl.pathname=\"/index.html\";"
+      },
+      {
+        "line": 26,
+        "text": "  }"
+      },
+      {
+        "line": 27,
+        "text": "//  console.log(myurl);"
+      }
+    ]
+  },
+  {
+    "caseKey": "E004",
+    "package": "json-schema",
+    "id": "CVE-2021-3918",
+    "canonicalId": "GHSA-896r-f27r-55mw",
+    "family": "prototype-pollution",
+    "summary": "json-schema is vulnerable to Prototype Pollution",
+    "cwes": [
+      1321,
+      915
+    ],
+    "file": "lib/validate.js",
+    "sink": "lib/validate.js:217:27",
+    "functionKey": "exports._validate/checkObj",
+    "regions": {
+      "vulnerable": [
+        202,
+        252
+      ],
+      "fixed": [
+        202,
+        252
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 215,
+        "text": "\t\t\t\t\t// set default"
+      },
+      {
+        "line": 216,
+        "text": "\t\t\t\t\tif(value === undefined && propDef[\"default\"]){"
+      },
+      {
+        "line": 217,
+        "text": "\t\t\t\t\t\tvalue = instance[i] = propDef[\"default\"];"
+      },
+      {
+        "line": 218,
+        "text": "\t\t\t\t\t}"
+      },
+      {
+        "line": 219,
+        "text": "\t\t\t\t\tif(options.coerce && i in instance){"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 202,
+        "text": "\tfunction checkObj(instance,objTypeDef,path,additionalProp){"
+      },
+      {
+        "line": 203,
+        "text": ""
+      },
+      {
+        "line": 204,
+        "text": "\t\tif(typeof objTypeDef =='object'){"
+      },
+      {
+        "line": 205,
+        "text": "\t\t\tif(typeof instance != 'object' || instance instanceof Array){"
+      },
+      {
+        "line": 206,
+        "text": "\t\t\t\terrors.push({property:path,message:\"an object is required\"});"
+      },
+      {
+        "line": 207,
+        "text": "\t\t\t}"
+      },
+      {
+        "line": 208,
+        "text": "\t\t\t"
+      },
+      {
+        "line": 209,
+        "text": "\t\t\tfor(var i in objTypeDef){ "
+      },
+      {
+        "line": 210,
+        "text": "\t\t\t\tif(objTypeDef.hasOwnProperty(i) && i != '__proto__' && i != 'constructor'){"
+      },
+      {
+        "line": 211,
+        "text": "\t\t\t\t\tvar value = instance.hasOwnProperty(i) ? instance[i] : undefined;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E005",
+    "package": "d3-color",
+    "id": "https://security.snyk.io/vuln/SNYK-JS-D3COLOR-1076592",
+    "canonicalId": "GHSA-36jr-mh4h-2g58",
+    "family": "redos",
+    "summary": "d3-color vulnerable to ReDoS",
+    "cwes": [
+      1333,
+      400
+    ],
+    "file": "dist/d3-color.js",
+    "sink": "d3-color.js:221:27",
+    "functionKey": "function (exports)/color",
+    "regions": {
+      "vulnerable": [
+        212,
+        229
+      ],
+      "fixed": [
+        217,
+        234
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 219,
+        "text": "      : null) // invalid hex"
+      },
+      {
+        "line": 220,
+        "text": "      : (m = reRgbInteger.exec(format)) ? new Rgb(m[1], m[2], m[3], 1) // rgb(255, 0, 0)"
+      },
+      {
+        "line": 221,
+        "text": "      : (m = reRgbPercent.exec(format)) ? new Rgb(m[1] * 255 / 100, m[2] * 255 / 100, m[3] * 255 / 100, 1) // rgb(100%, 0%, 0%)"
+      },
+      {
+        "line": 222,
+        "text": "      : (m = reRgbaInteger.exec(format)) ? rgba(m[1], m[2], m[3], m[4]) // rgba(255, 0, 0, 1)"
+      },
+      {
+        "line": 223,
+        "text": "      : (m = reRgbaPercent.exec(format)) ? rgba(m[1] * 255 / 100, m[2] * 255 / 100, m[3] * 255 / 100, m[4]) // rgb(100%, 0%, 0%, 1)"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 217,
+        "text": "function color(format) {"
+      },
+      {
+        "line": 218,
+        "text": "  var m, l;"
+      },
+      {
+        "line": 219,
+        "text": "  format = (format + \"\").trim().toLowerCase();"
+      },
+      {
+        "line": 220,
+        "text": "  return (m = reHex.exec(format)) ? (l = m[1].length, m = parseInt(m[1], 16), l === 6 ? rgbn(m) // #ff0000"
+      },
+      {
+        "line": 221,
+        "text": "      : l === 3 ? new Rgb((m >> 8 & 0xf) | (m >> 4 & 0xf0), (m >> 4 & 0xf) | (m & 0xf0), ((m & 0xf) << 4) | (m & 0xf), 1) // #f00"
+      },
+      {
+        "line": 222,
+        "text": "      : l === 8 ? rgba(m >> 24 & 0xff, m >> 16 & 0xff, m >> 8 & 0xff, (m & 0xff) / 0xff) // #ff000000"
+      },
+      {
+        "line": 223,
+        "text": "      : l === 4 ? rgba((m >> 12 & 0xf) | (m >> 8 & 0xf0), (m >> 8 & 0xf) | (m >> 4 & 0xf0), (m >> 4 & 0xf) | (m & 0xf0), (((m & 0xf) << 4) | (m & 0xf)) / 0xff) // #f000"
+      },
+      {
+        "line": 224,
+        "text": "      : null) // invalid hex"
+      },
+      {
+        "line": 225,
+        "text": "      : (m = reRgbInteger.exec(format)) ? new Rgb(m[1], m[2], m[3], 1) // rgb(255, 0, 0)"
+      },
+      {
+        "line": 226,
+        "text": "      : (m = reRgbPercent.exec(format)) ? new Rgb(m[1] * 255 / 100, m[2] * 255 / 100, m[3] * 255 / 100, 1) // rgb(100%, 0%, 0%)"
+      }
+    ]
+  },
+  {
+    "caseKey": "E006",
+    "package": "reduce-css-calc",
+    "id": "CVE-2016-10548",
+    "canonicalId": "GHSA-4662-j96g-mv46",
+    "family": "code-injection",
+    "summary": "Arbitrary Code Injection in reduce-css-calc",
+    "cwes": [
+      94
+    ],
+    "file": "index.js",
+    "sink": "index.js:73:16",
+    "functionKey": "reduceCSSCalc/evaluateExpression",
+    "regions": {
+      "vulnerable": [
+        40,
+        94
+      ],
+      "fixed": [
+        45,
+        101
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 71,
+        "text": ""
+      },
+      {
+        "line": 72,
+        "text": "    try {"
+      },
+      {
+        "line": 73,
+        "text": "      result = eval(toEvaluate)"
+      },
+      {
+        "line": 74,
+        "text": "    }"
+      },
+      {
+        "line": 75,
+        "text": "    catch (e) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 45,
+        "text": "  function evaluateExpression (expression, functionIdentifier, call) {"
+      },
+      {
+        "line": 46,
+        "text": "    if (stack++ > MAX_STACK) {"
+      },
+      {
+        "line": 47,
+        "text": "      stack = 0"
+      },
+      {
+        "line": 48,
+        "text": "      throw new Error(\"Call stack overflow for \" + call)"
+      },
+      {
+        "line": 49,
+        "text": "    }"
+      },
+      {
+        "line": 50,
+        "text": ""
+      },
+      {
+        "line": 51,
+        "text": "    if (expression === \"\") {"
+      },
+      {
+        "line": 52,
+        "text": "      throw new Error(functionIdentifier + \"(): '\" + call + \"' must contain a non-whitespace string\")"
+      },
+      {
+        "line": 53,
+        "text": "    }"
+      },
+      {
+        "line": 54,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "caseKey": "E007",
+    "package": "total.js",
+    "id": "CVE-2020-28494",
+    "canonicalId": "GHSA-4449-hg37-77v8",
+    "family": "command-injection",
+    "summary": "Command injection in total.js",
+    "cwes": [
+      78
+    ],
+    "file": "image.js",
+    "sink": "image.js:329:12",
+    "functionKey": "/ImageProto.stream",
+    "regions": {
+      "vulnerable": [
+        319,
+        340
+      ],
+      "fixed": [
+        320,
+        341
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 327,
+        "text": ""
+      },
+      {
+        "line": 328,
+        "text": "\tF.stats.performance.open++;"
+      },
+      {
+        "line": 329,
+        "text": "\tvar cmd = spawn(CMD_CONVERT[self.cmdarg], self.arg(self.filename ? wrap(self.filename) : '-', (type ? type + ':' : '') + '-'), SPAWN_OPT);"
+      },
+      {
+        "line": 330,
+        "text": "\tif (self.currentStream) {"
+      },
+      {
+        "line": 331,
+        "text": "\t\tif (self.currentStream instanceof Buffer)"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 320,
+        "text": "ImageProto.stream = function(type, writer) {"
+      },
+      {
+        "line": 321,
+        "text": ""
+      },
+      {
+        "line": 322,
+        "text": "\tvar self = this;"
+      },
+      {
+        "line": 323,
+        "text": ""
+      },
+      {
+        "line": 324,
+        "text": "\t!self.builder.length && self.minify();"
+      },
+      {
+        "line": 325,
+        "text": ""
+      },
+      {
+        "line": 326,
+        "text": "\tif (!type || !SUPPORTEDIMAGES[type])"
+      },
+      {
+        "line": 327,
+        "text": "\t\ttype = self.outputType;"
+      },
+      {
+        "line": 328,
+        "text": ""
+      },
+      {
+        "line": 329,
+        "text": "\tF.stats.performance.open++;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E008",
+    "package": "serve-here.js",
+    "id": "CVE-2019-5444",
+    "canonicalId": "GHSA-4448-rc82-fcr7",
+    "family": "path-traversal",
+    "summary": "Path Traversal in serve-here.js",
+    "cwes": [
+      22
+    ],
+    "file": "source/server.js",
+    "sink": "source/server.js:27:15",
+    "functionKey": "constructor/(Request, Response) =>",
+    "regions": {
+      "vulnerable": [
+        17,
+        55
+      ],
+      "fixed": [
+        17,
+        63
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 25,
+        "text": ""
+      },
+      {
+        "line": 26,
+        "text": ""
+      },
+      {
+        "line": 27,
+        "text": "\t\t\tFileSystem.readFile (FilePath, function (SomeError, Data) {"
+      },
+      {
+        "line": 28,
+        "text": ""
+      },
+      {
+        "line": 29,
+        "text": "\t\t\t\tif (!SomeError) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 17,
+        "text": "\t\tthis.Server = HTTP.createServer ((Request, Response) => {"
+      },
+      {
+        "line": 18,
+        "text": ""
+      },
+      {
+        "line": 19,
+        "text": "\t\t\tconst ReceivedRequest = Date.now ();"
+      },
+      {
+        "line": 20,
+        "text": ""
+      },
+      {
+        "line": 21,
+        "text": ""
+      },
+      {
+        "line": 22,
+        "text": "\t\t\tconst FilePath = ConfigureFilePath (this.Options, Request.url);"
+      },
+      {
+        "line": 23,
+        "text": ""
+      },
+      {
+        "line": 24,
+        "text": "\t\t\tconsole.log (`[${new Date ().toLocaleString ()}] | [...] ${Request.url}`);"
+      },
+      {
+        "line": 25,
+        "text": ""
+      },
+      {
+        "line": 26,
+        "text": "\t\t\tif (!FilePath) {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E009",
+    "package": "object-path",
+    "id": "CVE-2021-23434",
+    "canonicalId": "GHSA-v39p-96qg-c8rf",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in object-path",
+    "cwes": [
+      1321,
+      843
+    ],
+    "file": "index.js",
+    "sink": "index.js:110:28",
+    "functionKey": "factory/set",
+    "regions": {
+      "vulnerable": [
+        96,
+        125
+      ],
+      "fixed": [
+        103,
+        139
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 108,
+        "text": "      if (path.length === 1) {"
+      },
+      {
+        "line": 109,
+        "text": "        if (currentValue === void 0 || !doNotReplace) {"
+      },
+      {
+        "line": 110,
+        "text": "          obj[currentPath] = value;"
+      },
+      {
+        "line": 111,
+        "text": "        }"
+      },
+      {
+        "line": 112,
+        "text": "        return currentValue;"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 103,
+        "text": "    function set(obj, path, value, doNotReplace){"
+      },
+      {
+        "line": 104,
+        "text": "      if (typeof path === 'number') {"
+      },
+      {
+        "line": 105,
+        "text": "        path = [path];"
+      },
+      {
+        "line": 106,
+        "text": "      }"
+      },
+      {
+        "line": 107,
+        "text": "      if (!path || path.length === 0) {"
+      },
+      {
+        "line": 108,
+        "text": "        return obj;"
+      },
+      {
+        "line": 109,
+        "text": "      }"
+      },
+      {
+        "line": 110,
+        "text": "      if (typeof path === 'string') {"
+      },
+      {
+        "line": 111,
+        "text": "        return set(obj, path.split('.').map(getKey), value, doNotReplace);"
+      },
+      {
+        "line": 112,
+        "text": "      }"
+      }
+    ]
+  },
+  {
+    "caseKey": "E010",
+    "package": "trim",
+    "id": "CVE-2020-7753",
+    "canonicalId": "GHSA-w5p7-h5w8-2hfq",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in trim",
+    "cwes": [
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:5:14",
+    "functionKey": "/trim",
+    "regions": {
+      "vulnerable": [
+        4,
+        6
+      ],
+      "fixed": [
+        3,
+        6
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 3,
+        "text": ""
+      },
+      {
+        "line": 4,
+        "text": "function trim(str){"
+      },
+      {
+        "line": 5,
+        "text": "  return str.replace(/^\\s*|\\s*$/g, '');"
+      },
+      {
+        "line": 6,
+        "text": "}"
+      },
+      {
+        "line": 7,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 3,
+        "text": "function trim(str){"
+      },
+      {
+        "line": 4,
+        "text": "  if (str.trim) return str.trim();"
+      },
+      {
+        "line": 5,
+        "text": "  return exports.right(exports.left(str));"
+      },
+      {
+        "line": 6,
+        "text": "}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E011",
+    "package": "mobile-icon-resizer",
+    "id": "GHSA-mxjr-xmcg-fg7w",
+    "canonicalId": "GHSA-mxjr-xmcg-fg7w",
+    "family": "code-injection",
+    "summary": "Arbitrary Code Injection in mobile-icon-resizer",
+    "cwes": [
+      94
+    ],
+    "file": "lib/resize.js",
+    "sink": "lib/resize.js:31:15",
+    "functionKey": "/getSizeFromRatio",
+    "regions": {
+      "vulnerable": [
+        30,
+        33
+      ],
+      "fixed": [
+        31,
+        34
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 29,
+        "text": " */"
+      },
+      {
+        "line": 30,
+        "text": "function getSizeFromRatio(options) {"
+      },
+      {
+        "line": 31,
+        "text": "  var ratio = eval(options.ratio); // Yeah, eval... Deal with it!"
+      },
+      {
+        "line": 32,
+        "text": "  return Math.floor(options.size * ratio);"
+      },
+      {
+        "line": 33,
+        "text": "}"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 31,
+        "text": "function getSizeFromRatio(options) {"
+      },
+      {
+        "line": 32,
+        "text": "  var ratio = math.eval(options.ratio);"
+      },
+      {
+        "line": 33,
+        "text": "  return Math.floor(options.size * ratio);"
+      },
+      {
+        "line": 34,
+        "text": "}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E012",
+    "package": "react-dev-utils",
+    "id": "CVE-2021-24033",
+    "canonicalId": "GHSA-5q6m-3h65-w53x",
+    "family": "command-injection",
+    "summary": "react-dev-utils OS Command Injection in function `getProcessForPort`",
+    "cwes": [
+      78
+    ],
+    "file": "getProcessForPort.js",
+    "sink": "getProcessForPort.js:28:10",
+    "functionKey": "/getProcessIdOnPort",
+    "regions": {
+      "vulnerable": [
+        27,
+        31
+      ],
+      "fixed": [
+        28,
+        32
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 26,
+        "text": ""
+      },
+      {
+        "line": 27,
+        "text": "function getProcessIdOnPort(port) {"
+      },
+      {
+        "line": 28,
+        "text": "  return execSync('lsof -i:' + port + ' -P -t -sTCP:LISTEN', execOptions)"
+      },
+      {
+        "line": 29,
+        "text": "    .split('\\n')[0]"
+      },
+      {
+        "line": 30,
+        "text": "    .trim();"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 28,
+        "text": "function getProcessIdOnPort(port) {"
+      },
+      {
+        "line": 29,
+        "text": "  return execFileSync('lsof', ['-i:' + port, '-P', '-t', '-sTCP:LISTEN'], execOptions)"
+      },
+      {
+        "line": 30,
+        "text": "    .split('\\n')[0]"
+      },
+      {
+        "line": 31,
+        "text": "    .trim();"
+      },
+      {
+        "line": 32,
+        "text": "}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E013",
+    "package": "rollup-plugin-serve",
+    "id": "CVE-2020-7684",
+    "canonicalId": "GHSA-4j46-mp85-mv8c",
+    "family": "path-traversal",
+    "summary": "Path traversal in rollup-plugin-serve",
+    "cwes": [
+      22
+    ],
+    "file": "dist/index.cjs.js",
+    "sink": "dist/index.cjs.js:111:6",
+    "functionKey": "/readFileFromContentBase",
+    "regions": {
+      "vulnerable": [
+        103,
+        120
+      ],
+      "fixed": [
+        107,
+        124
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 109,
+        "text": "  }"
+      },
+      {
+        "line": 110,
+        "text": ""
+      },
+      {
+        "line": 111,
+        "text": "  fs.readFile(filePath, function (error, content) {"
+      },
+      {
+        "line": 112,
+        "text": "    if (error && contentBase.length > 1) {"
+      },
+      {
+        "line": 113,
+        "text": "      // Try to read from next contentBase"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 107,
+        "text": "function readFileFromContentBase (contentBase, urlPath, callback) {"
+      },
+      {
+        "line": 108,
+        "text": "  var filePath = path.resolve(contentBase[0] || '.', '.' + urlPath);"
+      },
+      {
+        "line": 109,
+        "text": ""
+      },
+      {
+        "line": 110,
+        "text": "  // Load index.html in directories"
+      },
+      {
+        "line": 111,
+        "text": "  if (urlPath.endsWith('/')) {"
+      },
+      {
+        "line": 112,
+        "text": "    filePath = path.resolve(filePath, 'index.html');"
+      },
+      {
+        "line": 113,
+        "text": "  }"
+      },
+      {
+        "line": 114,
+        "text": ""
+      },
+      {
+        "line": 115,
+        "text": "  fs.readFile(filePath, function (error, content) {"
+      },
+      {
+        "line": 116,
+        "text": "    if (error && contentBase.length > 1) {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E014",
+    "package": "deep-extend",
+    "id": "CVE-2018-3750",
+    "canonicalId": "GHSA-hr2v-3952-633q",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in deep-extend",
+    "cwes": [
+      20
+    ],
+    "file": "lib/deep-extend.js",
+    "sink": "lib/deep-extend.js:117:17",
+    "functionKey": "function (obj)/function (key)",
+    "regions": {
+      "vulnerable": [
+        104,
+        140
+      ],
+      "fixed": [
+        110,
+        146
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 115,
+        "text": "\t\t\t */"
+      },
+      {
+        "line": 116,
+        "text": "\t\t\t} else if (typeof val !== 'object' || val === null) {"
+      },
+      {
+        "line": 117,
+        "text": "\t\t\t\ttarget[key] = val;"
+      },
+      {
+        "line": 118,
+        "text": "\t\t\t\treturn;"
+      },
+      {
+        "line": 119,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 110,
+        "text": "\t\tObject.keys(obj).forEach(function (key) {"
+      },
+      {
+        "line": 111,
+        "text": "\t\t\tsrc = safeGetProperty(target, key); // source value"
+      },
+      {
+        "line": 112,
+        "text": "\t\t\tval = safeGetProperty(obj, key); // new value"
+      },
+      {
+        "line": 113,
+        "text": ""
+      },
+      {
+        "line": 114,
+        "text": "\t\t\t// recursion prevention"
+      },
+      {
+        "line": 115,
+        "text": "\t\t\tif (val === target) {"
+      },
+      {
+        "line": 116,
+        "text": "\t\t\t\treturn;"
+      },
+      {
+        "line": 117,
+        "text": ""
+      },
+      {
+        "line": 118,
+        "text": "\t\t\t/**"
+      },
+      {
+        "line": 119,
+        "text": "\t\t\t * if new value isn't object then just overwrite by new value"
+      }
+    ]
+  },
+  {
+    "caseKey": "E015",
+    "package": "hosted-git-info",
+    "id": "CVE-2021-23362",
+    "canonicalId": "GHSA-43f8-2h32-f4cj",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in hosted-git-info",
+    "cwes": [
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:44:27",
+    "functionKey": "/fromUrl",
+    "regions": {
+      "vulnerable": [
+        38,
+        82
+      ],
+      "fixed": [
+        38,
+        83
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 42,
+        "text": "  )"
+      },
+      {
+        "line": 43,
+        "text": "  var parsed = parseGitUrl(url)"
+      },
+      {
+        "line": 44,
+        "text": "  var shortcutMatch = url.match(new RegExp('^([^:]+):(?:(?:[^@:]+(?:[^@]+)?@)?([^/]*))[/](.+?)(?:[.]git)?($|#)'))"
+      },
+      {
+        "line": 45,
+        "text": "  var matches = Object.keys(gitHosts).map(function (gitHostName) {"
+      },
+      {
+        "line": 46,
+        "text": "    try {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 38,
+        "text": "function fromUrl (giturl, opts) {"
+      },
+      {
+        "line": 39,
+        "text": "  if (giturl == null || giturl === '') return"
+      },
+      {
+        "line": 40,
+        "text": "  var url = fixupUnqualifiedGist("
+      },
+      {
+        "line": 41,
+        "text": "    isGitHubShorthand(giturl) ? 'github:' + giturl : giturl"
+      },
+      {
+        "line": 42,
+        "text": "  )"
+      },
+      {
+        "line": 43,
+        "text": "  var parsed = parseGitUrl(url)"
+      },
+      {
+        "line": 44,
+        "text": "  var shortcutMatch = url.match(/^([^:]+):(?:[^@]+@)?(?:([^/]*)\\/)?([^#]+)/)"
+      },
+      {
+        "line": 45,
+        "text": "  var matches = Object.keys(gitHosts).map(function (gitHostName) {"
+      },
+      {
+        "line": 46,
+        "text": "    try {"
+      },
+      {
+        "line": 47,
+        "text": "      var gitHostInfo = gitHosts[gitHostName]"
+      }
+    ]
+  },
+  {
+    "caseKey": "E016",
+    "package": "pidusage",
+    "id": "CVE-2017-16034",
+    "canonicalId": "GHSA-hfq9-rfpv-j8r8",
+    "family": "command-injection",
+    "summary": "Command Injection in pidusage",
+    "cwes": [
+      77
+    ],
+    "file": "lib/stats.js",
+    "sink": "lib/stats.js:108:5",
+    "functionKey": "/ps",
+    "regions": {
+      "vulnerable": [
+        101,
+        120
+      ],
+      "fixed": [
+        99,
+        118
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 106,
+        "text": "      cmd = 'ps -o pcpu,rssize -p ' //this one could work on other platforms"
+      },
+      {
+        "line": 107,
+        "text": ""
+      },
+      {
+        "line": 108,
+        "text": "    exec(cmd + pid, function(err, stdout, stderr) {"
+      },
+      {
+        "line": 109,
+        "text": "      if(err)"
+      },
+      {
+        "line": 110,
+        "text": "        return done(err, null)"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 99,
+        "text": "  ps: function(pid, options, done) {"
+      },
+      {
+        "line": 100,
+        "text": "    pid = parseInt(pid, 10)"
+      },
+      {
+        "line": 101,
+        "text": "    var cmd = 'ps -o pcpu,rss -p '"
+      },
+      {
+        "line": 102,
+        "text": ""
+      },
+      {
+        "line": 103,
+        "text": "    if(os.platform() == 'aix')"
+      },
+      {
+        "line": 104,
+        "text": "      cmd = 'ps -o pcpu,rssize -p ' //this one could work on other platforms"
+      },
+      {
+        "line": 105,
+        "text": ""
+      },
+      {
+        "line": 106,
+        "text": "    exec(cmd + pid, function(err, stdout, stderr) {"
+      },
+      {
+        "line": 107,
+        "text": "      if(err)"
+      },
+      {
+        "line": 108,
+        "text": "        return done(err, null)"
+      }
+    ]
+  },
+  {
+    "caseKey": "E017",
+    "package": "node-simple-router",
+    "id": "CVE-2017-16083",
+    "canonicalId": "GHSA-5w8q-x7hc-jhp6",
+    "family": "path-traversal",
+    "summary": "Directory Traversal in node-simple-router",
+    "cwes": [
+      22
+    ],
+    "file": "lib/router.js",
+    "sink": "lib/router.js:757:27",
+    "functionKey": "function(exists)/function(err, stats)",
+    "regions": {
+      "vulnerable": [
+        741,
+        764
+      ],
+      "fixed": [
+        750,
+        773
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 755,
+        "text": "                }"
+      },
+      {
+        "line": 756,
+        "text": "                if (stats.isFile()) {"
+      },
+      {
+        "line": 757,
+        "text": "                  fd = fs.createReadStream(full_path);"
+      },
+      {
+        "line": 758,
+        "text": "                  res.writeHead(200, {"
+      },
+      {
+        "line": 759,
+        "text": "                    'Content-Type': mime_types[path_tools.extname(full_path)] || 'text/plain'"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 750,
+        "text": "            return fs.stat(full_path, function(err, stats) {"
+      },
+      {
+        "line": 751,
+        "text": "              var fd;"
+      },
+      {
+        "line": 752,
+        "text": "              if (err) {"
+      },
+      {
+        "line": 753,
+        "text": "                if (!!dispatch.logging) {"
+      },
+      {
+        "line": 754,
+        "text": "                  dispatch.log(err.toString());"
+      },
+      {
+        "line": 755,
+        "text": "                }"
+      },
+      {
+        "line": 756,
+        "text": "                return dispatch._500(null, res, pathname);"
+      },
+      {
+        "line": 757,
+        "text": "              }"
+      },
+      {
+        "line": 758,
+        "text": "              if (stats) {"
+      },
+      {
+        "line": 759,
+        "text": "                if (stats.isDirectory()) {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E018",
+    "package": "querymen",
+    "id": "CVE-2020-7600",
+    "canonicalId": "GHSA-2cf2-2383-h4jv",
+    "family": "prototype-pollution",
+    "summary": "Improperly Controlled Modification of Dynamically-Determined Object Attributes in querymen",
+    "cwes": [
+      1321,
+      915
+    ],
+    "file": "dist/index.js",
+    "sink": "dist/index.js:46:26",
+    "functionKey": "/handler",
+    "regions": {
+      "vulnerable": [
+        44,
+        50
+      ],
+      "fixed": [
+        43,
+        52
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 44,
+        "text": "function handler(type, name, fn) {"
+      },
+      {
+        "line": 45,
+        "text": "  if (arguments.length > 2) {"
+      },
+      {
+        "line": 46,
+        "text": "    handlers[type][name] = fn;"
+      },
+      {
+        "line": 47,
+        "text": "  }"
+      },
+      {
+        "line": 48,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 43,
+        "text": "};function handler(type, name, fn) {"
+      },
+      {
+        "line": 44,
+        "text": "  if (type === 'constructor' || type === '__proto__' || name === 'constructor' || name === '__proto__') {"
+      },
+      {
+        "line": 45,
+        "text": "    return;"
+      },
+      {
+        "line": 46,
+        "text": "  }"
+      },
+      {
+        "line": 47,
+        "text": "  if (arguments.length > 2) {"
+      },
+      {
+        "line": 48,
+        "text": "    handlers[type][name] = fn;"
+      },
+      {
+        "line": 49,
+        "text": "  }"
+      },
+      {
+        "line": 50,
+        "text": ""
+      },
+      {
+        "line": 51,
+        "text": "  return handlers[type][name];"
+      },
+      {
+        "line": 52,
+        "text": "}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E019",
+    "package": "glob-parent",
+    "id": "CVE-2021-35065",
+    "canonicalId": "GHSA-ww39-953v-wcq6",
+    "family": "redos",
+    "summary": "glob-parent vulnerable to Regular Expression Denial of Service in enclosure regex",
+    "cwes": [
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:20:17",
+    "functionKey": "/globParent",
+    "regions": {
+      "vulnerable": [
+        13,
+        34
+      ],
+      "fixed": [
+        17,
+        40
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 18,
+        "text": ""
+      },
+      {
+        "line": 19,
+        "text": "  // special case for strings ending in enclosure containing path separator"
+      },
+      {
+        "line": 20,
+        "text": "  if (enclosure.test(str)) {"
+      },
+      {
+        "line": 21,
+        "text": "    str += slash;"
+      },
+      {
+        "line": 22,
+        "text": "  }"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 17,
+        "text": "module.exports = function globParent(str, opts) {"
+      },
+      {
+        "line": 18,
+        "text": "  var options = Object.assign({ flipBackslashes: true }, opts);"
+      },
+      {
+        "line": 19,
+        "text": ""
+      },
+      {
+        "line": 20,
+        "text": "  // flip windows path separators"
+      },
+      {
+        "line": 21,
+        "text": "  if (options.flipBackslashes && isWin32 && str.indexOf(slash) < 0) {"
+      },
+      {
+        "line": 22,
+        "text": "    str = str.replace(backslash, slash);"
+      },
+      {
+        "line": 23,
+        "text": "  }"
+      },
+      {
+        "line": 24,
+        "text": ""
+      },
+      {
+        "line": 25,
+        "text": "  // special case for strings ending in enclosure containing path separator"
+      },
+      {
+        "line": 26,
+        "text": "  if (isEnclosure(str)) {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E020",
+    "package": "killport",
+    "id": "CVE-2021-23360",
+    "canonicalId": "GHSA-fc42-h7q4-qp8h",
+    "family": "command-injection",
+    "summary": "Command Injection in killport",
+    "cwes": [
+      77
+    ],
+    "file": "index.js",
+    "sink": "index.js:9:8",
+    "functionKey": "killport/function(resolve, reject)",
+    "regions": {
+      "vulnerable": [
+        7,
+        42
+      ],
+      "fixed": [
+        7,
+        43
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 7,
+        "text": "  return (new Promise(function(resolve, reject) {"
+      },
+      {
+        "line": 8,
+        "text": "    var cmd = 'lsof -i:' + port; "
+      },
+      {
+        "line": 9,
+        "text": "    cp.exec(cmd, function(err, stdout, stderr){"
+      },
+      {
+        "line": 10,
+        "text": "      // do not check `err`, if no process found"
+      },
+      {
+        "line": 11,
+        "text": "      // err will be an instance of Error"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 7,
+        "text": "  return (new Promise(function(resolve, reject) {"
+      },
+      {
+        "line": 8,
+        "text": "    if (!/^\\d+$/.test(port)) throw new Error('port must be a number.');"
+      },
+      {
+        "line": 9,
+        "text": "    var cmd = 'lsof -i:' + port; "
+      },
+      {
+        "line": 10,
+        "text": "    cp.exec(cmd, function(err, stdout, stderr){"
+      },
+      {
+        "line": 11,
+        "text": "      // do not check `err`, if no process found"
+      },
+      {
+        "line": 12,
+        "text": "      // err will be an instance of Error"
+      },
+      {
+        "line": 13,
+        "text": "      if (stderr) return reject(stderr);"
+      },
+      {
+        "line": 14,
+        "text": "      var lines = String(stdout).split('\\n').filter(notEmpty);"
+      },
+      {
+        "line": 15,
+        "text": "      var pids = lines.map(function(line){"
+      },
+      {
+        "line": 16,
+        "text": "        var blocks = line.split(/\\s+/);"
+      }
+    ]
+  },
+  {
+    "caseKey": "E021",
+    "package": "glance",
+    "id": "CVE-2018-3715",
+    "canonicalId": "GHSA-2x4q-6jfv-8h9h",
+    "family": "path-traversal",
+    "summary": "Path Traversal in glance",
+    "cwes": [
+      22
+    ],
+    "file": "index.js",
+    "sink": "index.js:81:14",
+    "functionKey": "Glance$serveRequest/statFile",
+    "regions": {
+      "vulnerable": [
+        76,
+        114
+      ],
+      "fixed": [
+        88,
+        137
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 79,
+        "text": "      self.emit('read', request)"
+      },
+      {
+        "line": 80,
+        "text": ""
+      },
+      {
+        "line": 81,
+        "text": "      return filed(request.fullPath).pipe(res)"
+      },
+      {
+        "line": 82,
+        "text": "    }"
+      },
+      {
+        "line": 83,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 88,
+        "text": "  function statFile (err, stat) {"
+      },
+      {
+        "line": 89,
+        "text": "    if (err) {"
+      },
+      {
+        "line": 90,
+        "text": "      return self.emit('error', 404, request, res)"
+      },
+      {
+        "line": 91,
+        "text": "    }"
+      },
+      {
+        "line": 92,
+        "text": ""
+      },
+      {
+        "line": 93,
+        "text": "    if (!stat.isDirectory()) {"
+      },
+      {
+        "line": 94,
+        "text": "      self.emit('read', request)"
+      },
+      {
+        "line": 95,
+        "text": ""
+      },
+      {
+        "line": 96,
+        "text": "      return filed(request.fullPath).pipe(res)"
+      },
+      {
+        "line": 97,
+        "text": "    }"
+      }
+    ]
+  },
+  {
+    "caseKey": "E022",
+    "package": "mpath",
+    "id": "CVE-2021-23438",
+    "canonicalId": "GHSA-p92x-r36w-9395",
+    "family": "prototype-pollution",
+    "summary": "Type confusion in mpath",
+    "cwes": [
+      843
+    ],
+    "file": "lib/index.js",
+    "sink": "lib/index.js:269:17",
+    "functionKey": "/exports.set",
+    "regions": {
+      "vulnerable": [
+        154,
+        272
+      ],
+      "fixed": [
+        179,
+        298
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 267,
+        "text": "      obj.set(part, map(val));"
+      },
+      {
+        "line": 268,
+        "text": "    } else {"
+      },
+      {
+        "line": 269,
+        "text": "      obj[part] = map(val);"
+      },
+      {
+        "line": 270,
+        "text": "    }"
+      },
+      {
+        "line": 271,
+        "text": "  }"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 179,
+        "text": "exports.set = function(path, val, o, special, map, _copying) {"
+      },
+      {
+        "line": 180,
+        "text": "  var lookup;"
+      },
+      {
+        "line": 181,
+        "text": ""
+      },
+      {
+        "line": 182,
+        "text": "  if ('function' == typeof special) {"
+      },
+      {
+        "line": 183,
+        "text": "    if (special.length < 2) {"
+      },
+      {
+        "line": 184,
+        "text": "      map = special;"
+      },
+      {
+        "line": 185,
+        "text": "      special = undefined;"
+      },
+      {
+        "line": 186,
+        "text": "    } else {"
+      },
+      {
+        "line": 187,
+        "text": "      lookup = special;"
+      },
+      {
+        "line": 188,
+        "text": "      special = undefined;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E023",
+    "package": "rgb2hex",
+    "id": "GHSA-65p8-3hm4-h9h8",
+    "canonicalId": "GHSA-65p8-3hm4-h9h8",
+    "family": "redos",
+    "summary": "Denial of Service in rgb2hex",
+    "cwes": [
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:25:73",
+    "functionKey": "/rgb2hex",
+    "regions": {
+      "vulnerable": [
+        11,
+        56
+      ],
+      "fixed": [
+        11,
+        61
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 23,
+        "text": ""
+      },
+      {
+        "line": 24,
+        "text": "    // parse input"
+      },
+      {
+        "line": 25,
+        "text": "    var digits = /(.*?)rgb(a)*\\((\\d+),(\\d+),(\\d+)(,[0-9]*\\.*[0-9]+)*\\)/.exec(color.replace(/\\s+/g,''));"
+      },
+      {
+        "line": 26,
+        "text": ""
+      },
+      {
+        "line": 27,
+        "text": "    if(!digits) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 11,
+        "text": "var rgb2hex = module.exports = function rgb2hex(color) {"
+      },
+      {
+        "line": 12,
+        "text": "    if(typeof color !== 'string') {"
+      },
+      {
+        "line": 13,
+        "text": "        // throw error of input isn't typeof string"
+      },
+      {
+        "line": 14,
+        "text": "        throw new Error('color has to be type of `string`');"
+      },
+      {
+        "line": 15,
+        "text": "    } else if (color.substr(0, 1) === '#') {"
+      },
+      {
+        "line": 16,
+        "text": "        // or return if already rgb color"
+      },
+      {
+        "line": 17,
+        "text": "        return {"
+      },
+      {
+        "line": 18,
+        "text": "            hex: color,"
+      },
+      {
+        "line": 19,
+        "text": "            alpha: 1"
+      },
+      {
+        "line": 20,
+        "text": "        };"
+      }
+    ]
+  },
+  {
+    "caseKey": "E024",
+    "package": "portprocesses",
+    "id": "CVE-2021-23348",
+    "canonicalId": "GHSA-vm67-7vmg-66vm",
+    "family": "command-injection",
+    "summary": "Arbitrary Command Injection in portprocesses",
+    "cwes": [
+      77,
+      78
+    ],
+    "file": "exec.js",
+    "sink": "exec.js:5:3",
+    "functionKey": "module.exports/(resolve, reject) =>",
+    "regions": {
+      "vulnerable": [
+        4,
+        12
+      ],
+      "fixed": [
+        4,
+        12
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 3,
+        "text": "module.exports = cmd => {"
+      },
+      {
+        "line": 4,
+        "text": "\treturn new Promise((resolve, reject) => {"
+      },
+      {
+        "line": 5,
+        "text": "\t\texec(cmd, (err, stdout, stderr) => {"
+      },
+      {
+        "line": 6,
+        "text": "\t\t\tif (err) {"
+      },
+      {
+        "line": 7,
+        "text": "\t\t\t\treject(err);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 4,
+        "text": "\treturn new Promise((resolve, reject) => {"
+      },
+      {
+        "line": 5,
+        "text": "\t\texec(cmd, (err, stdout, stderr) => {"
+      },
+      {
+        "line": 6,
+        "text": "\t\t\tif (err) {"
+      },
+      {
+        "line": 7,
+        "text": "\t\t\t\treject(err);"
+      },
+      {
+        "line": 8,
+        "text": "\t\t\t} else {"
+      },
+      {
+        "line": 9,
+        "text": "\t\t\t\tresolve({output: stdout, error: stderr});"
+      },
+      {
+        "line": 10,
+        "text": "\t\t\t}"
+      },
+      {
+        "line": 11,
+        "text": "\t\t});"
+      },
+      {
+        "line": 12,
+        "text": "\t});"
+      }
+    ]
+  },
+  {
+    "caseKey": "E025",
+    "package": "m-server",
+    "id": "CVE-2018-16485",
+    "canonicalId": "GHSA-899g-6q6w-7v94",
+    "family": "path-traversal",
+    "summary": "m-server Vulnerable to Directory Traversal",
+    "cwes": [
+      22
+    ],
+    "file": "lib/index.js",
+    "sink": "lib/index.js:14:28",
+    "functionKey": "HttpServer/function (req, res)",
+    "regions": {
+      "vulnerable": [
+        9,
+        48
+      ],
+      "fixed": [
+        9,
+        55
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 12,
+        "text": "            var targetType = fs.lstatSync(targetPath);"
+      },
+      {
+        "line": 13,
+        "text": "            if (targetType.isFile()) {"
+      },
+      {
+        "line": 14,
+        "text": "                res.end(fs.readFileSync(targetPath))"
+      },
+      {
+        "line": 15,
+        "text": "            } else if (targetType.isDirectory()) {"
+      },
+      {
+        "line": 16,
+        "text": "                fs.readdir(targetPath, function (error, list) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 9,
+        "text": "    var server = http.createServer(function (req, res) {"
+      },
+      {
+        "line": 10,
+        "text": "        var requestPath = path.join(rootPath, req.url);"
+      },
+      {
+        "line": 11,
+        "text": "        var targetPath;"
+      },
+      {
+        "line": 12,
+        "text": "        if(!utils.allowPath(requestPath, rootPath)){"
+      },
+      {
+        "line": 13,
+        "text": "            targetPath = rootPath;"
+      },
+      {
+        "line": 14,
+        "text": "            req.url = '/';"
+      },
+      {
+        "line": 15,
+        "text": "        }else {"
+      },
+      {
+        "line": 16,
+        "text": "            targetPath = requestPath;"
+      },
+      {
+        "line": 17,
+        "text": "        }"
+      },
+      {
+        "line": 18,
+        "text": "        if (fs.existsSync(targetPath)) {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E026",
+    "package": "think-config",
+    "id": "GHSA-6cj2-92m5-7mvp",
+    "canonicalId": "GHSA-6cj2-92m5-7mvp",
+    "family": "prototype-pollution",
+    "summary": "Improperly Controlled Modification of Object Prototype Attributes",
+    "cwes": [
+      1321
+    ],
+    "file": "index.js",
+    "sink": "index.js:50:22",
+    "functionKey": "set/(item, index) =>",
+    "regions": {
+      "vulnerable": [
+        48,
+        57
+      ],
+      "fixed": [
+        52,
+        61
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 48,
+        "text": "    name.forEach((item, index) => {"
+      },
+      {
+        "line": 49,
+        "text": "      if(index === length - 1){"
+      },
+      {
+        "line": 50,
+        "text": "        config[item] = value;"
+      },
+      {
+        "line": 51,
+        "text": "      }else{"
+      },
+      {
+        "line": 52,
+        "text": "        if(!helper.isObject(config[item])){"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 52,
+        "text": "    name.forEach((item, index) => {"
+      },
+      {
+        "line": 53,
+        "text": "      if (index === length - 1) {"
+      },
+      {
+        "line": 54,
+        "text": "        config[item] = value;"
+      },
+      {
+        "line": 55,
+        "text": "      } else {"
+      },
+      {
+        "line": 56,
+        "text": "        if (!helper.isObject(config[item])) {"
+      },
+      {
+        "line": 57,
+        "text": "          config[item] = {};"
+      },
+      {
+        "line": 58,
+        "text": "        }"
+      },
+      {
+        "line": 59,
+        "text": "        config = config[item];"
+      },
+      {
+        "line": 60,
+        "text": "      }"
+      },
+      {
+        "line": 61,
+        "text": "    });"
+      }
+    ]
+  },
+  {
+    "caseKey": "E027",
+    "package": "tough-cookie",
+    "id": "CVE-2017-15010",
+    "canonicalId": "GHSA-g7q5-pjjr-gqvp",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in tough-cookie",
+    "cwes": [
+      400
+    ],
+    "file": "lib/cookie.js",
+    "sink": "cookie.js:330:23",
+    "functionKey": "/parse",
+    "regions": {
+      "vulnerable": [
+        321,
+        472
+      ],
+      "fixed": [
+        325,
+        476
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 328,
+        "text": "  var firstSemi = str.indexOf(';'); // S5.2 step 1"
+      },
+      {
+        "line": 329,
+        "text": "  var pairRe = options.loose ? LOOSE_COOKIE_PAIR : COOKIE_PAIR;"
+      },
+      {
+        "line": 330,
+        "text": "  var result = pairRe.exec(firstSemi === -1 ? str : str.substr(0,firstSemi));"
+      },
+      {
+        "line": 331,
+        "text": ""
+      },
+      {
+        "line": 332,
+        "text": "  // Rx satisfies the \"the name string is empty\" and \"lacks a %x3D (\"=\")\""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 325,
+        "text": "function parse(str, options) {"
+      },
+      {
+        "line": 326,
+        "text": "  if (!options || typeof options !== 'object') {"
+      },
+      {
+        "line": 327,
+        "text": "    options = {};"
+      },
+      {
+        "line": 328,
+        "text": "  }"
+      },
+      {
+        "line": 329,
+        "text": "  str = str.trim();"
+      },
+      {
+        "line": 330,
+        "text": ""
+      },
+      {
+        "line": 331,
+        "text": "  // We use a regex to parse the \"name-value-pair\" part of S5.2"
+      },
+      {
+        "line": 332,
+        "text": "  var firstSemi = str.indexOf(';'); // S5.2 step 1"
+      },
+      {
+        "line": 333,
+        "text": "  var pairRe = options.loose ? LOOSE_COOKIE_PAIR : COOKIE_PAIR;"
+      },
+      {
+        "line": 334,
+        "text": "  var result = pairRe.exec(firstSemi === -1 ? str : str.substr(0,firstSemi));"
+      }
+    ]
+  },
+  {
+    "caseKey": "E028",
+    "package": "bestzip",
+    "id": "CVE-2020-7730",
+    "canonicalId": "GHSA-6xv6-jpvw-cx6q",
+    "family": "command-injection",
+    "summary": "Command injection in bestzip",
+    "cwes": [
+      78
+    ],
+    "file": "lib/bestzip.js",
+    "sink": "lib/bestzip.js:27:27",
+    "functionKey": "nativeZip/(resolve, reject) =>",
+    "regions": {
+      "vulnerable": [
+        20,
+        46
+      ],
+      "fixed": [
+        67,
+        95
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 25,
+        "text": "      options.destination"
+      },
+      {
+        "line": 26,
+        "text": "    } ${sources}`;"
+      },
+      {
+        "line": 27,
+        "text": "    const zipProcess = cp.exec(command, {"
+      },
+      {
+        "line": 28,
+        "text": "      stdio: \"inherit\","
+      },
+      {
+        "line": 29,
+        "text": "      cwd: options.cwd"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 67,
+        "text": "  new Promise((resolve, reject) => {"
+      },
+      {
+        "line": 68,
+        "text": "    const cwd = options.cwd || process.cwd();"
+      },
+      {
+        "line": 69,
+        "text": "    const command = \"zip\";"
+      },
+      {
+        "line": 70,
+        "text": "    expandSources(cwd, options.source, (err, sources) => {"
+      },
+      {
+        "line": 71,
+        "text": "      const args = [\"--quiet\", \"--recurse-paths\", options.destination].concat("
+      },
+      {
+        "line": 72,
+        "text": "        sources"
+      },
+      {
+        "line": 73,
+        "text": "      );"
+      },
+      {
+        "line": 74,
+        "text": "      const zipProcess = cp.spawn(command, args, {"
+      },
+      {
+        "line": 75,
+        "text": "        stdio: \"inherit\","
+      },
+      {
+        "line": 76,
+        "text": "        cwd"
+      }
+    ]
+  },
+  {
+    "caseKey": "E029",
+    "package": "bodymen",
+    "id": "CVE-2019-10792",
+    "canonicalId": "GHSA-8h84-8j4f-p97q",
+    "family": "prototype-pollution",
+    "summary": "Injection in bodymen",
+    "cwes": [
+      74
+    ],
+    "file": "dist/index.js",
+    "sink": "dist/index.js:44:26",
+    "functionKey": "/handler",
+    "regions": {
+      "vulnerable": [
+        42,
+        48
+      ],
+      "fixed": [
+        41,
+        50
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 42,
+        "text": "function handler(type, name, fn) {"
+      },
+      {
+        "line": 43,
+        "text": "  if (arguments.length > 2) {"
+      },
+      {
+        "line": 44,
+        "text": "    handlers[type][name] = fn;"
+      },
+      {
+        "line": 45,
+        "text": "  }"
+      },
+      {
+        "line": 46,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 41,
+        "text": "};function handler(type, name, fn) {"
+      },
+      {
+        "line": 42,
+        "text": "  if (type === 'constructor' || type === '__proto__' || name === 'constructor' || name === '__proto__') {"
+      },
+      {
+        "line": 43,
+        "text": "    return;"
+      },
+      {
+        "line": 44,
+        "text": "  }"
+      },
+      {
+        "line": 45,
+        "text": "  if (arguments.length > 2) {"
+      },
+      {
+        "line": 46,
+        "text": "    handlers[type][name] = fn;"
+      },
+      {
+        "line": 47,
+        "text": "  }"
+      },
+      {
+        "line": 48,
+        "text": ""
+      },
+      {
+        "line": 49,
+        "text": "  return handlers[type][name];"
+      },
+      {
+        "line": 50,
+        "text": "}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E030",
+    "package": "path-parse",
+    "id": "CVE-2021-23343",
+    "canonicalId": "GHSA-hj48-42vr-x3v9",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in path-parse",
+    "cwes": [
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:59:22",
+    "functionKey": "/posixSplitPath",
+    "regions": {
+      "vulnerable": [
+        58,
+        60
+      ],
+      "fixed": [
+        43,
+        45
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 57,
+        "text": ""
+      },
+      {
+        "line": 58,
+        "text": "function posixSplitPath(filename) {"
+      },
+      {
+        "line": 59,
+        "text": "  return splitPathRe.exec(filename).slice(1);"
+      },
+      {
+        "line": 60,
+        "text": "}"
+      },
+      {
+        "line": 61,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 43,
+        "text": "function posixSplitPath(filename) {"
+      },
+      {
+        "line": 44,
+        "text": "  return splitPathRe.exec(filename).slice(1);"
+      },
+      {
+        "line": 45,
+        "text": "}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E031",
+    "package": "gm",
+    "id": "CVE-2015-7982",
+    "canonicalId": "GHSA-pjh3-jv7w-9jpr",
+    "family": "command-injection",
+    "summary": "Command Injection in gm",
+    "cwes": [
+      77
+    ],
+    "file": "lib/compare.js",
+    "sink": "lib/compare.js:72:5",
+    "functionKey": "exports/compare",
+    "regions": {
+      "vulnerable": [
+        22,
+        98
+      ],
+      "fixed": [
+        21,
+        113
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 70,
+        "text": "    }"
+      },
+      {
+        "line": 71,
+        "text": ""
+      },
+      {
+        "line": 72,
+        "text": "    exec(execCmd, function (err, stdout, stderr) {"
+      },
+      {
+        "line": 73,
+        "text": "      // ImageMagick returns err code 2 if err, 0 if similar, 1 if dissimilar"
+      },
+      {
+        "line": 74,
+        "text": "      if (isImageMagick) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 21,
+        "text": "  function compare(orig, compareTo, options, cb) {"
+      },
+      {
+        "line": 22,
+        "text": ""
+      },
+      {
+        "line": 23,
+        "text": "    var isImageMagick = this._options && this._options.imageMagick;"
+      },
+      {
+        "line": 24,
+        "text": "    var appPath = this._options && this._options.appPath || '';"
+      },
+      {
+        "line": 25,
+        "text": "    var bin = isImageMagick"
+      },
+      {
+        "line": 26,
+        "text": "      ? appPath + 'compare' "
+      },
+      {
+        "line": 27,
+        "text": "      : appPath + 'gm'"
+      },
+      {
+        "line": 28,
+        "text": "    var args = ['-metric', 'mse', orig, compareTo]"
+      },
+      {
+        "line": 29,
+        "text": "    if (!isImageMagick) {"
+      },
+      {
+        "line": 30,
+        "text": "        args.unshift('compare');"
+      }
+    ]
+  },
+  {
+    "caseKey": "E032",
+    "package": "dset",
+    "id": "CVE-2020-28277",
+    "canonicalId": "GHSA-q4xc-7cw8-cgfj",
+    "family": "prototype-pollution",
+    "summary": "dset vulnerable to prototype pollution",
+    "cwes": [
+      1321
+    ],
+    "file": "dist/dset.js",
+    "sink": "dist/dset.js:6:18",
+    "functionKey": "/module.exports",
+    "regions": {
+      "vulnerable": [
+        1,
+        8
+      ],
+      "fixed": [
+        1,
+        9
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 4,
+        "text": "\tfor (; i < l; ++i) {"
+      },
+      {
+        "line": 5,
+        "text": "\t\tx = t[keys[i]];"
+      },
+      {
+        "line": 6,
+        "text": "\t\tt = t[keys[i]] = (i === l - 1 ? val : (x == null ? {} : x));"
+      },
+      {
+        "line": 7,
+        "text": "\t}"
+      },
+      {
+        "line": 8,
+        "text": "}"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 1,
+        "text": "module.exports = function (obj, keys, val) {"
+      },
+      {
+        "line": 2,
+        "text": "\tkeys.split && (keys=keys.split('.'));"
+      },
+      {
+        "line": 3,
+        "text": "\tvar i=0, l=keys.length, t=obj, x, k;"
+      },
+      {
+        "line": 4,
+        "text": "\tfor (; i < l;) {"
+      },
+      {
+        "line": 5,
+        "text": "\t\tk = keys[i++];"
+      },
+      {
+        "line": 6,
+        "text": "\t\tif (k === '__proto__' || k === 'constructor' || k === 'prototype') continue;"
+      },
+      {
+        "line": 7,
+        "text": "\t\tt = t[k] = (i === l ? val : ((x=t[k]) != null ? x : (keys[i]*0 !== 0 || !!~keys[i].indexOf('.')) ? {} : []));"
+      },
+      {
+        "line": 8,
+        "text": "\t}"
+      },
+      {
+        "line": 9,
+        "text": "}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E033",
+    "package": "npm-user-validate",
+    "id": "CVE-2020-7754",
+    "canonicalId": "GHSA-pw54-mh39-w3hc",
+    "family": "redos",
+    "summary": "Regular expression denial of service in npm-user-validate",
+    "cwes": [
+      400
+    ],
+    "file": "npm-user-validate.js",
+    "sink": "npm-user-validate.js:48:11",
+    "functionKey": "/email",
+    "regions": {
+      "vulnerable": [
+        47,
+        53
+      ],
+      "fixed": [
+        48,
+        57
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 46,
+        "text": ""
+      },
+      {
+        "line": 47,
+        "text": "function email (em) {"
+      },
+      {
+        "line": 48,
+        "text": "  if (!em.match(/^.+@.+\\..+$/)) {"
+      },
+      {
+        "line": 49,
+        "text": "    return new Error(requirements.email.valid)"
+      },
+      {
+        "line": 50,
+        "text": "  }"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 48,
+        "text": "function email (em) {"
+      },
+      {
+        "line": 49,
+        "text": "  if (em.length > 254) {"
+      },
+      {
+        "line": 50,
+        "text": "    return new Error(requirements.email.length)"
+      },
+      {
+        "line": 51,
+        "text": "  }"
+      },
+      {
+        "line": 52,
+        "text": "  if (!em.match(/^[^@]+@.+\\..+$/)) {"
+      },
+      {
+        "line": 53,
+        "text": "    return new Error(requirements.email.valid)"
+      },
+      {
+        "line": 54,
+        "text": "  }"
+      },
+      {
+        "line": 55,
+        "text": ""
+      },
+      {
+        "line": 56,
+        "text": "  return null"
+      },
+      {
+        "line": 57,
+        "text": "}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E034",
+    "package": "growl",
+    "id": "CVE-2017-16042",
+    "canonicalId": "GHSA-qh2h-chj9-jffq",
+    "family": "command-injection",
+    "summary": "Growl before 1.10.0 vulnerable to Command Injection",
+    "cwes": [
+      78,
+      94
+    ],
+    "file": "lib/growl.js",
+    "sink": "lib/growl.js:289:3",
+    "functionKey": "/growl",
+    "regions": {
+      "vulnerable": [
+        164,
+        290
+      ],
+      "fixed": [
+        165,
+        317
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 287,
+        "text": ""
+      },
+      {
+        "line": 288,
+        "text": "  // execute"
+      },
+      {
+        "line": 289,
+        "text": "  exec(args.join(' '), fn);"
+      },
+      {
+        "line": 290,
+        "text": "};"
+      },
+      {
+        "line": 291,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 165,
+        "text": "function growl(msg, options, fn) {"
+      },
+      {
+        "line": 166,
+        "text": "  var image"
+      },
+      {
+        "line": 167,
+        "text": "    , args"
+      },
+      {
+        "line": 168,
+        "text": "    , options = options || {}"
+      },
+      {
+        "line": 169,
+        "text": "    , fn = fn || function(){};"
+      },
+      {
+        "line": 170,
+        "text": ""
+      },
+      {
+        "line": 171,
+        "text": "  setup_cmd();"
+      },
+      {
+        "line": 172,
+        "text": ""
+      },
+      {
+        "line": 173,
+        "text": "  if (options.exec) {"
+      },
+      {
+        "line": 174,
+        "text": "    cmd = {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E035",
+    "package": "hoek",
+    "id": "CVE-2018-3728",
+    "canonicalId": "GHSA-jp4x-w63m-7wgm",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in hoek",
+    "cwes": [
+      1321
+    ],
+    "file": "lib/index.js",
+    "sink": "lib/index.js:137:29",
+    "functionKey": "/exports.merge",
+    "regions": {
+      "vulnerable": [
+        90,
+        146
+      ],
+      "fixed": [
+        92,
+        152
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 135,
+        "text": "                value !== undefined) {                              // Explicit to preserve empty strings"
+      },
+      {
+        "line": 136,
+        "text": ""
+      },
+      {
+        "line": 137,
+        "text": "                target[key] = value;"
+      },
+      {
+        "line": 138,
+        "text": "            }"
+      },
+      {
+        "line": 139,
+        "text": "            else if (isNullOverride !== false) {                    // Defaults to true"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 92,
+        "text": "exports.merge = function (target, source, isNullOverride /* = true */, isMergeArrays /* = true */) {"
+      },
+      {
+        "line": 93,
+        "text": "    /*eslint-enable */"
+      },
+      {
+        "line": 94,
+        "text": ""
+      },
+      {
+        "line": 95,
+        "text": "    exports.assert(target && typeof target === 'object', 'Invalid target value: must be an object');"
+      },
+      {
+        "line": 96,
+        "text": "    exports.assert(source === null || source === undefined || typeof source === 'object', 'Invalid source value: must be null, undefined, or an object');"
+      },
+      {
+        "line": 97,
+        "text": ""
+      },
+      {
+        "line": 98,
+        "text": "    if (!source) {"
+      },
+      {
+        "line": 99,
+        "text": "        return target;"
+      },
+      {
+        "line": 100,
+        "text": "    }"
+      },
+      {
+        "line": 101,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "caseKey": "E036",
+    "package": "nth-check",
+    "id": "CVE-2021-3803",
+    "canonicalId": "GHSA-rp65-9cf3-cjxr",
+    "family": "redos",
+    "summary": "Inefficient Regular Expression Complexity in nth-check",
+    "cwes": [
+      1333
+    ],
+    "file": "lib/parse.js",
+    "sink": "parse.js:22:26",
+    "functionKey": "/parse",
+    "regions": {
+      "vulnerable": [
+        14,
+        38
+      ],
+      "fixed": [
+        16,
+        75
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 20,
+        "text": "        return [2, 1];"
+      },
+      {
+        "line": 21,
+        "text": "    }"
+      },
+      {
+        "line": 22,
+        "text": "    var parsed = formula.match(RE_NTH_ELEMENT);"
+      },
+      {
+        "line": 23,
+        "text": "    if (!parsed) {"
+      },
+      {
+        "line": 24,
+        "text": "        throw new Error(\"n-th rule couldn't be parsed ('\" + formula + \"')\");"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 16,
+        "text": "function parse(formula) {"
+      },
+      {
+        "line": 17,
+        "text": "    formula = formula.trim().toLowerCase();"
+      },
+      {
+        "line": 18,
+        "text": "    if (formula === \"even\") {"
+      },
+      {
+        "line": 19,
+        "text": "        return [2, 0];"
+      },
+      {
+        "line": 20,
+        "text": "    }"
+      },
+      {
+        "line": 21,
+        "text": "    else if (formula === \"odd\") {"
+      },
+      {
+        "line": 22,
+        "text": "        return [2, 1];"
+      },
+      {
+        "line": 23,
+        "text": "    }"
+      },
+      {
+        "line": 24,
+        "text": "    // Parse [ ['-'|'+']? INTEGER? {N} [ S* ['-'|'+'] S* INTEGER ]?"
+      },
+      {
+        "line": 25,
+        "text": "    var idx = 0;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E037",
+    "package": "clamscan",
+    "id": "CVE-2020-7613",
+    "canonicalId": "GHSA-5v25-xr56-phph",
+    "family": "command-injection",
+    "summary": "Clamscan vulnerable to command injection",
+    "cwes": [
+      74,
+      78
+    ],
+    "file": "index.js",
+    "sink": "index.js:495:36",
+    "functionKey": "/_is_clamav_binary",
+    "regions": {
+      "vulnerable": [
+        480,
+        505
+      ],
+      "fixed": [
+        485,
+        510
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 493,
+        "text": "            await fs_access(path, fs.constants.R_OK);"
+      },
+      {
+        "line": 494,
+        "text": ""
+      },
+      {
+        "line": 495,
+        "text": "            const {stdout} = await cp_exec(version_cmds[scanner]);"
+      },
+      {
+        "line": 496,
+        "text": "            if (stdout.toString().match(/ClamAV/) === null) {"
+      },
+      {
+        "line": 497,
+        "text": "                if (this.settings.debug_mode) console.log(`${this.debug_label}: Could not verify the ${scanner} binary.`);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 485,
+        "text": "    async _is_clamav_binary(scanner) {"
+      },
+      {
+        "line": 486,
+        "text": "        const path = this.settings[scanner].path || null;"
+      },
+      {
+        "line": 487,
+        "text": "        if (!path) {"
+      },
+      {
+        "line": 488,
+        "text": "            if (this.settings.debug_mode) console.log(`${this.debug_label}: Could not determine path for clamav binary.`);"
+      },
+      {
+        "line": 489,
+        "text": "            return false;"
+      },
+      {
+        "line": 490,
+        "text": "        }"
+      },
+      {
+        "line": 491,
+        "text": ""
+      },
+      {
+        "line": 492,
+        "text": "        const version_cmds = {"
+      },
+      {
+        "line": 493,
+        "text": "            clamdscan: `${path} --version`,"
+      },
+      {
+        "line": 494,
+        "text": "            clamscan: `${path} --version`,"
+      }
+    ]
+  },
+  {
+    "caseKey": "E038",
+    "package": "yargs-parser",
+    "id": "CVE-2020-7608",
+    "canonicalId": "GHSA-p9pc-299p-vxgp",
+    "family": "prototype-pollution",
+    "summary": "yargs-parser Vulnerable to Prototype Pollution",
+    "cwes": [
+      1321,
+      915
+    ],
+    "file": "index.js",
+    "sink": "index.js:587:14",
+    "functionKey": "parse/setKey",
+    "regions": {
+      "vulnerable": [
+        556,
+        589
+      ],
+      "fixed": [
+        694,
+        760
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 585,
+        "text": "      o[key] = [ o[key], value ]"
+      },
+      {
+        "line": 586,
+        "text": "    } else {"
+      },
+      {
+        "line": 587,
+        "text": "      o[key] = value"
+      },
+      {
+        "line": 588,
+        "text": "    }"
+      },
+      {
+        "line": 589,
+        "text": "  }"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 694,
+        "text": "  function setKey (obj, keys, value) {"
+      },
+      {
+        "line": 695,
+        "text": "    let o = obj"
+      },
+      {
+        "line": 696,
+        "text": ""
+      },
+      {
+        "line": 697,
+        "text": "    if (!configuration['dot-notation']) keys = [keys.join('.')]"
+      },
+      {
+        "line": 698,
+        "text": ""
+      },
+      {
+        "line": 699,
+        "text": "    keys.slice(0, -1).forEach(function (key, index) {"
+      },
+      {
+        "line": 700,
+        "text": "      // TODO(bcoe): in the next major version of yargs, switch to"
+      },
+      {
+        "line": 701,
+        "text": "      // Object.create(null) for dot notation:"
+      },
+      {
+        "line": 702,
+        "text": "      key = sanitizeKey(key)"
+      },
+      {
+        "line": 703,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "caseKey": "E039",
+    "package": "moment",
+    "id": "CVE-2017-18214",
+    "canonicalId": "GHSA-446m-mv8f-q348",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in moment",
+    "cwes": [
+      400
+    ],
+    "file": "moment.js",
+    "sink": "moment.js:2364:31",
+    "functionKey": "function ()/configFromStringAndFormat",
+    "regions": {
+      "vulnerable": [
+        2341,
+        2410
+      ],
+      "fixed": [
+        2384,
+        2453
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 2362,
+        "text": "    for (i = 0; i < tokens.length; i++) {"
+      },
+      {
+        "line": 2363,
+        "text": "        token = tokens[i];"
+      },
+      {
+        "line": 2364,
+        "text": "        parsedInput = (string.match(getParseRegexForToken(token, config)) || [])[0];"
+      },
+      {
+        "line": 2365,
+        "text": "        // console.log('token', token, 'parsedInput', parsedInput,"
+      },
+      {
+        "line": 2366,
+        "text": "        //         'regex', getParseRegexForToken(token, config));"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 2384,
+        "text": "function configFromStringAndFormat(config) {"
+      },
+      {
+        "line": 2385,
+        "text": "    // TODO: Move this to another part of the creation flow to prevent circular deps"
+      },
+      {
+        "line": 2386,
+        "text": "    if (config._f === hooks.ISO_8601) {"
+      },
+      {
+        "line": 2387,
+        "text": "        configFromISO(config);"
+      },
+      {
+        "line": 2388,
+        "text": "        return;"
+      },
+      {
+        "line": 2389,
+        "text": "    }"
+      },
+      {
+        "line": 2390,
+        "text": "    if (config._f === hooks.RFC_2822) {"
+      },
+      {
+        "line": 2391,
+        "text": "        configFromRFC2822(config);"
+      },
+      {
+        "line": 2392,
+        "text": "        return;"
+      },
+      {
+        "line": 2393,
+        "text": "    }"
+      }
+    ]
+  },
+  {
+    "caseKey": "E040",
+    "package": "@thi.ng/egf",
+    "id": "CVE-2021-21412",
+    "canonicalId": "GHSA-rj44-gpjc-29r7",
+    "family": "command-injection",
+    "summary": "[thi.ng/egf] Potential arbitrary code execution of `#gpg`-tagged property values",
+    "cwes": [
+      78
+    ],
+    "file": "lib/index.js",
+    "sink": "lib/index.js:157:29",
+    "functionKey": "/(_, body, ctx) =>",
+    "regions": {
+      "vulnerable": [
+        156,
+        158
+      ],
+      "fixed": [
+        156,
+        160
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 155,
+        "text": "    gpg: IS_NODE"
+      },
+      {
+        "line": 156,
+        "text": "        ? (_, body, ctx) => (ctx.opts.decrypt"
+      },
+      {
+        "line": 157,
+        "text": "            ? child_process.execSync(`echo \"${body}\" | gpg --decrypt`).toString()"
+      },
+      {
+        "line": 158,
+        "text": "            : body).trim()"
+      },
+      {
+        "line": 159,
+        "text": "        : NODE_ONLY,"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 156,
+        "text": "        ? (_, body, ctx) => (ctx.opts.decrypt"
+      },
+      {
+        "line": 157,
+        "text": "            ? child_process.execFileSync(\"gpg\", [\"--decrypt\"], {"
+      },
+      {
+        "line": 158,
+        "text": "                input: body,"
+      },
+      {
+        "line": 159,
+        "text": "            }).toString()"
+      },
+      {
+        "line": 160,
+        "text": "            : body).trim()"
+      }
+    ]
+  },
+  {
+    "caseKey": "E041",
+    "package": "deep-override",
+    "id": "CVE-2021-25941",
+    "canonicalId": "GHSA-v659-54cx-g4qr",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in deep-override",
+    "cwes": [
+      1321
+    ],
+    "file": "src/index.js",
+    "sink": "src/index.js:53:23",
+    "functionKey": "obj =>/key =>",
+    "regions": {
+      "vulnerable": [
+        48,
+        66
+      ],
+      "fixed": [
+        48,
+        68
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 51,
+        "text": "        if (val === target) {"
+      },
+      {
+        "line": 52,
+        "text": "        } else if (typeof val !== 'object' || val === null) {"
+      },
+      {
+        "line": 53,
+        "text": "          target[key] = val;"
+      },
+      {
+        "line": 54,
+        "text": "        } else if (isSpecificValue(val)) {"
+      },
+      {
+        "line": 55,
+        "text": "          target[key] = cloneSpecificValue(val);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 48,
+        "text": "      Object.keys(obj).forEach(key => {"
+      },
+      {
+        "line": 49,
+        "text": "        if (key == '__proto__' || key == 'constructor' || key == 'prototype')"
+      },
+      {
+        "line": 50,
+        "text": "          return"
+      },
+      {
+        "line": 51,
+        "text": "        src = target[key];"
+      },
+      {
+        "line": 52,
+        "text": "        val = obj[key];"
+      },
+      {
+        "line": 53,
+        "text": "        if (val === target) {"
+      },
+      {
+        "line": 54,
+        "text": "        } else if (typeof val !== 'object' || val === null) {"
+      },
+      {
+        "line": 55,
+        "text": "          target[key] = val;"
+      },
+      {
+        "line": 56,
+        "text": "        } else if (isSpecificValue(val)) {"
+      },
+      {
+        "line": 57,
+        "text": "          target[key] = cloneSpecificValue(val);"
+      }
+    ]
+  },
+  {
+    "caseKey": "E042",
+    "package": "browserslist",
+    "id": "CVE-2021-23364",
+    "canonicalId": "GHSA-w8qv-6jwh-64r5",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in browserslist",
+    "cwes": [
+      1333,
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:333:29",
+    "functionKey": "resolve/function (result, query, index)",
+    "regions": {
+      "vulnerable": [
+        318,
+        373
+      ],
+      "fixed": [
+        318,
+        373
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 331,
+        "text": "    for (var i = 0; i < QUERIES.length; i++) {"
+      },
+      {
+        "line": 332,
+        "text": "      var type = QUERIES[i]"
+      },
+      {
+        "line": 333,
+        "text": "      var match = selection.match(type.regexp)"
+      },
+      {
+        "line": 334,
+        "text": "      if (match) {"
+      },
+      {
+        "line": 335,
+        "text": "        var args = [context].concat(match.slice(1))"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 318,
+        "text": "  return queries.reduce(function (result, query, index) {"
+      },
+      {
+        "line": 319,
+        "text": "    var selection = query.queryString"
+      },
+      {
+        "line": 320,
+        "text": ""
+      },
+      {
+        "line": 321,
+        "text": "    var isExclude = selection.indexOf('not ') === 0"
+      },
+      {
+        "line": 322,
+        "text": "    if (isExclude) {"
+      },
+      {
+        "line": 323,
+        "text": "      if (index === 0) {"
+      },
+      {
+        "line": 324,
+        "text": "        throw new BrowserslistError("
+      },
+      {
+        "line": 325,
+        "text": "          'Write any browsers query (for instance, `defaults`) ' +"
+      },
+      {
+        "line": 326,
+        "text": "          'before `' + selection + '`')"
+      },
+      {
+        "line": 327,
+        "text": "      }"
+      }
+    ]
+  },
+  {
+    "caseKey": "E043",
+    "package": "dns-sync",
+    "id": "CVE-2014-9682",
+    "canonicalId": "GHSA-q5pq-pgrv-fh89",
+    "family": "command-injection",
+    "summary": "dns-sync command injection vulnerability",
+    "cwes": [
+      77
+    ],
+    "file": "lib/dns-sync.js",
+    "sink": "lib/dns-sync.js:21:26",
+    "functionKey": "/resolve",
+    "regions": {
+      "vulnerable": [
+        14,
+        30
+      ],
+      "fixed": [
+        23,
+        42
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 19,
+        "text": "            cmd = util.format('\"%s\" \"%s\" %s', nodeBinary, scriptPath, hostname);"
+      },
+      {
+        "line": 20,
+        "text": ""
+      },
+      {
+        "line": 21,
+        "text": "        response = shell.exec(cmd, {silent: true});"
+      },
+      {
+        "line": 22,
+        "text": "        if (response && response.code === 0) {"
+      },
+      {
+        "line": 23,
+        "text": "            output = response.output;"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 23,
+        "text": "    resolve: function resolve(hostname, type) {"
+      },
+      {
+        "line": 24,
+        "text": "        var output,"
+      },
+      {
+        "line": 25,
+        "text": "            nodeBinary = process.execPath;"
+      },
+      {
+        "line": 26,
+        "text": ""
+      },
+      {
+        "line": 27,
+        "text": "        if (!isValidHostName(hostname)) {"
+      },
+      {
+        "line": 28,
+        "text": "            console.error('Invalid hostname:', hostname);"
+      },
+      {
+        "line": 29,
+        "text": "            return null;"
+      },
+      {
+        "line": 30,
+        "text": "        }"
+      },
+      {
+        "line": 31,
+        "text": ""
+      },
+      {
+        "line": 32,
+        "text": "        var scriptPath = path.join(__dirname, \"../scripts/dns-lookup-script\"),"
+      }
+    ]
+  },
+  {
+    "caseKey": "E044",
+    "package": "vega-util",
+    "id": "CVE-2019-10806",
+    "canonicalId": "GHSA-6hwh-rqwf-cxxr",
+    "family": "prototype-pollution",
+    "summary": "Improperly Controlled Modification of Dynamically-Determined Object Attributes in vega-util",
+    "cwes": [
+      1321,
+      20,
+      915
+    ],
+    "file": "build/vega-util.js",
+    "sink": "build/vega-util.js:203:16",
+    "functionKey": "function (exports)/writeConfig",
+    "regions": {
+      "vulnerable": [
+        195,
+        209
+      ],
+      "fixed": [
+        197,
+        213
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 201,
+        "text": "          writeConfig(o, k, value[k]);"
+      },
+      {
+        "line": 202,
+        "text": "        } else {"
+      },
+      {
+        "line": 203,
+        "text": "          o[k] = value[k];"
+      },
+      {
+        "line": 204,
+        "text": "        }"
+      },
+      {
+        "line": 205,
+        "text": "      }"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 197,
+        "text": "  function writeConfig(output, key, value, recurse) {"
+      },
+      {
+        "line": 198,
+        "text": "    if (!isLegalKey(key)) return;"
+      },
+      {
+        "line": 199,
+        "text": ""
+      },
+      {
+        "line": 200,
+        "text": "    var k, o;"
+      },
+      {
+        "line": 201,
+        "text": "    if (isObject(value) && !isArray(value)) {"
+      },
+      {
+        "line": 202,
+        "text": "      o = isObject(output[key]) ? output[key] : (output[key] = {});"
+      },
+      {
+        "line": 203,
+        "text": "      for (k in value) {"
+      },
+      {
+        "line": 204,
+        "text": "        if (recurse && (recurse === true || recurse[k])) {"
+      },
+      {
+        "line": 205,
+        "text": "          writeConfig(o, k, value[k]);"
+      },
+      {
+        "line": 206,
+        "text": "        } else if (isLegalKey(k)) {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E045",
+    "package": "printf",
+    "id": "CVE-2021-23354",
+    "canonicalId": "GHSA-xfhp-gmh8-r8v2",
+    "family": "redos",
+    "summary": "printf vulnerable to Regular Expression Denial of Service (ReDoS)",
+    "cwes": [
+      400
+    ],
+    "file": "lib/printf.js",
+    "sink": "printf.js:14:21",
+    "functionKey": "/tokenize",
+    "regions": {
+      "vulnerable": [
+        4,
+        36
+      ],
+      "fixed": [
+        4,
+        36
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 12,
+        "text": "  var tokens = [];"
+      },
+      {
+        "line": 13,
+        "text": "  var match, content, lastIndex = 0;"
+      },
+      {
+        "line": 14,
+        "text": "  while((match = re.exec(str))){"
+      },
+      {
+        "line": 15,
+        "text": "    content = str.slice(lastIndex, re.lastIndex - match[0].length);"
+      },
+      {
+        "line": 16,
+        "text": "    if(content.length){"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 4,
+        "text": "var tokenize = function(/*String*/ str, /*RegExp*/ re, /*Function?*/ parseDelim, /*Object?*/ instance){"
+      },
+      {
+        "line": 5,
+        "text": "  // summary:"
+      },
+      {
+        "line": 6,
+        "text": "  //    Split a string by a regular expression with the ability to capture the delimeters"
+      },
+      {
+        "line": 7,
+        "text": "  // parseDelim:"
+      },
+      {
+        "line": 8,
+        "text": "  //    Each group (excluding the 0 group) is passed as a parameter. If the function returns"
+      },
+      {
+        "line": 9,
+        "text": "  //    a value, it's added to the list of tokens."
+      },
+      {
+        "line": 10,
+        "text": "  // instance:"
+      },
+      {
+        "line": 11,
+        "text": "  //    Used as the \"this' instance when calling parseDelim"
+      },
+      {
+        "line": 12,
+        "text": "  var tokens = [];"
+      },
+      {
+        "line": 13,
+        "text": "  var match, content, lastIndex = 0;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E046",
+    "package": "get-npm-package-version",
+    "id": "CVE-2020-7795",
+    "canonicalId": "GHSA-4h66-vghf-xg5x",
+    "family": "command-injection",
+    "summary": "get-npm-package-version Command Injection vulnerability",
+    "cwes": [
+      77
+    ],
+    "file": "index.js",
+    "sink": "index.js:16:48",
+    "functionKey": "/module.exports",
+    "regions": {
+      "vulnerable": [
+        1,
+        28
+      ],
+      "fixed": [
+        1,
+        31
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 14,
+        "text": "            version = require('child_process').execSync(`npm view ${packageName} version --registry ${registry}`, config);"
+      },
+      {
+        "line": 15,
+        "text": "        } else {"
+      },
+      {
+        "line": 16,
+        "text": "            version = require('child_process').execSync(`npm view ${packageName} version`, config);"
+      },
+      {
+        "line": 17,
+        "text": "        }"
+      },
+      {
+        "line": 18,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 1,
+        "text": "module.exports = function (packageName, { registry = '', timeout = null } = {}) {"
+      },
+      {
+        "line": 2,
+        "text": "    try {"
+      },
+      {
+        "line": 3,
+        "text": "        if (/[`$&{}[;|]/g.test(packageName) || /[`$&{}[;|]/g.test(registry)) {"
+      },
+      {
+        "line": 4,
+        "text": "            return null"
+      },
+      {
+        "line": 5,
+        "text": "        }"
+      },
+      {
+        "line": 6,
+        "text": "        let version;"
+      },
+      {
+        "line": 7,
+        "text": ""
+      },
+      {
+        "line": 8,
+        "text": "        const config = {"
+      },
+      {
+        "line": 9,
+        "text": "            stdio: ['pipe', 'pipe', 'ignore']"
+      },
+      {
+        "line": 10,
+        "text": "        };"
+      }
+    ]
+  },
+  {
+    "caseKey": "E047",
+    "package": "mathjs",
+    "id": "CVE-2020-7743",
+    "canonicalId": "GHSA-x2fc-mxcx-w4mf",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in mathjs",
+    "cwes": [
+      915
+    ],
+    "file": "lib/utils/object.js",
+    "sink": "lib/utils/object.js:131:17",
+    "functionKey": "/deepExtend",
+    "regions": {
+      "vulnerable": [
+        110,
+        137
+      ],
+      "fixed": [
+        110,
+        139
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 129,
+        "text": "        throw new TypeError('Arrays are not supported by deepExtend');"
+      },
+      {
+        "line": 130,
+        "text": "      } else {"
+      },
+      {
+        "line": 131,
+        "text": "        a[prop] = b[prop];"
+      },
+      {
+        "line": 132,
+        "text": "      }"
+      },
+      {
+        "line": 133,
+        "text": "    }"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 110,
+        "text": "function deepExtend(a, b) {"
+      },
+      {
+        "line": 111,
+        "text": "  // TODO: add support for Arrays to deepExtend"
+      },
+      {
+        "line": 112,
+        "text": "  if (Array.isArray(b)) {"
+      },
+      {
+        "line": 113,
+        "text": "    throw new TypeError('Arrays are not supported by deepExtend');"
+      },
+      {
+        "line": 114,
+        "text": "  }"
+      },
+      {
+        "line": 115,
+        "text": ""
+      },
+      {
+        "line": 116,
+        "text": "  for (var prop in b) {"
+      },
+      {
+        "line": 117,
+        "text": "    // We check against prop not being in Object.prototype or Function.prototype"
+      },
+      {
+        "line": 118,
+        "text": "    // to prevent polluting for example Object.__proto__."
+      },
+      {
+        "line": 119,
+        "text": "    if (hasOwnProperty(b, prop) && !(prop in Object.prototype) && !(prop in Function.prototype)) {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E048",
+    "package": "chrono-node",
+    "id": "CVE-2021-23371",
+    "canonicalId": "GHSA-hpmr-g4pq-jhgp",
+    "family": "redos",
+    "summary": "Denial of service in chrono-node",
+    "cwes": [
+      400
+    ],
+    "file": "dist/chrono.js",
+    "sink": "chrono.js:42:29",
+    "functionKey": "/executeParser",
+    "regions": {
+      "vulnerable": [
+        37,
+        69
+      ],
+      "fixed": [
+        37,
+        69
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 40,
+        "text": "        const originalText = context.text;"
+      },
+      {
+        "line": 41,
+        "text": "        let remainingText = context.text;"
+      },
+      {
+        "line": 42,
+        "text": "        let match = pattern.exec(remainingText);"
+      },
+      {
+        "line": 43,
+        "text": "        while (match) {"
+      },
+      {
+        "line": 44,
+        "text": "            const index = match.index + originalText.length - remainingText.length;"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 37,
+        "text": "    static executeParser(context, parser) {"
+      },
+      {
+        "line": 38,
+        "text": "        const results = [];"
+      },
+      {
+        "line": 39,
+        "text": "        const pattern = parser.pattern(context);"
+      },
+      {
+        "line": 40,
+        "text": "        const originalText = context.text;"
+      },
+      {
+        "line": 41,
+        "text": "        let remainingText = context.text;"
+      },
+      {
+        "line": 42,
+        "text": "        let match = pattern.exec(remainingText);"
+      },
+      {
+        "line": 43,
+        "text": "        while (match) {"
+      },
+      {
+        "line": 44,
+        "text": "            const index = match.index + originalText.length - remainingText.length;"
+      },
+      {
+        "line": 45,
+        "text": "            match.index = index;"
+      },
+      {
+        "line": 46,
+        "text": "            const result = parser.extract(context, match);"
+      }
+    ]
+  },
+  {
+    "caseKey": "E049",
+    "package": "libnmap",
+    "id": "CVE-2018-16461",
+    "canonicalId": "GHSA-7g2w-6r25-2j7p",
+    "family": "command-injection",
+    "summary": "Command Injection in libnmap",
+    "cwes": [
+      77
+    ],
+    "file": "lib/classes/tools.js",
+    "sink": "lib/classes/tools.js:114:25",
+    "functionKey": "blocks/block",
+    "regions": {
+      "vulnerable": [
+        106,
+        131
+      ],
+      "fixed": [
+        110,
+        143
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 112,
+        "text": "        const report = [];"
+      },
+      {
+        "line": 113,
+        "text": ""
+      },
+      {
+        "line": 114,
+        "text": "        const execute = proc(cmd, (err, stdout, stderr) => {"
+      },
+      {
+        "line": 115,
+        "text": "          if (err)"
+      },
+      {
+        "line": 116,
+        "text": "            return reporting.reports(opts, err, callback);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 110,
+        "text": "      funcs[range] = function block(callback) {"
+      },
+      {
+        "line": 111,
+        "text": "        const report = [];"
+      },
+      {
+        "line": 112,
+        "text": ""
+      },
+      {
+        "line": 113,
+        "text": ""
+      },
+      {
+        "line": 114,
+        "text": "        // Capture the flags, & ranges as a command string"
+      },
+      {
+        "line": 115,
+        "text": "        cmd = scope.command(opts, range);"
+      },
+      {
+        "line": 116,
+        "text": ""
+      },
+      {
+        "line": 117,
+        "text": "        // Split up cmd for .spawn()"
+      },
+      {
+        "line": 118,
+        "text": "        const obj = cmd.split(\" \");"
+      },
+      {
+        "line": 119,
+        "text": "        cmd = obj[0];"
+      }
+    ]
+  },
+  {
+    "caseKey": "E050",
+    "package": "undefsafe",
+    "id": "CVE-2019-10795",
+    "canonicalId": "GHSA-332q-7ff2-57h2",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in undefsafe",
+    "cwes": [
+      74
+    ],
+    "file": "lib/undefsafe.js",
+    "sink": "lib/undefsafe.js:106:17",
+    "functionKey": "/undefsafe",
+    "regions": {
+      "vulnerable": [
+        3,
+        109
+      ],
+      "fixed": [
+        3,
+        121
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 104,
+        "text": "  } else if (!star && value) {"
+      },
+      {
+        "line": 105,
+        "text": "    key = path.split('.').pop();"
+      },
+      {
+        "line": 106,
+        "text": "    parent[key] = value;"
+      },
+      {
+        "line": 107,
+        "text": "  }"
+      },
+      {
+        "line": 108,
+        "text": "  return obj;"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 3,
+        "text": "function undefsafe(obj, path, value, __res) {"
+      },
+      {
+        "line": 4,
+        "text": "  // I'm not super keen on this private function, but it's because"
+      },
+      {
+        "line": 5,
+        "text": "  // it'll also be use in the browser and I wont *one* function exposed"
+      },
+      {
+        "line": 6,
+        "text": "  function split(path) {"
+      },
+      {
+        "line": 7,
+        "text": "    var res = [];"
+      },
+      {
+        "line": 8,
+        "text": "    var level = 0;"
+      },
+      {
+        "line": 9,
+        "text": "    var key = '';"
+      },
+      {
+        "line": 10,
+        "text": ""
+      },
+      {
+        "line": 11,
+        "text": "    for (var i = 0; i < path.length; i++) {"
+      },
+      {
+        "line": 12,
+        "text": "      var c = path.substr(i, 1);"
+      }
+    ]
+  },
+  {
+    "caseKey": "E051",
+    "package": "color-string",
+    "id": "CVE-2021-29060",
+    "canonicalId": "GHSA-257v-vj4p-3w2h",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service (ReDOS)",
+    "cwes": [
+      770
+    ],
+    "file": "index.js",
+    "sink": "index.js:154:21",
+    "functionKey": "/cs.get.hwb",
+    "regions": {
+      "vulnerable": [
+        148,
+        166
+      ],
+      "fixed": [
+        148,
+        166
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 152,
+        "text": ""
+      },
+      {
+        "line": 153,
+        "text": "\tvar hwb = /^hwb\\(\\s*([+-]?\\d*[\\.]?\\d+)(?:deg)?\\s*,\\s*([+-]?[\\d\\.]+)%\\s*,\\s*([+-]?[\\d\\.]+)%\\s*(?:,\\s*([+-]?[\\d\\.]+)\\s*)?\\)$/;"
+      },
+      {
+        "line": 154,
+        "text": "\tvar match = string.match(hwb);"
+      },
+      {
+        "line": 155,
+        "text": ""
+      },
+      {
+        "line": 156,
+        "text": "\tif (match) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 148,
+        "text": "cs.get.hwb = function (string) {"
+      },
+      {
+        "line": 149,
+        "text": "\tif (!string) {"
+      },
+      {
+        "line": 150,
+        "text": "\t\treturn null;"
+      },
+      {
+        "line": 151,
+        "text": "\t}"
+      },
+      {
+        "line": 152,
+        "text": ""
+      },
+      {
+        "line": 153,
+        "text": "\tvar hwb = /^hwb\\(\\s*([+-]?\\d{0,3}(?:\\.\\d+)?)(?:deg)?\\s*,\\s*([+-]?[\\d\\.]+)%\\s*,\\s*([+-]?[\\d\\.]+)%\\s*(?:,\\s*([+-]?[\\d\\.]+)\\s*)?\\)$/;"
+      },
+      {
+        "line": 154,
+        "text": "\tvar match = string.match(hwb);"
+      },
+      {
+        "line": 155,
+        "text": ""
+      },
+      {
+        "line": 156,
+        "text": "\tif (match) {"
+      },
+      {
+        "line": 157,
+        "text": "\t\tvar alpha = parseFloat(match[4]);"
+      }
+    ]
+  },
+  {
+    "caseKey": "E052",
+    "package": "codecov",
+    "id": "CVE-2020-15123",
+    "canonicalId": "GHSA-xp63-6vf5-xf3v",
+    "family": "command-injection",
+    "summary": "Command injection in codecov (npm package)",
+    "cwes": [
+      78
+    ],
+    "file": "lib/codecov.js",
+    "sink": "lib/codecov.js:419:7",
+    "functionKey": "/upload",
+    "regions": {
+      "vulnerable": [
+        239,
+        557
+      ],
+      "fixed": [
+        241,
+        574
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 417,
+        "text": "      debug.push(gcov)"
+      },
+      {
+        "line": 418,
+        "text": "      console.log('    $ ' + gcov)"
+      },
+      {
+        "line": 419,
+        "text": "      execSync(gcov)"
+      },
+      {
+        "line": 420,
+        "text": "    } catch (e) {"
+      },
+      {
+        "line": 421,
+        "text": "      console.log('    Failed to run gcov command.')"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 241,
+        "text": "var upload = function(args, on_success, on_failure) {"
+      },
+      {
+        "line": 242,
+        "text": "  // Build query"
+      },
+      {
+        "line": 243,
+        "text": "  var codecov_endpoint ="
+      },
+      {
+        "line": 244,
+        "text": "    args.options.url ||"
+      },
+      {
+        "line": 245,
+        "text": "    process.env.codecov_url ||"
+      },
+      {
+        "line": 246,
+        "text": "    process.env.CODECOV_URL ||"
+      },
+      {
+        "line": 247,
+        "text": "    'https://codecov.io'"
+      },
+      {
+        "line": 248,
+        "text": "  var query = {}"
+      },
+      {
+        "line": 249,
+        "text": "  var debug = []"
+      },
+      {
+        "line": 250,
+        "text": "  var yamlFile ="
+      }
+    ]
+  },
+  {
+    "caseKey": "E053",
+    "package": "bmoor",
+    "id": "CVE-2020-7736",
+    "canonicalId": "GHSA-4m8h-h59m-m34j",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in bmoor",
+    "cwes": [
+      1321
+    ],
+    "file": "src/core.js",
+    "sink": "src/core.js:194:18",
+    "functionKey": "/set",
+    "regions": {
+      "vulnerable": [
+        174,
+        197
+      ],
+      "fixed": [
+        173,
+        205
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 192,
+        "text": "\t}"
+      },
+      {
+        "line": 193,
+        "text": ""
+      },
+      {
+        "line": 194,
+        "text": "\tcurSpace[ val ] = value;"
+      },
+      {
+        "line": 195,
+        "text": ""
+      },
+      {
+        "line": 196,
+        "text": "\treturn curSpace;"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 173,
+        "text": "function set(root, space, value) {"
+      },
+      {
+        "line": 174,
+        "text": "\tvar i,"
+      },
+      {
+        "line": 175,
+        "text": "\t\tc,"
+      },
+      {
+        "line": 176,
+        "text": "\t\tval,"
+      },
+      {
+        "line": 177,
+        "text": "\t\tnextSpace,"
+      },
+      {
+        "line": 178,
+        "text": "\t\tcurSpace = root;"
+      },
+      {
+        "line": 179,
+        "text": ""
+      },
+      {
+        "line": 180,
+        "text": "\tspace = parse(space);"
+      },
+      {
+        "line": 181,
+        "text": ""
+      },
+      {
+        "line": 182,
+        "text": "\tval = space.pop();"
+      }
+    ]
+  },
+  {
+    "caseKey": "E054",
+    "package": "ssri",
+    "id": "CVE-2021-27290",
+    "canonicalId": "GHSA-vx3p-948g-6vhq",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service (ReDoS)",
+    "cwes": [
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:123:31",
+    "functionKey": "/constructor",
+    "regions": {
+      "vulnerable": [
+        110,
+        137
+      ],
+      "fixed": [
+        111,
+        138
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 121,
+        "text": "    // 3.1. Integrity metadata (called \"Hash\" by ssri)"
+      },
+      {
+        "line": 122,
+        "text": "    // https://w3c.github.io/webappsec-subresource-integrity/#integrity-metadata-description"
+      },
+      {
+        "line": 123,
+        "text": "    const match = this.source.match("
+      },
+      {
+        "line": 124,
+        "text": "      strict"
+      },
+      {
+        "line": 125,
+        "text": "        ? STRICT_SRI_REGEX"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 111,
+        "text": "  constructor (hash, opts) {"
+      },
+      {
+        "line": 112,
+        "text": "    opts = ssriOpts(opts)"
+      },
+      {
+        "line": 113,
+        "text": "    const strict = !!opts.strict"
+      },
+      {
+        "line": 114,
+        "text": "    this.source = hash.trim()"
+      },
+      {
+        "line": 115,
+        "text": ""
+      },
+      {
+        "line": 116,
+        "text": "    // set default values so that we make V8 happy to"
+      },
+      {
+        "line": 117,
+        "text": "    // always see a familiar object template."
+      },
+      {
+        "line": 118,
+        "text": "    this.digest = ''"
+      },
+      {
+        "line": 119,
+        "text": "    this.algorithm = ''"
+      },
+      {
+        "line": 120,
+        "text": "    this.options = []"
+      }
+    ]
+  },
+  {
+    "caseKey": "E055",
+    "package": "pdfinfojs",
+    "id": "CVE-2018-3746",
+    "canonicalId": "GHSA-3pxp-6963-46r9",
+    "family": "command-injection",
+    "summary": "Command Injection in pdfinfojs",
+    "cwes": [
+      77,
+      78
+    ],
+    "file": "lib/pdfinfo.js",
+    "sink": "lib/pdfinfo.js:47:23",
+    "functionKey": "pdfinfo/pdfinfo.prototype.getInfo",
+    "regions": {
+      "vulnerable": [
+        45,
+        67
+      ],
+      "fixed": [
+        34,
+        50
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 45,
+        "text": "  pdfinfo.prototype.getInfo = function(cb) {"
+      },
+      {
+        "line": 46,
+        "text": "    var self = this;"
+      },
+      {
+        "line": 47,
+        "text": "    var child = shell.exec('pdfinfo ' + self.options.additional.join(' '), function(code, data) {"
+      },
+      {
+        "line": 48,
+        "text": "      if (code === 0) {"
+      },
+      {
+        "line": 49,
+        "text": "        data = utils.parse(data);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 34,
+        "text": "  pdfinfo.prototype.getInfo = function(cb) {"
+      },
+      {
+        "line": 35,
+        "text": "    let self = this;"
+      },
+      {
+        "line": 36,
+        "text": "    let child = execFile('pdfinfo', self.options.additional, (error, stdout, stderr) => {"
+      },
+      {
+        "line": 37,
+        "text": "      if (!error) {"
+      },
+      {
+        "line": 38,
+        "text": "        let data = utils.parse(stdout);"
+      },
+      {
+        "line": 39,
+        "text": "        if (cb && typeof cb === \"function\") {"
+      },
+      {
+        "line": 40,
+        "text": "          cb(null, data, self.options.additional);"
+      },
+      {
+        "line": 41,
+        "text": "        }"
+      },
+      {
+        "line": 42,
+        "text": "      }"
+      },
+      {
+        "line": 43,
+        "text": "      else {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E056",
+    "package": "just-safe-set",
+    "id": "CVE-2021-25952",
+    "canonicalId": "GHSA-v26w-gcxh-v4r7",
+    "family": "prototype-pollution",
+    "summary": "Prototype polluation in just-safe-set",
+    "cwes": [
+      1321,
+      915
+    ],
+    "file": "index.js",
+    "sink": "index.js:36:17",
+    "functionKey": "/set",
+    "regions": {
+      "vulnerable": [
+        21,
+        38
+      ],
+      "fixed": [
+        26,
+        51
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 34,
+        "text": "    obj = obj[thisProp];"
+      },
+      {
+        "line": 35,
+        "text": "  }"
+      },
+      {
+        "line": 36,
+        "text": "  obj[lastProp] = value;"
+      },
+      {
+        "line": 37,
+        "text": "  return true;"
+      },
+      {
+        "line": 38,
+        "text": "}"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 26,
+        "text": "function set(obj, props, value) {"
+      },
+      {
+        "line": 27,
+        "text": "  if (typeof props == 'string') {"
+      },
+      {
+        "line": 28,
+        "text": "    props = props.split('.');"
+      },
+      {
+        "line": 29,
+        "text": "  }"
+      },
+      {
+        "line": 30,
+        "text": "  if (typeof props == 'symbol') {"
+      },
+      {
+        "line": 31,
+        "text": "    props = [props];"
+      },
+      {
+        "line": 32,
+        "text": "  }"
+      },
+      {
+        "line": 33,
+        "text": "  var lastProp = props.pop();"
+      },
+      {
+        "line": 34,
+        "text": "  if (!lastProp) {"
+      },
+      {
+        "line": 35,
+        "text": "    return false;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E057",
+    "package": "forwarded",
+    "id": "CVE-2017-16118",
+    "canonicalId": "GHSA-mpcf-4gmh-23w8",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in forwarded",
+    "cwes": [
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:27:6",
+    "functionKey": "/forwarded",
+    "regions": {
+      "vulnerable": [
+        20,
+        35
+      ],
+      "fixed": [
+        24,
+        36
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 25,
+        "text": "  // simple header parsing"
+      },
+      {
+        "line": 26,
+        "text": "  var proxyAddrs = (req.headers['x-forwarded-for'] || '')"
+      },
+      {
+        "line": 27,
+        "text": "    .split(/ *, */)"
+      },
+      {
+        "line": 28,
+        "text": "    .filter(Boolean)"
+      },
+      {
+        "line": 29,
+        "text": "    .reverse()"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 24,
+        "text": "function forwarded (req) {"
+      },
+      {
+        "line": 25,
+        "text": "  if (!req) {"
+      },
+      {
+        "line": 26,
+        "text": "    throw new TypeError('argument req is required')"
+      },
+      {
+        "line": 27,
+        "text": "  }"
+      },
+      {
+        "line": 28,
+        "text": ""
+      },
+      {
+        "line": 29,
+        "text": "  // simple header parsing"
+      },
+      {
+        "line": 30,
+        "text": "  var proxyAddrs = parse(req.headers['x-forwarded-for'] || '')"
+      },
+      {
+        "line": 31,
+        "text": "  var socketAddr = req.connection.remoteAddress"
+      },
+      {
+        "line": 32,
+        "text": "  var addrs = [socketAddr].concat(proxyAddrs)"
+      },
+      {
+        "line": 33,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "caseKey": "E058",
+    "package": "whereis",
+    "id": "CVE-2018-3772",
+    "canonicalId": "GHSA-wjr4-2jgw-hmv8",
+    "family": "command-injection",
+    "summary": "Command Injection in whereis",
+    "cwes": [
+      77
+    ],
+    "file": "index.js",
+    "sink": "index.js:4:6",
+    "functionKey": "/whereis",
+    "regions": {
+      "vulnerable": [
+        3,
+        31
+      ],
+      "fixed": [
+        3,
+        31
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 2,
+        "text": ""
+      },
+      {
+        "line": 3,
+        "text": "module.exports = function whereis(name, cb) {"
+      },
+      {
+        "line": 4,
+        "text": "  cp.exec('which ' + name, function(error, stdout, stderr) {"
+      },
+      {
+        "line": 5,
+        "text": "    stdout = stdout.split('\\n')[0];"
+      },
+      {
+        "line": 6,
+        "text": "    if (error || stderr || stdout === '' || stdout.charAt(0) !== '/') {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 3,
+        "text": "module.exports = function whereis(name, cb) {"
+      },
+      {
+        "line": 4,
+        "text": "  cp.execFile('which', [name], function(error, stdout, stderr) {"
+      },
+      {
+        "line": 5,
+        "text": "    stdout = stdout.split('\\n')[0];"
+      },
+      {
+        "line": 6,
+        "text": "    if (error || stderr || stdout === '' || stdout.charAt(0) !== '/') {"
+      },
+      {
+        "line": 7,
+        "text": "      stdout = stdout.split('\\n')[0];"
+      },
+      {
+        "line": 8,
+        "text": "      cp.execFile('whereis', [name], function(error, stdout, stderr) {"
+      },
+      {
+        "line": 9,
+        "text": "        if (error || stderr || stdout === '' || stdout.indexOf( '/' ) === -1) {"
+      },
+      {
+        "line": 10,
+        "text": "          cp.execFile('where', [name], function (error, stdout, stderr) { //windows"
+      },
+      {
+        "line": 11,
+        "text": "            if (error || stderr || stdout === '' || stdout.indexOf('\\\\') === -1) {"
+      },
+      {
+        "line": 12,
+        "text": "              cp.exec('for %i in (' + name + '.exe) do @echo. %~$PATH:i', function (error, stdout, stderr) { //windows xp"
+      }
+    ]
+  },
+  {
+    "caseKey": "E059",
+    "package": "getobject",
+    "id": "CVE-2020-28282",
+    "canonicalId": "GHSA-957j-59c2-j692",
+    "family": "prototype-pollution",
+    "summary": "Prototype pollution in getobject",
+    "cwes": [
+      1321
+    ],
+    "file": "lib/getobject.js",
+    "sink": "lib/getobject.js:48:23",
+    "functionKey": "/getobject.set",
+    "regions": {
+      "vulnerable": [
+        42,
+        50
+      ],
+      "fixed": [
+        42,
+        54
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 46,
+        "text": "  obj = getobject.get(obj, parts, true);"
+      },
+      {
+        "line": 47,
+        "text": "  if (obj && typeof obj === 'object') {"
+      },
+      {
+        "line": 48,
+        "text": "    return (obj[prop] = value);"
+      },
+      {
+        "line": 49,
+        "text": "  }"
+      },
+      {
+        "line": 50,
+        "text": "};"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 42,
+        "text": "getobject.set = function(obj, parts, value) {"
+      },
+      {
+        "line": 43,
+        "text": "  parts = getParts(parts);"
+      },
+      {
+        "line": 44,
+        "text": "  if (parts.includes('__proto__')) {"
+      },
+      {
+        "line": 45,
+        "text": "    // do not allow setting of __proto__. See CVE-2020-28282."
+      },
+      {
+        "line": 46,
+        "text": "    return;"
+      },
+      {
+        "line": 47,
+        "text": "  }"
+      },
+      {
+        "line": 48,
+        "text": ""
+      },
+      {
+        "line": 49,
+        "text": "  var prop = parts.pop();"
+      },
+      {
+        "line": 50,
+        "text": "  obj = getobject.get(obj, parts, true);"
+      },
+      {
+        "line": 51,
+        "text": "  if (obj && typeof obj === 'object') {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E060",
+    "package": "slug",
+    "id": "CVE-2017-16117",
+    "canonicalId": "GHSA-jxqq-cqm6-pfq9",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in slug",
+    "cwes": [
+      400
+    ],
+    "file": "slug.js",
+    "sink": "slug.js:64:21",
+    "functionKey": "function (root)/slug",
+    "regions": {
+      "vulnerable": [
+        12,
+        70
+      ],
+      "fixed": [
+        12,
+        70
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 62,
+        "text": "        result += char;"
+      },
+      {
+        "line": 63,
+        "text": "    }"
+      },
+      {
+        "line": 64,
+        "text": "    result = result.replace(/^\\s+|\\s+$/g, ''); // trim leading/trailing spaces"
+      },
+      {
+        "line": 65,
+        "text": "    result = result.replace(/[-\\s]+/g, opts.replacement); // convert spaces"
+      },
+      {
+        "line": 66,
+        "text": "    result = result.replace(opts.replacement+\"$\",''); // remove trailing separator"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 12,
+        "text": "function slug(string, opts) {"
+      },
+      {
+        "line": 13,
+        "text": "    string = string.toString();"
+      },
+      {
+        "line": 14,
+        "text": "    if ('string' === typeof opts)"
+      },
+      {
+        "line": 15,
+        "text": "        opts = {replacement:opts};"
+      },
+      {
+        "line": 16,
+        "text": "    opts = opts || {};"
+      },
+      {
+        "line": 17,
+        "text": "    opts.mode = opts.mode || slug.defaults.mode;"
+      },
+      {
+        "line": 18,
+        "text": "    var defaults = slug.defaults.modes[opts.mode];"
+      },
+      {
+        "line": 19,
+        "text": "    var keys = ['replacement','multicharmap','charmap','remove','lower'];"
+      },
+      {
+        "line": 20,
+        "text": "    for (var key, i = 0, l = keys.length; i < l; i++) { key = keys[i];"
+      },
+      {
+        "line": 21,
+        "text": "        opts[key] = (key in opts) ? opts[key] : defaults[key];"
+      }
+    ]
+  },
+  {
+    "caseKey": "E061",
+    "package": "kill-by-port",
+    "id": "CVE-2021-23363",
+    "canonicalId": "GHSA-mm4f-47ch-f7hx",
+    "family": "command-injection",
+    "summary": "Arbitrary code execution in kill-by-port",
+    "cwes": [
+      77
+    ],
+    "file": "index.js",
+    "sink": "index.js:8:17",
+    "functionKey": "/exports.killByPort",
+    "regions": {
+      "vulnerable": [
+        5,
+        16
+      ],
+      "fixed": [
+        5,
+        16
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 6,
+        "text": "  var processId = null"
+      },
+      {
+        "line": 7,
+        "text": "  try {"
+      },
+      {
+        "line": 8,
+        "text": "    processId = exec(`lsof -t -i:${port}`)"
+      },
+      {
+        "line": 9,
+        "text": "  } catch (e) {"
+      },
+      {
+        "line": 10,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 5,
+        "text": "exports.killByPort = function (port) {"
+      },
+      {
+        "line": 6,
+        "text": "  var processId = null"
+      },
+      {
+        "line": 7,
+        "text": "  try {"
+      },
+      {
+        "line": 8,
+        "text": "    processId = exec(`lsof -t -i:${parseInt(port, 10)}`)"
+      },
+      {
+        "line": 9,
+        "text": "  } catch (e) {"
+      },
+      {
+        "line": 10,
+        "text": ""
+      },
+      {
+        "line": 11,
+        "text": "  }"
+      },
+      {
+        "line": 12,
+        "text": ""
+      },
+      {
+        "line": 13,
+        "text": "  if (processId !== null) { // if exists kill"
+      },
+      {
+        "line": 14,
+        "text": "    exec(`kill ${processId}`)"
+      }
+    ]
+  },
+  {
+    "caseKey": "E062",
+    "package": "mixin-deep",
+    "id": "CVE-2018-3719",
+    "canonicalId": "GHSA-3mpr-hq3p-49h9",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in mixin-deep",
+    "cwes": [
+      20,
+      471
+    ],
+    "file": "index.js",
+    "sink": "index.js:30:15",
+    "functionKey": "/copy",
+    "regions": {
+      "vulnerable": [
+        25,
+        32
+      ],
+      "fixed": [
+        25,
+        36
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 28,
+        "text": "    mixinDeep(obj, val);"
+      },
+      {
+        "line": 29,
+        "text": "  } else {"
+      },
+      {
+        "line": 30,
+        "text": "    this[key] = val;"
+      },
+      {
+        "line": 31,
+        "text": "  }"
+      },
+      {
+        "line": 32,
+        "text": "}"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 25,
+        "text": "function copy(val, key) {"
+      },
+      {
+        "line": 26,
+        "text": "  if (key === '__proto__') {"
+      },
+      {
+        "line": 27,
+        "text": "    return;"
+      },
+      {
+        "line": 28,
+        "text": "  }"
+      },
+      {
+        "line": 29,
+        "text": ""
+      },
+      {
+        "line": 30,
+        "text": "  var obj = this[key];"
+      },
+      {
+        "line": 31,
+        "text": "  if (isObject(val) && isObject(obj)) {"
+      },
+      {
+        "line": 32,
+        "text": "    mixinDeep(obj, val);"
+      },
+      {
+        "line": 33,
+        "text": "  } else {"
+      },
+      {
+        "line": 34,
+        "text": "    this[key] = val;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E063",
+    "package": "brace-expansion",
+    "id": "CVE-2017-18077",
+    "canonicalId": "GHSA-832h-xg76-4gv6",
+    "family": "redos",
+    "summary": "ReDoS in brace-expansion",
+    "cwes": [
+      1333
+    ],
+    "file": "index.js",
+    "sink": "index.js:109:35",
+    "functionKey": "/expand",
+    "regions": {
+      "vulnerable": [
+        100,
+        200
+      ],
+      "fixed": [
+        100,
+        200
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 107,
+        "text": "  var isAlphaSequence = /^[a-zA-Z]\\.\\.[a-zA-Z](?:\\.\\.-?\\d+)?$/.test(m.body);"
+      },
+      {
+        "line": 108,
+        "text": "  var isSequence = isNumericSequence || isAlphaSequence;"
+      },
+      {
+        "line": 109,
+        "text": "  var isOptions = /^(.*,)+(.+)?$/.test(m.body);"
+      },
+      {
+        "line": 110,
+        "text": "  if (!isSequence && !isOptions) {"
+      },
+      {
+        "line": 111,
+        "text": "    // {a},b}"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 100,
+        "text": "function expand(str, isTop) {"
+      },
+      {
+        "line": 101,
+        "text": "  var expansions = [];"
+      },
+      {
+        "line": 102,
+        "text": ""
+      },
+      {
+        "line": 103,
+        "text": "  var m = balanced('{', '}', str);"
+      },
+      {
+        "line": 104,
+        "text": "  if (!m || /\\$$/.test(m.pre)) return [str];"
+      },
+      {
+        "line": 105,
+        "text": ""
+      },
+      {
+        "line": 106,
+        "text": "  var isNumericSequence = /^-?\\d+\\.\\.-?\\d+(?:\\.\\.-?\\d+)?$/.test(m.body);"
+      },
+      {
+        "line": 107,
+        "text": "  var isAlphaSequence = /^[a-zA-Z]\\.\\.[a-zA-Z](?:\\.\\.-?\\d+)?$/.test(m.body);"
+      },
+      {
+        "line": 108,
+        "text": "  var isSequence = isNumericSequence || isAlphaSequence;"
+      },
+      {
+        "line": 109,
+        "text": "  var isOptions = m.body.indexOf(',') >= 0;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E064",
+    "package": "macaddress",
+    "id": "CVE-2018-13797",
+    "canonicalId": "GHSA-pp57-mqmh-44h7",
+    "family": "command-injection",
+    "summary": "Command Injection in macaddress",
+    "cwes": [
+      78
+    ],
+    "file": "lib/unix.js",
+    "sink": "lib/unix.js:4:5",
+    "functionKey": "/module.exports",
+    "regions": {
+      "vulnerable": [
+        3,
+        16
+      ],
+      "fixed": [
+        3,
+        16
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 2,
+        "text": ""
+      },
+      {
+        "line": 3,
+        "text": "module.exports = function (iface, callback) {"
+      },
+      {
+        "line": 4,
+        "text": "    exec(\"ifconfig \" + iface, function (err, out) {"
+      },
+      {
+        "line": 5,
+        "text": "        if (err) {"
+      },
+      {
+        "line": 6,
+        "text": "            callback(err, null);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 3,
+        "text": "module.exports = function (iface, callback) {"
+      },
+      {
+        "line": 4,
+        "text": "    execFile(\"ifconfig\", [iface], function (err, out) {"
+      },
+      {
+        "line": 5,
+        "text": "        if (err) {"
+      },
+      {
+        "line": 6,
+        "text": "            callback(err, null);"
+      },
+      {
+        "line": 7,
+        "text": "            return;"
+      },
+      {
+        "line": 8,
+        "text": "        }"
+      },
+      {
+        "line": 9,
+        "text": "        var match = /[a-f0-9]{2}(:[a-f0-9]{2}){5}/.exec(out.toLowerCase());"
+      },
+      {
+        "line": 10,
+        "text": "        if (!match) {"
+      },
+      {
+        "line": 11,
+        "text": "            callback(\"did not find a mac address\", null);"
+      },
+      {
+        "line": 12,
+        "text": "            return;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E065",
+    "package": "confinit",
+    "id": "CVE-2020-7638",
+    "canonicalId": "GHSA-jgpq-g82g-6c39",
+    "family": "prototype-pollution",
+    "summary": "confinit vulnerable to prototype pollution",
+    "cwes": [
+      1321,
+      915
+    ],
+    "file": "index.ts",
+    "sink": "index.ts:112:15",
+    "functionKey": "/setDeepProperty",
+    "regions": {
+      "vulnerable": [
+        98,
+        114
+      ],
+      "fixed": [
+        110,
+        132
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 110,
+        "text": ""
+      },
+      {
+        "line": 111,
+        "text": ""
+      },
+      {
+        "line": 112,
+        "text": "\tobj[a[n - 1]] = value;"
+      },
+      {
+        "line": 113,
+        "text": "\treturn;"
+      },
+      {
+        "line": 114,
+        "text": "}"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 110,
+        "text": "export function setDeepProperty(obj: {[key: string]: any}, propertyPath: string, value: any): void {"
+      },
+      {
+        "line": 111,
+        "text": "\tif (!obj) {"
+      },
+      {
+        "line": 112,
+        "text": "\t\tthrow new Error(\"Invalid object\");"
+      },
+      {
+        "line": 113,
+        "text": "\t}"
+      },
+      {
+        "line": 114,
+        "text": "\tif (!propertyPath) {"
+      },
+      {
+        "line": 115,
+        "text": "\t\tthrow new Error(\"Invalid property path\");"
+      },
+      {
+        "line": 116,
+        "text": "\t}"
+      },
+      {
+        "line": 117,
+        "text": ""
+      },
+      {
+        "line": 118,
+        "text": "\tconst pathParts = splitPath(propertyPath);"
+      },
+      {
+        "line": 119,
+        "text": "\tconst pathPartsLen = pathParts.length;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E066",
+    "package": "ansi-html",
+    "id": "CVE-2021-23424",
+    "canonicalId": "GHSA-whgm-jr23-g3j9",
+    "family": "redos",
+    "summary": "Uncontrolled Resource Consumption in ansi-html",
+    "cwes": [
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:62:18",
+    "functionKey": "/ansiHTML",
+    "regions": {
+      "vulnerable": [
+        53,
+        89
+      ],
+      "fixed": [
+        53,
+        89
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 60,
+        "text": "  var ansiCodes = []"
+      },
+      {
+        "line": 61,
+        "text": "  // Replace with markup."
+      },
+      {
+        "line": 62,
+        "text": "  var ret = text.replace(/\\033\\[(\\d+)*m/g, function (match, seq) {"
+      },
+      {
+        "line": 63,
+        "text": "    var ot = _openTags[seq]"
+      },
+      {
+        "line": 64,
+        "text": "    if (ot) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 53,
+        "text": "function ansiHTML (text) {"
+      },
+      {
+        "line": 54,
+        "text": "  // Returns the text if the string has no ANSI escape code."
+      },
+      {
+        "line": 55,
+        "text": "  if (!_regANSI.test(text)) {"
+      },
+      {
+        "line": 56,
+        "text": "    return text"
+      },
+      {
+        "line": 57,
+        "text": "  }"
+      },
+      {
+        "line": 58,
+        "text": ""
+      },
+      {
+        "line": 59,
+        "text": "  // Cache opened sequence."
+      },
+      {
+        "line": 60,
+        "text": "  var ansiCodes = []"
+      },
+      {
+        "line": 61,
+        "text": "  // Replace with markup."
+      },
+      {
+        "line": 62,
+        "text": "  var ret = text.replace(/\\033\\[(\\d+)m/g, function (match, seq) {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E067",
+    "package": "connection-tester",
+    "id": "CVE-2020-7781",
+    "canonicalId": "GHSA-w5mp-8p8w-mhh8",
+    "family": "command-injection",
+    "summary": "Command injection in connection-tester",
+    "cwes": [
+      78
+    ],
+    "file": "index.js",
+    "sink": "index.js:15:28",
+    "functionKey": "/testSync",
+    "regions": {
+      "vulnerable": [
+        10,
+        32
+      ],
+      "fixed": [
+        17,
+        39
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 13,
+        "text": "    const cmd = util.format('\"%s\" \"%s\" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);"
+      },
+      {
+        "line": 14,
+        "text": ""
+      },
+      {
+        "line": 15,
+        "text": "    const shellOut = shell.execSync(cmd).toString();"
+      },
+      {
+        "line": 16,
+        "text": ""
+      },
+      {
+        "line": 17,
+        "text": "    const output = {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 17,
+        "text": "function testSync(host, port, connectTimeout) {"
+      },
+      {
+        "line": 18,
+        "text": "    const nodeBinary = process.execPath;"
+      },
+      {
+        "line": 19,
+        "text": "    const scriptPath = path.join(__dirname, \"./scripts/connection-tester\");"
+      },
+      {
+        "line": 20,
+        "text": "    const cmd = util.format('\"%s\" \"%s\" %s %s %s', nodeBinary, scriptPath, host, port, connectTimeout);"
+      },
+      {
+        "line": 21,
+        "text": ""
+      },
+      {
+        "line": 22,
+        "text": "    const shellOut = shell.execSync(cmd).toString();"
+      },
+      {
+        "line": 23,
+        "text": ""
+      },
+      {
+        "line": 24,
+        "text": "    const output = {"
+      },
+      {
+        "line": 25,
+        "text": "        success: false,"
+      },
+      {
+        "line": 26,
+        "text": "        error: null"
+      }
+    ]
+  },
+  {
+    "caseKey": "E068",
+    "package": "deephas",
+    "id": "CVE-2020-28271",
+    "canonicalId": "GHSA-4fr2-j4g9-mppf",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in deephas",
+    "cwes": [
+      1321,
+      915
+    ],
+    "file": "deepHas.js",
+    "sink": "deepHas.js:65:20",
+    "functionKey": "/add",
+    "regions": {
+      "vulnerable": [
+        49,
+        70
+      ],
+      "fixed": [
+        43,
+        68
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 63,
+        "text": "        var last = items.slice(items.length - 1);"
+      },
+      {
+        "line": 64,
+        "text": "        var test = initial.reduce(indexTrue, obj);"
+      },
+      {
+        "line": 65,
+        "text": "        test[last] = val;"
+      },
+      {
+        "line": 66,
+        "text": "    } catch(ex) {"
+      },
+      {
+        "line": 67,
+        "text": "        console.error(ex);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 43,
+        "text": "function add(obj, str, val) {"
+      },
+      {
+        "line": 44,
+        "text": "    \"use strict\";"
+      },
+      {
+        "line": 45,
+        "text": "    try {"
+      },
+      {
+        "line": 46,
+        "text": "        if (typeof str !== \"string\") {"
+      },
+      {
+        "line": 47,
+        "text": "            return;"
+      },
+      {
+        "line": 48,
+        "text": "        }"
+      },
+      {
+        "line": 49,
+        "text": "        if (str.indexOf('__proto__') != -1) {"
+      },
+      {
+        "line": 50,
+        "text": "            throw \"cannot modify prototype property\";"
+      },
+      {
+        "line": 51,
+        "text": "        }"
+      },
+      {
+        "line": 52,
+        "text": "        if (typeof obj !== \"object\") {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E069",
+    "package": "content",
+    "id": "GHSA-x6wp-rfwh-hcx7",
+    "canonicalId": "GHSA-x6wp-rfwh-hcx7",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in content",
+    "cwes": [
+      400
+    ],
+    "file": "lib/index.js",
+    "sink": "index.js:84:34",
+    "functionKey": "/exports.disposition",
+    "regions": {
+      "vulnerable": [
+        67,
+        114
+      ],
+      "fixed": [
+        80,
+        121
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 82,
+        "text": ""
+      },
+      {
+        "line": 83,
+        "text": "    const result = {};"
+      },
+      {
+        "line": 84,
+        "text": "    const leftovers = parameters.replace(internals.contentDispositionParamRegex, ($0, $1, $2, $3, $4, $5) => {"
+      },
+      {
+        "line": 85,
+        "text": ""
+      },
+      {
+        "line": 86,
+        "text": "        if ($2) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 80,
+        "text": "exports.disposition = function (header) {"
+      },
+      {
+        "line": 81,
+        "text": ""
+      },
+      {
+        "line": 82,
+        "text": "    if (!header) {"
+      },
+      {
+        "line": 83,
+        "text": "        throw Boom.badRequest('Missing content-disposition header');"
+      },
+      {
+        "line": 84,
+        "text": "    }"
+      },
+      {
+        "line": 85,
+        "text": ""
+      },
+      {
+        "line": 86,
+        "text": "    const match = header.match(internals.contentDispositionRegex);"
+      },
+      {
+        "line": 87,
+        "text": "    if (!match) {"
+      },
+      {
+        "line": 88,
+        "text": "        throw Boom.badRequest('Invalid content-disposition header format');"
+      },
+      {
+        "line": 89,
+        "text": "    }"
+      }
+    ]
+  },
+  {
+    "caseKey": "E070",
+    "package": "mithril",
+    "id": "GHSA-c3px-v9c7-m734",
+    "canonicalId": "GHSA-c3px-v9c7-m734",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in mithril",
+    "cwes": [
+      1321
+    ],
+    "file": "mithril.js",
+    "sink": "mithril.js:982:19",
+    "functionKey": "function()/parseQueryString",
+    "regions": {
+      "vulnerable": [
+        959,
+        988
+      ],
+      "fixed": [
+        1063,
+        1100
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 980,
+        "text": "\t\t\t}"
+      },
+      {
+        "line": 981,
+        "text": "\t\t\tif (cursor[level] == null) {"
+      },
+      {
+        "line": 982,
+        "text": "\t\t\t\tcursor[level] = isValue ? value : isNumber ? [] : {}"
+      },
+      {
+        "line": 983,
+        "text": "\t\t\t}"
+      },
+      {
+        "line": 984,
+        "text": "\t\t\tcursor = cursor[level]"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 1063,
+        "text": "var parseQueryString = function(string) {"
+      },
+      {
+        "line": 1064,
+        "text": "\tif (string === \"\" || string == null) return {}"
+      },
+      {
+        "line": 1065,
+        "text": "\tif (string.charAt(0) === \"?\") string = string.slice(1)"
+      },
+      {
+        "line": 1066,
+        "text": "\tvar entries = string.split(\"&\"), counters = {}, data0 = {}"
+      },
+      {
+        "line": 1067,
+        "text": "\tfor (var i = 0; i < entries.length; i++) {"
+      },
+      {
+        "line": 1068,
+        "text": "\t\tvar entry = entries[i].split(\"=\")"
+      },
+      {
+        "line": 1069,
+        "text": "\t\tvar key5 = decodeURIComponent(entry[0])"
+      },
+      {
+        "line": 1070,
+        "text": "\t\tvar value = entry.length === 2 ? decodeURIComponent(entry[1]) : \"\""
+      },
+      {
+        "line": 1071,
+        "text": "\t\tif (value === \"true\") value = true"
+      },
+      {
+        "line": 1072,
+        "text": "\t\telse if (value === \"false\") value = false"
+      }
+    ]
+  },
+  {
+    "caseKey": "E071",
+    "package": "papaparse",
+    "id": "GHSA-qvjc-g5vr-mfgr",
+    "canonicalId": "GHSA-qvjc-g5vr-mfgr",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in papaparse",
+    "cwes": [
+      185
+    ],
+    "file": "papaparse.js",
+    "sink": "papaparse.js:1142:14",
+    "functionKey": "ParserHandle/testFloat",
+    "regions": {
+      "vulnerable": [
+        1141,
+        1149
+      ],
+      "fixed": [
+        1141,
+        1149
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 1140,
+        "text": ""
+      },
+      {
+        "line": 1141,
+        "text": "\t\tfunction testFloat(s) {"
+      },
+      {
+        "line": 1142,
+        "text": "\t\t\tif (FLOAT.test(s)) {"
+      },
+      {
+        "line": 1143,
+        "text": "\t\t\t\tvar floatValue = parseFloat(s);"
+      },
+      {
+        "line": 1144,
+        "text": "\t\t\t\tif (floatValue > MIN_FLOAT && floatValue < MAX_FLOAT) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 1141,
+        "text": "\t\tfunction testFloat(s) {"
+      },
+      {
+        "line": 1142,
+        "text": "\t\t\tif (FLOAT.test(s)) {"
+      },
+      {
+        "line": 1143,
+        "text": "\t\t\t\tvar floatValue = parseFloat(s);"
+      },
+      {
+        "line": 1144,
+        "text": "\t\t\t\tif (floatValue > MIN_FLOAT && floatValue < MAX_FLOAT) {"
+      },
+      {
+        "line": 1145,
+        "text": "\t\t\t\t\treturn true;"
+      },
+      {
+        "line": 1146,
+        "text": "\t\t\t\t}"
+      },
+      {
+        "line": 1147,
+        "text": "\t\t\t}"
+      },
+      {
+        "line": 1148,
+        "text": "\t\t\treturn false;"
+      },
+      {
+        "line": 1149,
+        "text": "\t\t}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E072",
+    "package": "immer",
+    "id": "CVE-2021-23436",
+    "canonicalId": "GHSA-33f9-j839-rf8h",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in immer",
+    "cwes": [
+      1321,
+      843
+    ],
+    "file": "src/plugins/patches.ts",
+    "sink": "src/plugins/patches.ts:245:16",
+    "functionKey": "applyPatches_/patch =>",
+    "regions": {
+      "vulnerable": [
+        209,
+        261
+      ],
+      "fixed": [
+        204,
+        265
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 243,
+        "text": "\t\t\t\t\t\t\treturn base.add(value)"
+      },
+      {
+        "line": 244,
+        "text": "\t\t\t\t\t\tdefault:"
+      },
+      {
+        "line": 245,
+        "text": "\t\t\t\t\t\t\treturn (base[key] = value)"
+      },
+      {
+        "line": 246,
+        "text": "\t\t\t\t\t}"
+      },
+      {
+        "line": 247,
+        "text": "\t\t\t\tcase REMOVE:"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 204,
+        "text": "\t\tpatches.forEach(patch => {"
+      },
+      {
+        "line": 205,
+        "text": "\t\t\tconst {path, op} = patch"
+      },
+      {
+        "line": 206,
+        "text": ""
+      },
+      {
+        "line": 207,
+        "text": "\t\t\tlet base: any = draft"
+      },
+      {
+        "line": 208,
+        "text": "\t\t\tfor (let i = 0; i < path.length - 1; i++) {"
+      },
+      {
+        "line": 209,
+        "text": "\t\t\t\tconst parentType = getArchtype(base)"
+      },
+      {
+        "line": 210,
+        "text": "\t\t\t\tconst p = \"\" + path[i]"
+      },
+      {
+        "line": 211,
+        "text": "\t\t\t\t// See #738, avoid prototype pollution"
+      },
+      {
+        "line": 212,
+        "text": "\t\t\t\tif ("
+      },
+      {
+        "line": 213,
+        "text": "\t\t\t\t\t(parentType === Archtype.Object || parentType === Archtype.Array) &&"
+      }
+    ]
+  },
+  {
+    "caseKey": "E073",
+    "package": "normalize-url",
+    "id": "CVE-2021-33502",
+    "canonicalId": "GHSA-px4h-xg32-q955",
+    "family": "redos",
+    "summary": "ReDoS in normalize-url",
+    "cwes": [
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:12:68",
+    "functionKey": "/normalizeDataURL",
+    "regions": {
+      "vulnerable": [
+        11,
+        60
+      ],
+      "fixed": [
+        11,
+        60
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 10,
+        "text": ""
+      },
+      {
+        "line": 11,
+        "text": "const normalizeDataURL = (urlString, {stripHash}) => {"
+      },
+      {
+        "line": 12,
+        "text": "\tconst match = /^data:(?<type>.*?),(?<data>.*?)(?:#(?<hash>.*))?$/.exec(urlString);"
+      },
+      {
+        "line": 13,
+        "text": ""
+      },
+      {
+        "line": 14,
+        "text": "\tif (!match) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 11,
+        "text": "const normalizeDataURL = (urlString, {stripHash}) => {"
+      },
+      {
+        "line": 12,
+        "text": "\tconst match = /^data:(?<type>[^,]*?),(?<data>[^#]*?)(?:#(?<hash>.*))?$/.exec(urlString);"
+      },
+      {
+        "line": 13,
+        "text": ""
+      },
+      {
+        "line": 14,
+        "text": "\tif (!match) {"
+      },
+      {
+        "line": 15,
+        "text": "\t\tthrow new Error(`Invalid URL: ${urlString}`);"
+      },
+      {
+        "line": 16,
+        "text": "\t}"
+      },
+      {
+        "line": 17,
+        "text": ""
+      },
+      {
+        "line": 18,
+        "text": "\tlet {type, data, hash} = match.groups;"
+      },
+      {
+        "line": 19,
+        "text": "\tconst mediaType = type.split(';');"
+      },
+      {
+        "line": 20,
+        "text": "\thash = stripHash ? '' : hash;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E074",
+    "package": "deep-get-set",
+    "id": "CVE-2020-7715",
+    "canonicalId": "GHSA-85cp-p426-42f5",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in deep-get-set",
+    "cwes": [
+      1321
+    ],
+    "file": "index.js",
+    "sink": "index.js:30:16",
+    "functionKey": "/set",
+    "regions": {
+      "vulnerable": [
+        23,
+        32
+      ],
+      "fixed": [
+        27,
+        37
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 28,
+        "text": "    obj = obj[key];"
+      },
+      {
+        "line": 29,
+        "text": "  }"
+      },
+      {
+        "line": 30,
+        "text": "  obj[keys[i]] = value;"
+      },
+      {
+        "line": 31,
+        "text": "  return value;"
+      },
+      {
+        "line": 32,
+        "text": "}"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 27,
+        "text": "function set (obj, path, value) {"
+      },
+      {
+        "line": 28,
+        "text": "  var keys = Array.isArray(path) ? path : path.split('.');"
+      },
+      {
+        "line": 29,
+        "text": "  for (var i = 0; i < keys.length - 1; i++) {"
+      },
+      {
+        "line": 30,
+        "text": "    var key = keys[i];"
+      },
+      {
+        "line": 31,
+        "text": "    if (!isSafeKey(key)) return;"
+      },
+      {
+        "line": 32,
+        "text": "    if (deep.p && !hasOwnProp.call(obj, key)) obj[key] = {};"
+      },
+      {
+        "line": 33,
+        "text": "    obj = obj[key];"
+      },
+      {
+        "line": 34,
+        "text": "  }"
+      },
+      {
+        "line": 35,
+        "text": "  obj[keys[i]] = value;"
+      },
+      {
+        "line": 36,
+        "text": "  return value;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E075",
+    "package": "sshpk",
+    "id": "CVE-2018-3737",
+    "canonicalId": "GHSA-2m39-62fm-q8r3",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in sshpk",
+    "cwes": [
+      185,
+      770
+    ],
+    "file": "lib/formats/ssh.js",
+    "sink": "ssh.js:28:18",
+    "functionKey": "/read",
+    "regions": {
+      "vulnerable": [
+        21,
+        96
+      ],
+      "fixed": [
+        21,
+        96
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 26,
+        "text": ""
+      },
+      {
+        "line": 27,
+        "text": "\tvar trimmed = buf.trim().replace(/[\\\\\\r]/g, '');"
+      },
+      {
+        "line": 28,
+        "text": "\tvar m = trimmed.match(SSHKEY_RE);"
+      },
+      {
+        "line": 29,
+        "text": "\tif (!m)"
+      },
+      {
+        "line": 30,
+        "text": "\t\tm = trimmed.match(SSHKEY_RE2);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 21,
+        "text": "function read(buf, options) {"
+      },
+      {
+        "line": 22,
+        "text": "\tif (typeof (buf) !== 'string') {"
+      },
+      {
+        "line": 23,
+        "text": "\t\tassert.buffer(buf, 'buf');"
+      },
+      {
+        "line": 24,
+        "text": "\t\tbuf = buf.toString('ascii');"
+      },
+      {
+        "line": 25,
+        "text": "\t}"
+      },
+      {
+        "line": 26,
+        "text": ""
+      },
+      {
+        "line": 27,
+        "text": "\tvar trimmed = buf.trim().replace(/[\\\\\\r]/g, '');"
+      },
+      {
+        "line": 28,
+        "text": "\tvar m = trimmed.match(SSHKEY_RE);"
+      },
+      {
+        "line": 29,
+        "text": "\tif (!m)"
+      },
+      {
+        "line": 30,
+        "text": "\t\tm = trimmed.match(SSHKEY_RE2);"
+      }
+    ]
+  },
+  {
+    "caseKey": "E076",
+    "package": "mout",
+    "id": "CVE-2020-7792",
+    "canonicalId": "GHSA-pc58-wgmc-hfjr",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in mout",
+    "cwes": [
+      1321
+    ],
+    "file": "object/set.js",
+    "sink": "object/set.js:9:48",
+    "functionKey": "/set",
+    "regions": {
+      "vulnerable": [
+        6,
+        13
+      ],
+      "fixed": [
+        6,
+        17
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 7,
+        "text": "        var parts = (/^(.+)\\.(.+)$/).exec(prop);"
+      },
+      {
+        "line": 8,
+        "text": "        if (parts){"
+      },
+      {
+        "line": 9,
+        "text": "            namespace(obj, parts[1])[parts[2]] = val;"
+      },
+      {
+        "line": 10,
+        "text": "        } else {"
+      },
+      {
+        "line": 11,
+        "text": "            obj[prop] = val;"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 6,
+        "text": "    function set(obj, prop, val){"
+      },
+      {
+        "line": 7,
+        "text": "        // prototype pollution mitigation"
+      },
+      {
+        "line": 8,
+        "text": "        if(prop.includes('__proto__') || prop.includes('prototype') || prop.includes('constructor')) {"
+      },
+      {
+        "line": 9,
+        "text": "            return false;"
+      },
+      {
+        "line": 10,
+        "text": "        }"
+      },
+      {
+        "line": 11,
+        "text": "        var parts = (/^(.+)\\.(.+)$/).exec(prop);"
+      },
+      {
+        "line": 12,
+        "text": "        if (parts){"
+      },
+      {
+        "line": 13,
+        "text": "            namespace(obj, parts[1])[parts[2]] = val;"
+      },
+      {
+        "line": 14,
+        "text": "        } else {"
+      },
+      {
+        "line": 15,
+        "text": "            obj[prop] = val;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E077",
+    "package": "date-and-time",
+    "id": "CVE-2020-26289",
+    "canonicalId": "GHSA-r92x-f52r-x54g",
+    "family": "redos",
+    "summary": "regular expression denial of service (ReDoS)",
+    "cwes": [
+      400
+    ],
+    "file": "date-and-time.js",
+    "sink": "date-and-time.js:141:27",
+    "functionKey": "function (global)/date.compile",
+    "regions": {
+      "vulnerable": [
+        138,
+        145
+      ],
+      "fixed": [
+        138,
+        145
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 139,
+        "text": "        var re = /\\[([^\\[\\]]*|\\[[^\\[\\]]*\\])*\\]|([A-Za-z])\\2+|\\.{3}|./g, keys, pattern = [formatString];"
+      },
+      {
+        "line": 140,
+        "text": ""
+      },
+      {
+        "line": 141,
+        "text": "        while ((keys = re.exec(formatString))) {"
+      },
+      {
+        "line": 142,
+        "text": "            pattern[pattern.length] = keys[0];"
+      },
+      {
+        "line": 143,
+        "text": "        }"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 138,
+        "text": "    date.compile = function (formatString) {"
+      },
+      {
+        "line": 139,
+        "text": "        var re = /\\[([^\\[\\]]|\\[[^\\[\\]]*])*]|([A-Za-z])\\2+|\\.{3}|./g, keys, pattern = [formatString];"
+      },
+      {
+        "line": 140,
+        "text": ""
+      },
+      {
+        "line": 141,
+        "text": "        while ((keys = re.exec(formatString))) {"
+      },
+      {
+        "line": 142,
+        "text": "            pattern[pattern.length] = keys[0];"
+      },
+      {
+        "line": 143,
+        "text": "        }"
+      },
+      {
+        "line": 144,
+        "text": "        return pattern;"
+      },
+      {
+        "line": 145,
+        "text": "    };"
+      }
+    ]
+  },
+  {
+    "caseKey": "E078",
+    "package": "putil-merge",
+    "id": "CVE-2021-25953",
+    "canonicalId": "GHSA-9x7m-9hpg-xxmw",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in putil-merge",
+    "cwes": [
+      1321
+    ],
+    "file": "lib/merge.js",
+    "sink": "lib/merge.js:72:19",
+    "functionKey": "/merge",
+    "regions": {
+      "vulnerable": [
+        22,
+        75
+      ],
+      "fixed": [
+        24,
+        86
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 70,
+        "text": "      });"
+      },
+      {
+        "line": 71,
+        "text": "    } else"
+      },
+      {
+        "line": 72,
+        "text": "      target[key] = srcVal;"
+      },
+      {
+        "line": 73,
+        "text": "  }"
+      },
+      {
+        "line": 74,
+        "text": "  return target;"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 24,
+        "text": "function merge(target, source, options = {}) {"
+      },
+      {
+        "line": 25,
+        "text": "  if (!isObjectOrClass(target))"
+      },
+      {
+        "line": 26,
+        "text": "    throw new TypeError('Property \"target\" requires object type');"
+      },
+      {
+        "line": 27,
+        "text": "  if (!source)"
+      },
+      {
+        "line": 28,
+        "text": "    return target;"
+      },
+      {
+        "line": 29,
+        "text": "  if (!isObjectOrClass(source))"
+      },
+      {
+        "line": 30,
+        "text": "    throw new TypeError('Property \"source\" requires object type');"
+      },
+      {
+        "line": 31,
+        "text": ""
+      },
+      {
+        "line": 32,
+        "text": "  if (source === target) return target;"
+      },
+      {
+        "line": 33,
+        "text": "  const keys = Object.getOwnPropertyNames(source);"
+      }
+    ]
+  },
+  {
+    "caseKey": "E079",
+    "package": "no-case",
+    "id": "CVE-2017-16099",
+    "canonicalId": "GHSA-ff6r-5jwm-8292",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in no-case",
+    "cwes": [
+      400
+    ],
+    "file": "no-case.js",
+    "sink": "no-case.js:34:6",
+    "functionKey": "/module.exports",
+    "regions": {
+      "vulnerable": [
+        15,
+        40
+      ],
+      "fixed": [
+        15,
+        40
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 32,
+        "text": "    .replace(CAMEL_CASE_REGEXP, '$1 $2')"
+      },
+      {
+        "line": 33,
+        "text": "    // Support odd camel case (\"CAMELCase\" -> \"CAMEL Case\")."
+      },
+      {
+        "line": 34,
+        "text": "    .replace(CAMEL_CASE_UPPER_REGEXP, '$1 $2')"
+      },
+      {
+        "line": 35,
+        "text": "    // Remove all non-word characters and replace with a single space."
+      },
+      {
+        "line": 36,
+        "text": "    .replace(NON_WORD_REGEXP, replace)"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 15,
+        "text": "module.exports = function (str, locale, replacement) {"
+      },
+      {
+        "line": 16,
+        "text": "  if (str == null) {"
+      },
+      {
+        "line": 17,
+        "text": "    return ''"
+      },
+      {
+        "line": 18,
+        "text": "  }"
+      },
+      {
+        "line": 19,
+        "text": ""
+      },
+      {
+        "line": 20,
+        "text": "  replacement = typeof replacement !== 'string' ? ' ' : replacement"
+      },
+      {
+        "line": 21,
+        "text": ""
+      },
+      {
+        "line": 22,
+        "text": "  function replace (match, index, value) {"
+      },
+      {
+        "line": 23,
+        "text": "    if (index === 0 || index === (value.length - match.length)) {"
+      },
+      {
+        "line": 24,
+        "text": "      return ''"
+      }
+    ]
+  },
+  {
+    "caseKey": "E080",
+    "package": "simpl-schema",
+    "id": "CVE-2020-7742",
+    "canonicalId": "GHSA-9mx2-prfp-8hqp",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in simpl-schema",
+    "cwes": [
+      1321
+    ],
+    "file": "dist/utility/merge.js",
+    "sink": "dist/utility/merge.js:31:27",
+    "functionKey": "function (source)/function (prop)",
+    "regions": {
+      "vulnerable": [
+        23,
+        33
+      ],
+      "fixed": [
+        23,
+        35
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 29,
+        "text": "        merge(destination[prop], source[prop]);"
+      },
+      {
+        "line": 30,
+        "text": "      } else {"
+      },
+      {
+        "line": 31,
+        "text": "        destination[prop] = source[prop];"
+      },
+      {
+        "line": 32,
+        "text": "      }"
+      },
+      {
+        "line": 33,
+        "text": "    });"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 23,
+        "text": "    Object.keys(source).forEach(function (prop) {"
+      },
+      {
+        "line": 24,
+        "text": "      if (prop === '__proto__') return; // protect against prototype pollution"
+      },
+      {
+        "line": 25,
+        "text": ""
+      },
+      {
+        "line": 26,
+        "text": "      if (source[prop] && source[prop].constructor && source[prop].constructor === Object) {"
+      },
+      {
+        "line": 27,
+        "text": "        if (!destination[prop] || !destination[prop].constructor || destination[prop].constructor !== Object) {"
+      },
+      {
+        "line": 28,
+        "text": "          destination[prop] = {};"
+      },
+      {
+        "line": 29,
+        "text": "        }"
+      },
+      {
+        "line": 30,
+        "text": ""
+      },
+      {
+        "line": 31,
+        "text": "        merge(destination[prop], source[prop]);"
+      },
+      {
+        "line": 32,
+        "text": "      } else {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E081",
+    "package": "ua-parser-js",
+    "id": "CVE-2021-27292",
+    "canonicalId": "GHSA-78cj-fxph-m83p",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service (ReDoS) in ua-parser-js",
+    "cwes": [
+      400
+    ],
+    "file": "src/ua-parser.js",
+    "sink": "ua-parser.js:98:42",
+    "functionKey": "function (window, undefined)/rgx",
+    "regions": {
+      "vulnerable": [
+        84,
+        134
+      ],
+      "fixed": [
+        84,
+        134
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 96,
+        "text": "                while (j < regex.length && !matches) {"
+      },
+      {
+        "line": 97,
+        "text": ""
+      },
+      {
+        "line": 98,
+        "text": "                    matches = regex[j++].exec(ua);"
+      },
+      {
+        "line": 99,
+        "text": ""
+      },
+      {
+        "line": 100,
+        "text": "                    if (!!matches) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 84,
+        "text": "        rgx : function (ua, arrays) {"
+      },
+      {
+        "line": 85,
+        "text": ""
+      },
+      {
+        "line": 86,
+        "text": "            var i = 0, j, k, p, q, matches, match;"
+      },
+      {
+        "line": 87,
+        "text": ""
+      },
+      {
+        "line": 88,
+        "text": "            // loop through all regexes maps"
+      },
+      {
+        "line": 89,
+        "text": "            while (i < arrays.length && !matches) {"
+      },
+      {
+        "line": 90,
+        "text": ""
+      },
+      {
+        "line": 91,
+        "text": "                var regex = arrays[i],       // even sequence (0,2,4,..)"
+      },
+      {
+        "line": 92,
+        "text": "                    props = arrays[i + 1];   // odd sequence (1,3,5,..)"
+      },
+      {
+        "line": 93,
+        "text": "                j = k = 0;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E082",
+    "package": "lodash",
+    "id": "CVE-2019-10744",
+    "canonicalId": "GHSA-jf85-cpcp-j695",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in lodash",
+    "cwes": [
+      1321,
+      20
+    ],
+    "file": "lodash.js",
+    "sink": "lodash.js:2573:21",
+    "functionKey": "runInContext/baseAssignValue",
+    "regions": {
+      "vulnerable": [
+        2564,
+        2575
+      ],
+      "fixed": [
+        2550,
+        2561
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 2571,
+        "text": "        });"
+      },
+      {
+        "line": 2572,
+        "text": "      } else {"
+      },
+      {
+        "line": 2573,
+        "text": "        object[key] = value;"
+      },
+      {
+        "line": 2574,
+        "text": "      }"
+      },
+      {
+        "line": 2575,
+        "text": "    }"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 2550,
+        "text": "    function baseAssignValue(object, key, value) {"
+      },
+      {
+        "line": 2551,
+        "text": "      if (key == '__proto__' && defineProperty) {"
+      },
+      {
+        "line": 2552,
+        "text": "        defineProperty(object, key, {"
+      },
+      {
+        "line": 2553,
+        "text": "          'configurable': true,"
+      },
+      {
+        "line": 2554,
+        "text": "          'enumerable': true,"
+      },
+      {
+        "line": 2555,
+        "text": "          'value': value,"
+      },
+      {
+        "line": 2556,
+        "text": "          'writable': true"
+      },
+      {
+        "line": 2557,
+        "text": "        });"
+      },
+      {
+        "line": 2558,
+        "text": "      } else {"
+      },
+      {
+        "line": 2559,
+        "text": "        object[key] = value;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E083",
+    "package": "underscore.string",
+    "id": "GHSA-v2p6-4mp7-3r9v",
+    "canonicalId": "GHSA-v2p6-4mp7-3r9v",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in underscore.string",
+    "cwes": [
+      400
+    ],
+    "file": "unescapeHTML.js",
+    "sink": "unescapeHTML.js:5:26",
+    "functionKey": "/unescapeHTML",
+    "regions": {
+      "vulnerable": [
+        4,
+        20
+      ],
+      "fixed": [
+        4,
+        20
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 3,
+        "text": ""
+      },
+      {
+        "line": 4,
+        "text": "module.exports = function unescapeHTML(str) {"
+      },
+      {
+        "line": 5,
+        "text": "  return makeString(str).replace(/\\&([^;]+);/g, function(entity, entityCode) {"
+      },
+      {
+        "line": 6,
+        "text": "    var match;"
+      },
+      {
+        "line": 7,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 4,
+        "text": "module.exports = function unescapeHTML(str) {"
+      },
+      {
+        "line": 5,
+        "text": "  return makeString(str).replace(/\\&([^;]{1,10});/g, function(entity, entityCode) {"
+      },
+      {
+        "line": 6,
+        "text": "    var match;"
+      },
+      {
+        "line": 7,
+        "text": ""
+      },
+      {
+        "line": 8,
+        "text": "    if (entityCode in htmlEntities) {"
+      },
+      {
+        "line": 9,
+        "text": "      return htmlEntities[entityCode];"
+      },
+      {
+        "line": 10,
+        "text": "    /*eslint no-cond-assign: 0*/"
+      },
+      {
+        "line": 11,
+        "text": "    } else if (match = entityCode.match(/^#x([\\da-fA-F]+)$/)) {"
+      },
+      {
+        "line": 12,
+        "text": "      return String.fromCharCode(parseInt(match[1], 16));"
+      },
+      {
+        "line": 13,
+        "text": "    /*eslint no-cond-assign: 0*/"
+      }
+    ]
+  },
+  {
+    "caseKey": "E084",
+    "package": "trim-off-newlines",
+    "id": "CVE-2021-23425",
+    "canonicalId": "GHSA-38fc-wpqx-33j7",
+    "family": "redos",
+    "summary": "Uncontrolled Resource Consumption in trim-off-newlines",
+    "cwes": [
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:6:13",
+    "functionKey": "/module.exports",
+    "regions": {
+      "vulnerable": [
+        5,
+        7
+      ],
+      "fixed": [
+        5,
+        16
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 4,
+        "text": ""
+      },
+      {
+        "line": 5,
+        "text": "module.exports = function (str) {"
+      },
+      {
+        "line": 6,
+        "text": "\treturn str.replace(regex, '');"
+      },
+      {
+        "line": 7,
+        "text": "};"
+      },
+      {
+        "line": 8,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 5,
+        "text": "module.exports = function (str) {"
+      },
+      {
+        "line": 6,
+        "text": "\tvar result = str.match(regex);"
+      },
+      {
+        "line": 7,
+        "text": "\tif (!result) {"
+      },
+      {
+        "line": 8,
+        "text": "\t\treturn '';"
+      },
+      {
+        "line": 9,
+        "text": "\t}"
+      },
+      {
+        "line": 10,
+        "text": "\tvar firstIndex = result.index;"
+      },
+      {
+        "line": 11,
+        "text": "\tvar lastIndex = str.length - 1;"
+      },
+      {
+        "line": 12,
+        "text": "\twhile (str[lastIndex] === '\\r' || str[lastIndex] === '\\n') {"
+      },
+      {
+        "line": 13,
+        "text": "\t\tlastIndex--;"
+      },
+      {
+        "line": 14,
+        "text": "\t}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E085",
+    "package": "merge",
+    "id": "CVE-2020-28499",
+    "canonicalId": "GHSA-7wpw-2hjm-89gp",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in merge",
+    "cwes": [
+      915
+    ],
+    "file": "lib/src/index.js",
+    "sink": "lib/src/index.js:59:19",
+    "functionKey": "/_recursiveMerge",
+    "regions": {
+      "vulnerable": [
+        55,
+        63
+      ],
+      "fixed": [
+        55,
+        66
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 57,
+        "text": "        return extend;"
+      },
+      {
+        "line": 58,
+        "text": "    for (var key in extend)"
+      },
+      {
+        "line": 59,
+        "text": "        base[key] = (isPlainObject(base[key]) && isPlainObject(extend[key])) ?"
+      },
+      {
+        "line": 60,
+        "text": "            _recursiveMerge(base[key], extend[key]) :"
+      },
+      {
+        "line": 61,
+        "text": "            extend[key];"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 55,
+        "text": "function _recursiveMerge(base, extend) {"
+      },
+      {
+        "line": 56,
+        "text": "    if (!isPlainObject(base))"
+      },
+      {
+        "line": 57,
+        "text": "        return extend;"
+      },
+      {
+        "line": 58,
+        "text": "    for (var key in extend) {"
+      },
+      {
+        "line": 59,
+        "text": "        if (key === '__proto__' || key === 'constructor' || key === 'prototype')"
+      },
+      {
+        "line": 60,
+        "text": "            continue;"
+      },
+      {
+        "line": 61,
+        "text": "        base[key] = (isPlainObject(base[key]) && isPlainObject(extend[key])) ?"
+      },
+      {
+        "line": 62,
+        "text": "            _recursiveMerge(base[key], extend[key]) :"
+      },
+      {
+        "line": 63,
+        "text": "            extend[key];"
+      },
+      {
+        "line": 64,
+        "text": "    }"
+      }
+    ]
+  },
+  {
+    "caseKey": "E086",
+    "package": "three",
+    "id": "CVE-2020-28496",
+    "canonicalId": "GHSA-fq6p-x6j3-cmmq",
+    "family": "redos",
+    "summary": "Denial of service in three",
+    "cwes": [
+      400
+    ],
+    "file": "build/three.js",
+    "sink": "three.js:6333:46",
+    "functionKey": "function ()/setStyle",
+    "regions": {
+      "vulnerable": [
+        6322,
+        6400
+      ],
+      "fixed": [
+        7259,
+        7337
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 6331,
+        "text": "\t\t\tvar m;"
+      },
+      {
+        "line": 6332,
+        "text": ""
+      },
+      {
+        "line": 6333,
+        "text": "\t\t\tif (m = /^((?:rgb|hsl)a?)\\(\\s*([^\\)]*)\\)/.exec(style)) {"
+      },
+      {
+        "line": 6334,
+        "text": "\t\t\t\t// rgb / hsl"
+      },
+      {
+        "line": 6335,
+        "text": "\t\t\t\tvar color;"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 7259,
+        "text": "\t\t_proto.setStyle = function setStyle(style) {"
+      },
+      {
+        "line": 7260,
+        "text": "\t\t\tfunction handleAlpha(string) {"
+      },
+      {
+        "line": 7261,
+        "text": "\t\t\t\tif (string === undefined) return;"
+      },
+      {
+        "line": 7262,
+        "text": ""
+      },
+      {
+        "line": 7263,
+        "text": "\t\t\t\tif (parseFloat(string) < 1) {"
+      },
+      {
+        "line": 7264,
+        "text": "\t\t\t\t\tconsole.warn('THREE.Color: Alpha component of ' + style + ' will be ignored.');"
+      },
+      {
+        "line": 7265,
+        "text": "\t\t\t\t}"
+      },
+      {
+        "line": 7266,
+        "text": "\t\t\t}"
+      },
+      {
+        "line": 7267,
+        "text": ""
+      },
+      {
+        "line": 7268,
+        "text": "\t\t\tvar m;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E087",
+    "package": "objection",
+    "id": "CVE-2021-3766",
+    "canonicalId": "GHSA-r659-8xfp-j327",
+    "family": "prototype-pollution",
+    "summary": "objection.js Prototype Pollution vulnerability",
+    "cwes": [
+      1321,
+      915
+    ],
+    "file": "lib/utils/objectUtils.js",
+    "sink": "lib/utils/objectUtils.js:246:32",
+    "functionKey": "/set",
+    "regions": {
+      "vulnerable": [
+        223,
+        250
+      ],
+      "fixed": [
+        222,
+        258
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 244,
+        "text": ""
+      },
+      {
+        "line": 245,
+        "text": "  if (path.length > 0 && isObject(obj)) {"
+      },
+      {
+        "line": 246,
+        "text": "    obj[path[path.length - 1]] = value;"
+      },
+      {
+        "line": 247,
+        "text": "  }"
+      },
+      {
+        "line": 248,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 222,
+        "text": "function set(obj, path, value) {"
+      },
+      {
+        "line": 223,
+        "text": "  const inputObj = obj;"
+      },
+      {
+        "line": 224,
+        "text": ""
+      },
+      {
+        "line": 225,
+        "text": "  for (let i = 0, l = path.length - 1; i < l; ++i) {"
+      },
+      {
+        "line": 226,
+        "text": "    const key = path[i];"
+      },
+      {
+        "line": 227,
+        "text": ""
+      },
+      {
+        "line": 228,
+        "text": "    if (!isSafeKey(key)) {"
+      },
+      {
+        "line": 229,
+        "text": "      return inputObj;"
+      },
+      {
+        "line": 230,
+        "text": "    }"
+      },
+      {
+        "line": 231,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "caseKey": "E088",
+    "package": "is-email",
+    "id": "CVE-2021-36716",
+    "canonicalId": "GHSA-j377-2x76-558h",
+    "family": "redos",
+    "summary": "Improper Input Validation in is-email",
+    "cwes": [
+      20,
+      400
+    ],
+    "file": "lib/index.js",
+    "sink": "index.js:13:18",
+    "functionKey": "/isEmail",
+    "regions": {
+      "vulnerable": [
+        12,
+        14
+      ],
+      "fixed": [
+        12,
+        14
+      ]
+    },
+    "unchangedFunction": true,
+    "vulnerableSnippet": [
+      {
+        "line": 11,
+        "text": " */"
+      },
+      {
+        "line": 12,
+        "text": "function isEmail(string) {"
+      },
+      {
+        "line": 13,
+        "text": "  return matcher.test(string);"
+      },
+      {
+        "line": 14,
+        "text": "}"
+      },
+      {
+        "line": 15,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 12,
+        "text": "function isEmail(string) {"
+      },
+      {
+        "line": 13,
+        "text": "  return matcher.test(string);"
+      },
+      {
+        "line": 14,
+        "text": "}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E089",
+    "package": "patchmerge",
+    "id": "CVE-2021-25916",
+    "canonicalId": "GHSA-84g3-cv89-m9gm",
+    "family": "prototype-pollution",
+    "summary": "Prototype pollution vulnerability in 'patchmerge'",
+    "cwes": [
+      1321
+    ],
+    "file": "index.js",
+    "sink": "index.js:93:24",
+    "functionKey": "/objectMerge",
+    "regions": {
+      "vulnerable": [
+        64,
+        110
+      ],
+      "fixed": [
+        64,
+        121
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 91,
+        "text": "    ) {"
+      },
+      {
+        "line": 92,
+        "text": "      if(removeMode !== 1 || patch[name] !== null) {"
+      },
+      {
+        "line": 93,
+        "text": "        original[name] = patch[name];"
+      },
+      {
+        "line": 94,
+        "text": "      }"
+      },
+      {
+        "line": 95,
+        "text": "      else {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 64,
+        "text": "const objectMerge = (original, patch, removeMode) => {"
+      },
+      {
+        "line": 65,
+        "text": "  const patchProps = Object.getOwnPropertyNames(patch);"
+      },
+      {
+        "line": 66,
+        "text": "  let i, len;"
+      },
+      {
+        "line": 67,
+        "text": ""
+      },
+      {
+        "line": 68,
+        "text": "  for(i = 0, len = patchProps.length; i < len; i++) {"
+      },
+      {
+        "line": 69,
+        "text": "    const name = patchProps[i];"
+      },
+      {
+        "line": 70,
+        "text": "    let isArr;"
+      },
+      {
+        "line": 71,
+        "text": ""
+      },
+      {
+        "line": 72,
+        "text": "    if("
+      },
+      {
+        "line": 73,
+        "text": "        //replace simple data types"
+      }
+    ]
+  },
+  {
+    "caseKey": "E090",
+    "package": "fresh",
+    "id": "CVE-2017-16119",
+    "canonicalId": "GHSA-9qj9-36jm-prpv",
+    "family": "redos",
+    "summary": "Regular Expression Denial of Service in fresh",
+    "cwes": [
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:61:40",
+    "functionKey": "/fresh",
+    "regions": {
+      "vulnerable": [
+        40,
+        81
+      ],
+      "fixed": [
+        33,
+        85
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 59,
+        "text": "  if (noneMatch && noneMatch !== '*') {"
+      },
+      {
+        "line": 60,
+        "text": "    var etag = resHeaders['etag']"
+      },
+      {
+        "line": 61,
+        "text": "    var etagStale = !etag || noneMatch.split(TOKEN_LIST_REGEXP).every(function (match) {"
+      },
+      {
+        "line": 62,
+        "text": "      return match !== etag && match !== 'W/' + etag && 'W/' + match !== etag"
+      },
+      {
+        "line": 63,
+        "text": "    })"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 33,
+        "text": "function fresh (reqHeaders, resHeaders) {"
+      },
+      {
+        "line": 34,
+        "text": "  // fields"
+      },
+      {
+        "line": 35,
+        "text": "  var modifiedSince = reqHeaders['if-modified-since']"
+      },
+      {
+        "line": 36,
+        "text": "  var noneMatch = reqHeaders['if-none-match']"
+      },
+      {
+        "line": 37,
+        "text": ""
+      },
+      {
+        "line": 38,
+        "text": "  // unconditional request"
+      },
+      {
+        "line": 39,
+        "text": "  if (!modifiedSince && !noneMatch) {"
+      },
+      {
+        "line": 40,
+        "text": "    return false"
+      },
+      {
+        "line": 41,
+        "text": "  }"
+      },
+      {
+        "line": 42,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "caseKey": "E091",
+    "package": "property-expr",
+    "id": "CVE-2020-7707",
+    "canonicalId": "GHSA-6fw4-hr69-g3rv",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in property-expr",
+    "cwes": [
+      1321,
+      915
+    ],
+    "file": "index.js",
+    "sink": "index.js:55:28",
+    "functionKey": "setter/setter",
+    "regions": {
+      "vulnerable": [
+        49,
+        56
+      ],
+      "fixed": [
+        49,
+        67
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 53,
+        "text": "          data = data[parts[index++]]"
+      },
+      {
+        "line": 54,
+        "text": "        }"
+      },
+      {
+        "line": 55,
+        "text": "        data[parts[index]] = value"
+      },
+      {
+        "line": 56,
+        "text": "      })"
+      },
+      {
+        "line": 57,
+        "text": "    )"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 49,
+        "text": "      setCache.set(path, function setter(obj, value) {"
+      },
+      {
+        "line": 50,
+        "text": "        var index = 0"
+      },
+      {
+        "line": 51,
+        "text": "        var len = parts.length"
+      },
+      {
+        "line": 52,
+        "text": "        var data = obj"
+      },
+      {
+        "line": 53,
+        "text": ""
+      },
+      {
+        "line": 54,
+        "text": "        while (index < len - 1) {"
+      },
+      {
+        "line": 55,
+        "text": "          let part = parts[index]"
+      },
+      {
+        "line": 56,
+        "text": "          if ("
+      },
+      {
+        "line": 57,
+        "text": "            part === '__proto__' ||"
+      },
+      {
+        "line": 58,
+        "text": "            part === 'constructor' ||"
+      }
+    ]
+  },
+  {
+    "caseKey": "E092",
+    "package": "merge-options",
+    "id": "CVE-2018-3752",
+    "canonicalId": "GHSA-qw93-45r3-p66p",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in merge-options",
+    "cwes": [
+      20
+    ],
+    "file": "index.js",
+    "sink": "index.js:73:16",
+    "functionKey": "mergeKeys/key =>",
+    "regions": {
+      "vulnerable": [
+        71,
+        77
+      ],
+      "fixed": [
+        78,
+        85
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 71,
+        "text": "\tkeys.forEach(key => {"
+      },
+      {
+        "line": 72,
+        "text": "\t\tif (key in merged) {"
+      },
+      {
+        "line": 73,
+        "text": "\t\t\tmerged[key] = merge(merged[key], source[key], mergeOpts);"
+      },
+      {
+        "line": 74,
+        "text": "\t\t} else {"
+      },
+      {
+        "line": 75,
+        "text": "\t\t\tmerged[key] = clone(source[key]);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 78,
+        "text": "\tkeys.forEach(key => {"
+      },
+      {
+        "line": 79,
+        "text": "\t\t// Do not recurse into prototype chain of merged"
+      },
+      {
+        "line": 80,
+        "text": "\t\tif (key in merged && merged[key] !== Object.getPrototypeOf(merged)) {"
+      },
+      {
+        "line": 81,
+        "text": "\t\t\tdefineProperty(merged, key, merge(merged[key], source[key], mergeOpts));"
+      },
+      {
+        "line": 82,
+        "text": "\t\t} else {"
+      },
+      {
+        "line": 83,
+        "text": "\t\t\tdefineProperty(merged, key, clone(source[key]));"
+      },
+      {
+        "line": 84,
+        "text": "\t\t}"
+      },
+      {
+        "line": 85,
+        "text": "\t});"
+      }
+    ]
+  },
+  {
+    "caseKey": "E093",
+    "package": "madlib-object-utils",
+    "id": "CVE-2020-7701",
+    "canonicalId": "GHSA-jvf5-q4h5-2jmj",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in madlib-object-utils",
+    "cwes": [
+      1321,
+      915
+    ],
+    "file": "lib/utils.js",
+    "sink": "lib/utils.js:56:22",
+    "functionKey": "function()/getAndCreate",
+    "regions": {
+      "vulnerable": [
+        45,
+        67
+      ],
+      "fixed": [
+        56,
+        87
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 54,
+        "text": "        key = key.replace(\"%2E\", \".\");"
+      },
+      {
+        "line": 55,
+        "text": "        if (value[key] == null) {"
+      },
+      {
+        "line": 56,
+        "text": "          value[key] = {};"
+      },
+      {
+        "line": 57,
+        "text": "        }"
+      },
+      {
+        "line": 58,
+        "text": "        if (aPath.length === 0) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 56,
+        "text": "    getAndCreate = function(path, object, defaultValue) {"
+      },
+      {
+        "line": 57,
+        "text": "      var aPath, key, value;"
+      },
+      {
+        "line": 58,
+        "text": "      if (object == null) {"
+      },
+      {
+        "line": 59,
+        "text": "        return;"
+      },
+      {
+        "line": 60,
+        "text": "      }"
+      },
+      {
+        "line": 61,
+        "text": "      if (!isObject(object)) {"
+      },
+      {
+        "line": 62,
+        "text": "        return;"
+      },
+      {
+        "line": 63,
+        "text": "      }"
+      },
+      {
+        "line": 64,
+        "text": "      aPath = (\"\" + path).split(\".\");"
+      },
+      {
+        "line": 65,
+        "text": "      value = object;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E094",
+    "package": "defaults-deep",
+    "id": "CVE-2018-3723",
+    "canonicalId": "GHSA-cqp5-m4pq-gfgp",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in defaults-deep",
+    "cwes": [
+      471
+    ],
+    "file": "index.js",
+    "sink": "index.js:20:16",
+    "functionKey": "copy/function (value, key)",
+    "regions": {
+      "vulnerable": [
+        17,
+        24
+      ],
+      "fixed": [
+        18,
+        30
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 18,
+        "text": "      var val = o[key];"
+      },
+      {
+        "line": 19,
+        "text": "      if (val == null) {"
+      },
+      {
+        "line": 20,
+        "text": "        o[key] = value;"
+      },
+      {
+        "line": 21,
+        "text": "      } else if (isObject(val) && isObject(value)) {"
+      },
+      {
+        "line": 22,
+        "text": "        defaultsDeep(val, value);"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 18,
+        "text": "    lazy.forOwn(current, function (value, key) {"
+      },
+      {
+        "line": 19,
+        "text": "      if (key === '__proto__') {"
+      },
+      {
+        "line": 20,
+        "text": "        return;"
+      },
+      {
+        "line": 21,
+        "text": "      }"
+      },
+      {
+        "line": 22,
+        "text": ""
+      },
+      {
+        "line": 23,
+        "text": "      var val = target[key];"
+      },
+      {
+        "line": 24,
+        "text": "      // add the missing property, or allow a null property to be updated"
+      },
+      {
+        "line": 25,
+        "text": "      if (val == null) {"
+      },
+      {
+        "line": 26,
+        "text": "        target[key] = value;"
+      },
+      {
+        "line": 27,
+        "text": "      } else if (lazy.isObject(val) && lazy.isObject(value)) {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E095",
+    "package": "ini",
+    "id": "CVE-2020-7788",
+    "canonicalId": "GHSA-qqgx-2p2h-9c37",
+    "family": "prototype-pollution",
+    "summary": "ini before 1.3.6 vulnerable to Prototype Pollution via ini.parse",
+    "cwes": [
+      1321
+    ],
+    "file": "ini.js",
+    "sink": "ini.js:109:14",
+    "functionKey": "decode/function (line, _, __)",
+    "regions": {
+      "vulnerable": [
+        77,
+        111
+      ],
+      "fixed": [
+        77,
+        118
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 107,
+        "text": "      p[key].push(value)"
+      },
+      {
+        "line": 108,
+        "text": "    } else {"
+      },
+      {
+        "line": 109,
+        "text": "      p[key] = value"
+      },
+      {
+        "line": 110,
+        "text": "    }"
+      },
+      {
+        "line": 111,
+        "text": "  })"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 77,
+        "text": "  lines.forEach(function (line, _, __) {"
+      },
+      {
+        "line": 78,
+        "text": "    if (!line || line.match(/^\\s*[;#]/)) return"
+      },
+      {
+        "line": 79,
+        "text": "    var match = line.match(re)"
+      },
+      {
+        "line": 80,
+        "text": "    if (!match) return"
+      },
+      {
+        "line": 81,
+        "text": "    if (match[1] !== undefined) {"
+      },
+      {
+        "line": 82,
+        "text": "      section = unsafe(match[1])"
+      },
+      {
+        "line": 83,
+        "text": "      if (section === '__proto__') {"
+      },
+      {
+        "line": 84,
+        "text": "        // not allowed"
+      },
+      {
+        "line": 85,
+        "text": "        // keep parsing the section, but don't attach it."
+      },
+      {
+        "line": 86,
+        "text": "        p = {}"
+      }
+    ]
+  },
+  {
+    "caseKey": "E096",
+    "package": "supermixer",
+    "id": "CVE-2020-24939",
+    "canonicalId": "GHSA-7prf-vw4p-qr59",
+    "family": "prototype-pollution",
+    "summary": "Prototype pollution in supermixer",
+    "cwes": [
+      1321
+    ],
+    "file": "dist/mixer.js",
+    "sink": "dist/mixer.js:86:19",
+    "functionKey": "mix/iteratee",
+    "regions": {
+      "vulnerable": [
+        79,
+        87
+      ],
+      "fixed": [
+        79,
+        90
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 84,
+        "text": ""
+      },
+      {
+        "line": 85,
+        "text": "      var result = opts.deep ? opts._innerMixer(targetValue, sourceValue) : sourceValue;"
+      },
+      {
+        "line": 86,
+        "text": "      target[key] = opts.transform ? opts.transform(result, targetValue, key) : result;"
+      },
+      {
+        "line": 87,
+        "text": "    }"
+      },
+      {
+        "line": 88,
+        "text": ""
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 79,
+        "text": "    function iteratee(sourceValue, key) {"
+      },
+      {
+        "line": 80,
+        "text": "      if (key === 'constructor' && typeof sourceValue === 'function') return;"
+      },
+      {
+        "line": 81,
+        "text": "      if (key == '__proto__') return; // eslint-disable-line"
+      },
+      {
+        "line": 82,
+        "text": ""
+      },
+      {
+        "line": 83,
+        "text": "      var targetValue = target[key];"
+      },
+      {
+        "line": 84,
+        "text": "      if (opts.filter && !opts.filter(sourceValue, targetValue, key)) {"
+      },
+      {
+        "line": 85,
+        "text": "        return;"
+      },
+      {
+        "line": 86,
+        "text": "      }"
+      },
+      {
+        "line": 87,
+        "text": ""
+      },
+      {
+        "line": 88,
+        "text": "      var result = opts.deep ? opts._innerMixer(targetValue, sourceValue) : sourceValue;"
+      }
+    ]
+  },
+  {
+    "caseKey": "E097",
+    "package": "json-pointer",
+    "id": "CVE-2021-23820",
+    "canonicalId": "GHSA-v5vg-g7rq-363w",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in json-pointer",
+    "cwes": [
+      1321,
+      843
+    ],
+    "file": "index.js",
+    "sink": "index.js:91:18",
+    "functionKey": "/set",
+    "regions": {
+      "vulnerable": [
+        68,
+        93
+      ],
+      "fixed": [
+        68,
+        103
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 89,
+        "text": "      nextTok = obj.length;"
+      },
+      {
+        "line": 90,
+        "text": "    }"
+      },
+      {
+        "line": 91,
+        "text": "    obj[nextTok] = value;"
+      },
+      {
+        "line": 92,
+        "text": "    return this;"
+      },
+      {
+        "line": 93,
+        "text": "};"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 68,
+        "text": "api.set = function set (obj, pointer, value) {"
+      },
+      {
+        "line": 69,
+        "text": "    var refTokens = Array.isArray(pointer) ? pointer : api.parse(pointer),"
+      },
+      {
+        "line": 70,
+        "text": "      nextTok = refTokens[0];"
+      },
+      {
+        "line": 71,
+        "text": ""
+      },
+      {
+        "line": 72,
+        "text": "    if (refTokens.length === 0) {"
+      },
+      {
+        "line": 73,
+        "text": "      throw Error('Can not set the root object');"
+      },
+      {
+        "line": 74,
+        "text": "    }"
+      },
+      {
+        "line": 75,
+        "text": ""
+      },
+      {
+        "line": 76,
+        "text": "    for (var i = 0; i < refTokens.length - 1; ++i) {"
+      },
+      {
+        "line": 77,
+        "text": "        var tok = refTokens[i];"
+      }
+    ]
+  },
+  {
+    "caseKey": "E098",
+    "package": "nestie",
+    "id": "GHSA-m7rg-8wvq-846v",
+    "canonicalId": "GHSA-m7rg-8wvq-846v",
+    "family": "prototype-pollution",
+    "summary": "Prototype pollution in nestie",
+    "cwes": [
+      1321,
+      913
+    ],
+    "file": "dist/index.js",
+    "sink": "dist/index.js:29:14",
+    "functionKey": "/nestie",
+    "regions": {
+      "vulnerable": [
+        6,
+        35
+      ],
+      "fixed": [
+        6,
+        38
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 27,
+        "text": "\t\t\t\t}"
+      },
+      {
+        "line": 28,
+        "text": "\t\t\t} else {"
+      },
+      {
+        "line": 29,
+        "text": "\t\t\t\ttmp[key] = input[k];"
+      },
+      {
+        "line": 30,
+        "text": "\t\t\t}"
+      },
+      {
+        "line": 31,
+        "text": "\t\t}"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 6,
+        "text": "function nestie(input, glue) {"
+      },
+      {
+        "line": 7,
+        "text": "\tglue = glue || '.';"
+      },
+      {
+        "line": 8,
+        "text": "\tvar arr, tmp, output;"
+      },
+      {
+        "line": 9,
+        "text": "\tvar i=0, k, key;"
+      },
+      {
+        "line": 10,
+        "text": ""
+      },
+      {
+        "line": 11,
+        "text": "\tfor (k in input) {"
+      },
+      {
+        "line": 12,
+        "text": "\t\ttmp = output; // reset"
+      },
+      {
+        "line": 13,
+        "text": "\t\tarr = k.split(glue);"
+      },
+      {
+        "line": 14,
+        "text": ""
+      },
+      {
+        "line": 15,
+        "text": "\t\tfor (i=0; i < arr.length;) {"
+      }
+    ]
+  },
+  {
+    "caseKey": "E099",
+    "package": "minimist",
+    "id": "CVE-2020-7598",
+    "canonicalId": "GHSA-vh95-rmgr-6w4m",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in minimist",
+    "cwes": [
+      1321
+    ],
+    "file": "index.js",
+    "sink": "index.js:189:16",
+    "functionKey": "/setKey",
+    "regions": {
+      "vulnerable": [
+        180,
+        197
+      ],
+      "fixed": [
+        176,
+        202
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 187,
+        "text": "    var key = keys[keys.length - 1];"
+      },
+      {
+        "line": 188,
+        "text": "    if (o[key] === undefined || typeof o[key] === 'boolean') {"
+      },
+      {
+        "line": 189,
+        "text": "        o[key] = value;"
+      },
+      {
+        "line": 190,
+        "text": "    }"
+      },
+      {
+        "line": 191,
+        "text": "    else if (Array.isArray(o[key])) {"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 176,
+        "text": "function setKey (obj, keys, value) {"
+      },
+      {
+        "line": 177,
+        "text": "    var o = obj;"
+      },
+      {
+        "line": 178,
+        "text": "    for (var i = 0; i < keys.length-1; i++) {"
+      },
+      {
+        "line": 179,
+        "text": "        var key = keys[i];"
+      },
+      {
+        "line": 180,
+        "text": "        if (key === '__proto__') return;"
+      },
+      {
+        "line": 181,
+        "text": "        if (o[key] === undefined) o[key] = {};"
+      },
+      {
+        "line": 182,
+        "text": "        if (o[key] === Object.prototype || o[key] === Number.prototype"
+      },
+      {
+        "line": 183,
+        "text": "            || o[key] === String.prototype) o[key] = {};"
+      },
+      {
+        "line": 184,
+        "text": "        if (o[key] === Array.prototype) o[key] = [];"
+      },
+      {
+        "line": 185,
+        "text": "        o = o[key];"
+      }
+    ]
+  },
+  {
+    "caseKey": "E100",
+    "package": "just-extend",
+    "id": "CVE-2018-16489",
+    "canonicalId": "GHSA-675m-85rw-j3w4",
+    "family": "prototype-pollution",
+    "summary": "Prototype Pollution in just-extend",
+    "cwes": [
+      1321,
+      400
+    ],
+    "file": "index.js",
+    "sink": "index.js:52:23",
+    "functionKey": "/extend",
+    "regions": {
+      "vulnerable": [
+        31,
+        58
+      ],
+      "fixed": [
+        31,
+        58
+      ]
+    },
+    "unchangedFunction": false,
+    "vulnerableSnippet": [
+      {
+        "line": 50,
+        "text": "          result[key] = extend(true, result[key] || base, value);"
+      },
+      {
+        "line": 51,
+        "text": "        } else {"
+      },
+      {
+        "line": 52,
+        "text": "          result[key] = value;"
+      },
+      {
+        "line": 53,
+        "text": "        }"
+      },
+      {
+        "line": 54,
+        "text": "      }"
+      }
+    ],
+    "fixedSnippet": [
+      {
+        "line": 31,
+        "text": "function extend(/* [deep], obj1, obj2, [objn] */) {"
+      },
+      {
+        "line": 32,
+        "text": "  var args = [].slice.call(arguments);"
+      },
+      {
+        "line": 33,
+        "text": "  var deep = false;"
+      },
+      {
+        "line": 34,
+        "text": "  if (typeof args[0] == 'boolean') {"
+      },
+      {
+        "line": 35,
+        "text": "    deep = args.shift();"
+      },
+      {
+        "line": 36,
+        "text": "  }"
+      },
+      {
+        "line": 37,
+        "text": "  var result = args[0];"
+      },
+      {
+        "line": 38,
+        "text": "  if (!result || (typeof result != 'object' && typeof result != 'function')) {"
+      },
+      {
+        "line": 39,
+        "text": "    throw new Error('extendee must be an object');"
+      },
+      {
+        "line": 40,
+        "text": "  }"
+      }
+    ]
+  }
+]

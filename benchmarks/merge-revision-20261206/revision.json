@@ -1,0 +1,16 @@
+{
+  "frozenAt": "2026-12-05T22:31:24.923Z",
+  "developmentPairs": 393,
+  "developmentProjects": 59,
+  "controlPairs": 806,
+  "controlProjects": 149,
+  "unitTests": 4,
+  "rootTests": 380,
+  "description": "Native JS020 destination span and syntax-confirmed property-write metadata; exact-start parent CWE915/1321 consolidation with complete external CWE metadata; no change to vulnerability rule predicates.",
+  "hashes": {
+    "src/aggregate.ts": "63f5740b62633822e636428ac1f762255c188c8f137bad127ddcf0b85d9c82b6",
+    "src/analyzer.ts": "cd09ec2dc9fe871b3278b8cc983e09940d45f645618f1d04a64cab192e94ffa1",
+    "src/types.ts": "b8381db25d0ef5e3ff571e148f7e6461281b071b90365dcba19ea46fbe2c9dd0",
+    "src/prototype-writes.ts": "a2cc6a6becbc64ebe6cc882a5df27ad512389e2fa17a591a48136e6201a576a1"
+  }
+}

@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {affectedVersion as a} from './osv-semver-intervals.mjs';
+const r=events=>[{type:'SEMVER',events}];
+test('first and later disjoint affected intervals remain distinct',()=>{const rs=r([{introduced:'0'},{fixed:'1.0.0'},{introduced:'2.0.0'},{fixed:'3.0.0'}]);for(const [v,y]of [['0.9.0',true],['1.0.0',false],['1.9.0',false],['2.0.0',true],['2.9.9',true],['3.0.0',false]])assert.equal(a(v,rs),y,v);});
+test('last affected is inclusive and limit is exclusive',()=>{assert.equal(a('1.2.3',r([{introduced:'1.0.0'},{last_affected:'1.2.3'}])),true);assert.equal(a('1.2.4',r([{introduced:'1.0.0'},{last_affected:'1.2.3'}])),false);assert.equal(a('1.2.3',r([{introduced:'1.0.0'},{limit:'1.2.3'}])),false);});
+test('multiple range records are a union and an open interval remains open',()=>{const rs=[...r([{introduced:'1.0.0'},{fixed:'1.1.0'}]),...r([{introduced:'4.0.0'}])];assert.equal(a('1.0.5',rs),true);assert.equal(a('2.0.0',rs),false);assert.equal(a('4.0.1',rs),true);});

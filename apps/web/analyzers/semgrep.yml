@@ -1,0 +1,1244 @@
+rules:
+  - id: SEM001
+    languages:
+      - javascript
+      - typescript
+    severity: WARNING
+    message: Low bcrypt work factor
+    metadata:
+      cwe: CWE-916
+      severity: medium
+      fix: Choose a bcrypt work factor appropriate for your current hardware and security requirements.
+    patterns:
+      - pattern-either:
+          - pattern-inside: |
+              const $B = require('bcrypt');
+              ...
+          - pattern-inside: |
+              const $B = require('bcryptjs');
+              ...
+          - pattern-inside: |
+              import $B from 'bcrypt';
+              ...
+          - pattern-inside: |
+              import $B from 'bcryptjs';
+              ...
+      - pattern-either:
+          - pattern: $B.hash($PASSWORD, $ROUNDS, ...)
+          - pattern: $B.hashSync($PASSWORD, $ROUNDS)
+          - pattern: $B.genSalt($ROUNDS, ...)
+          - pattern: $B.genSaltSync($ROUNDS)
+      - metavariable-comparison:
+          metavariable: $ROUNDS
+          comparison: $ROUNDS >= 0 and $ROUNDS < 10
+  - id: SEM002
+    languages:
+      - javascript
+      - typescript
+    severity: WARNING
+    message: Obsolete minimum TLS version
+    metadata:
+      cwe: CWE-326
+      severity: medium
+      fix: Use a maintained TLS minimum version and test compatibility with supported clients.
+    pattern-either:
+      - pattern: "{..., minVersion: 'TLSv1', ...}"
+      - pattern: "{..., minVersion: 'TLSv1.1', ...}"
+  - id: SEM003
+    languages:
+      - javascript
+      - typescript
+    severity: WARNING
+    message: SameSite=None cookie without an explicit secure flag
+    metadata:
+      cwe: CWE-614
+      severity: medium
+      fix:
+        Use HTTPS and secure:true for SameSite=None cookies; review whether cross-site cookies are
+        needed.
+    patterns:
+      - pattern: "$RES.cookie($NAME, $VALUE, {..., sameSite: 'none', ...})"
+      - pattern-not: '$RES.cookie($NAME, $VALUE, {..., secure: true, ...})'
+  - id: SEM004
+    languages:
+      - javascript
+      - typescript
+    severity: WARNING
+    message: Request input controls a memory allocation size
+    metadata:
+      cwe: CWE-789
+      severity: high
+      fix: Validate allocation sizes against a fixed upper bound before allocating memory.
+    mode: taint
+    pattern-sources: &a1
+      - pattern: $REQ.body.$FIELD
+      - pattern: $REQ.query.$FIELD
+      - pattern: $REQ.params.$FIELD
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern: Buffer.alloc($SIZE, ...)
+              - pattern: Buffer.allocUnsafe($SIZE)
+              - pattern: new Array($SIZE)
+          - focus-metavariable: $SIZE
+  - id: SEM005
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request input reaches a shelljs command
+    metadata:
+      cwe: CWE-78
+      severity: high
+      fix: Keep shell commands fixed; prefer a fixed executable with separate validated arguments.
+    mode: taint
+    pattern-sources: *a1
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |
+                  const $SH = require('shelljs');
+                  ...
+              - pattern-inside: |
+                  import $SH from 'shelljs';
+                  ...
+          - pattern: $SH.exec($COMMAND, ...)
+          - focus-metavariable: $COMMAND
+  - id: SEM006
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request input becomes lodash template source
+    metadata:
+      cwe: CWE-1336
+      severity: high
+      fix: Use trusted template source and pass user input as data, not executable template text.
+    mode: taint
+    pattern-sources: *a1
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |
+                  const $L = require('lodash');
+                  ...
+              - pattern-inside: |
+                  import $L from 'lodash';
+                  ...
+          - pattern: $L.template($SOURCE, ...)
+          - focus-metavariable: $SOURCE
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |
+                  const $T = require('lodash/template');
+                  ...
+              - pattern-inside: |
+                  import $T from 'lodash/template';
+                  ...
+              - pattern-inside: |
+                  import {template as $T} from 'lodash';
+                  ...
+          - pattern: $T($SOURCE, ...)
+          - focus-metavariable: $SOURCE
+  - id: SEM007
+    languages:
+      - javascript
+      - typescript
+    severity: WARNING
+    message: Untrusted input reaches an HTML assignment
+    metadata:
+      cwe: CWE-79
+      severity: medium
+      fix: Prefer textContent for text; sanitize deliberately supported HTML with a maintained policy.
+    mode: taint
+    pattern-sources:
+      - pattern: $REQ.body.$FIELD
+      - pattern: $REQ.query.$FIELD
+      - pattern: $REQ.params.$FIELD
+      - pattern: location.hash
+      - pattern: location.search
+      - pattern: window.location.hash
+    pattern-sinks:
+      - pattern: $ELEMENT.innerHTML = $HTML
+      - pattern: $ELEMENT.outerHTML = $HTML
+  - id: SEM008
+    languages:
+      - javascript
+      - typescript
+    severity: WARNING
+    message: An archive entry filename reaches a file creation path
+    metadata:
+      cwe: CWE-22
+      severity: high
+      fix:
+        Resolve archive entries inside a fixed extraction root; reject traversal, absolute paths and
+        links.
+    mode: taint
+    pattern-sources:
+      - pattern: $ENTRY.fileName
+    pattern-sanitizers:
+      - pattern: path.basename(...)
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |
+                  const $FS = require('fs');
+                  ...
+              - pattern-inside: |
+                  import $FS from 'fs';
+                  ...
+              - pattern-inside: |
+                  import $FS from 'node:fs';
+                  ...
+          - pattern: $FS.createWriteStream($PATH, ...)
+          - focus-metavariable: $PATH
+  - id: SEM009
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request data reaches execa.command. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-78
+      severity: high
+      fix: Use a fixed executable and separate validated arguments.
+    mode: taint
+    pattern-sources: &a2
+      - pattern: $REQ.body.$FIELD
+        exact: true
+      - pattern: $REQ.query.$FIELD
+        exact: true
+      - pattern: $REQ.params.$FIELD
+        exact: true
+      - pattern: $REQ.headers.$FIELD
+        exact: true
+      - pattern: $REQ.body
+        exact: true
+      - pattern: $REQ.query
+        exact: true
+      - pattern: location.hash
+        exact: true
+      - pattern: location.search
+        exact: true
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'execa';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'execa';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('execa');
+                  ...
+          - pattern: $M.command($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM010
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: cross-spawn passes input to a shell. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-78
+      severity: high
+      fix: Disable shell and avoid constructing commands from untrusted strings.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'cross-spawn';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'cross-spawn';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('cross-spawn');
+                  ...
+          - pattern: '$M($INPUT, $ARGS, {..., shell: true, ...})'
+          - focus-metavariable: $INPUT
+  - id: SEM011
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request becomes a Handlebars template. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-1336
+      severity: high
+      fix: Use a trusted template and pass input only as data.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'handlebars';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'handlebars';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('handlebars');
+                  ...
+          - pattern: $M.compile($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM012
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request becomes a Nunjucks template. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-1336
+      severity: high
+      fix: Keep template source fixed and validate locals.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'nunjucks';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'nunjucks';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('nunjucks');
+                  ...
+          - pattern: $M.renderString($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM013
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request becomes an Eta template. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-1336
+      severity: high
+      fix: Do not compile arbitrary user-supplied templates.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'eta';
+                  ...
+                  const $DB = new $M.Eta(...);
+                  ...
+              - pattern-inside: |-
+                  const $M = require('eta');
+                  ...
+                  const $DB = new $M.Eta(...);
+                  ...
+              - pattern-inside: |-
+                  import {Eta as $C} from 'eta';
+                  ...
+                  const $DB = new $C(...);
+                  ...
+              - pattern-inside: |-
+                  import {Eta} from 'eta';
+                  ...
+                  const $DB = new Eta(...);
+                  ...
+              - pattern-inside: |-
+                  const {Eta: $C} = require('eta');
+                  ...
+                  const $DB = new $C(...);
+                  ...
+          - pattern: $DB.renderString($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM014
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request becomes executable doT template source. Review authorization, validation and
+      deployment context.
+    metadata:
+      cwe: CWE-1336
+      severity: high
+      fix: Compile only trusted doT template source.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'dot';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'dot';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('dot');
+                  ...
+          - pattern: $M.template($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM015
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Input selects a Pug template file. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-73
+      severity: high
+      fix: Map page identifiers to allowed template files.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'pug';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'pug';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('pug');
+                  ...
+          - pattern: $M.renderFile($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM016
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request data flow reaches EJS source. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-1336
+      severity: high
+      fix: Separate trusted template source from user data.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'ejs';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'ejs';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('ejs');
+                  ...
+          - pattern: $M.render($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM017
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request controls MongoDB aggregation pipeline. Review authorization, validation and
+      deployment context.
+    metadata:
+      cwe: CWE-943
+      severity: high
+      fix: Build the pipeline server-side and allow only required fields and operators.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import {MongoClient as $C} from 'mongodb';
+                  ...
+                  const $CLIENT = new $C(...);
+                  ...
+                  const $DB = $CLIENT.db(...).collection(...);
+                  ...
+              - pattern-inside: |-
+                  const {MongoClient: $C} = require('mongodb');
+                  ...
+                  const $CLIENT = new $C(...);
+                  ...
+                  const $DB = $CLIENT.db(...).collection(...);
+                  ...
+              - pattern-inside: |-
+                  import {MongoClient} from 'mongodb';
+                  ...
+                  const $CLIENT = new MongoClient(...);
+                  ...
+                  const $DB = $CLIENT.db(...).collection(...);
+                  ...
+          - pattern: $DB.aggregate($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM018
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request data becomes a Mongoose update. Review authorization, validation and deployment
+      context.
+    metadata:
+      cwe: CWE-915
+      severity: high
+      fix: Build updates from allowed fields and authorize each change.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'mongoose';
+                  ...
+                  const $DB = $M.model(...);
+                  ...
+              - pattern-inside: |-
+                  const $M = require('mongoose');
+                  ...
+                  const $DB = $M.model(...);
+                  ...
+          - pattern: $DB.updateOne($FILTER, $INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM019
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request becomes a Sequelize SQL literal. Review authorization, validation and deployment
+      context.
+    metadata:
+      cwe: CWE-89
+      severity: high
+      fix: Use bindings and do not mark input as an SQL literal.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'sequelize';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'sequelize';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('sequelize');
+                  ...
+          - pattern: $M.literal($INPUT)
+          - focus-metavariable: $INPUT
+  - id: SEM020
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request data flow reaches Knex.raw. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-89
+      severity: high
+      fix: Keep SQL fixed and pass values through bindings.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'knex';
+                  ...
+                  const $DB = $M(...);
+                  ...
+              - pattern-inside: |-
+                  const $M = require('knex');
+                  ...
+                  const $DB = $M(...);
+                  ...
+          - pattern: $DB.raw($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM021
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request data flow reaches Prisma raw SQL. Review authorization, validation and deployment
+      context.
+    metadata:
+      cwe: CWE-89
+      severity: high
+      fix: Use parameterized Prisma tagged templates.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from '@prisma/client';
+                  ...
+                  const $DB = new $M.PrismaClient(...);
+                  ...
+              - pattern-inside: |-
+                  const $M = require('@prisma/client');
+                  ...
+                  const $DB = new $M.PrismaClient(...);
+                  ...
+              - pattern-inside: |-
+                  import {PrismaClient as $C} from '@prisma/client';
+                  ...
+                  const $DB = new $C(...);
+                  ...
+              - pattern-inside: |-
+                  import {PrismaClient} from '@prisma/client';
+                  ...
+                  const $DB = new PrismaClient(...);
+                  ...
+              - pattern-inside: |-
+                  const {PrismaClient: $C} = require('@prisma/client');
+                  ...
+                  const $DB = new $C(...);
+                  ...
+          - pattern: $DB.$queryRawUnsafe($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM022
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request data flow controls a SQLite statement. Review authorization, validation and
+      deployment context.
+    metadata:
+      cwe: CWE-89
+      severity: high
+      fix: Prepare fixed SQL and bind values separately.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'better-sqlite3';
+                  ...
+                  const $DB = new $M(...);
+                  ...
+              - pattern-inside: |-
+                  const $M = require('better-sqlite3');
+                  ...
+                  const $DB = new $M(...);
+                  ...
+          - pattern: $DB.prepare($INPUT)
+          - focus-metavariable: $INPUT
+  - id: SEM023
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request data flow reaches an LDAP filter. Review authorization, validation and deployment
+      context.
+    metadata:
+      cwe: CWE-90
+      severity: high
+      fix: Use structured filters or LDAP escaping.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'ldapjs';
+                  ...
+                  const $DB = $M.createClient(...);
+                  ...
+              - pattern-inside: |-
+                  const $M = require('ldapjs');
+                  ...
+                  const $DB = $M.createClient(...);
+                  ...
+          - pattern: '$DB.search($BASE, {..., filter: $INPUT, ...}, ...)'
+          - focus-metavariable: $INPUT
+  - id: SEM024
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request data flow reaches an XPath expression. Review authorization, validation and
+      deployment context.
+    metadata:
+      cwe: CWE-643
+      severity: high
+      fix: Keep XPath fixed and bind values safely.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'xpath';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'xpath';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('xpath');
+                  ...
+          - pattern: $M.select($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM025
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request controls a TCP destination. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-918
+      severity: high
+      fix: Allowlist destinations and ports; validate DNS and internal-network access.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'node:net';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'node:net';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('node:net');
+                  ...
+              - pattern-inside: |-
+                  import $M from 'net';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'net';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('net');
+                  ...
+          - pattern: '$M.connect({... , host: $INPUT, ...})'
+          - focus-metavariable: $INPUT
+  - id: SEM026
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request controls a UDP destination. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-918
+      severity: high
+      fix: Allowlist destinations and ports and bound sending rates.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'node:dgram';
+                  ...
+                  const $DB = $M.createSocket(...);
+                  ...
+              - pattern-inside: |-
+                  const $M = require('node:dgram');
+                  ...
+                  const $DB = $M.createSocket(...);
+                  ...
+              - pattern-inside: |-
+                  import $M from 'dgram';
+                  ...
+                  const $DB = $M.createSocket(...);
+                  ...
+              - pattern-inside: |-
+                  const $M = require('dgram');
+                  ...
+                  const $DB = $M.createSocket(...);
+                  ...
+          - pattern: $DB.send($MSG, $PORT, $INPUT)
+          - focus-metavariable: $INPUT
+  - id: SEM027
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request controls a WebSocket URL. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-918
+      severity: high
+      fix: Validate protocol, host, DNS resolution and redirects.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'ws';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'ws';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('ws');
+                  ...
+          - pattern: new $M($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM028
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request data flow reaches an axios URL. Review authorization, validation and deployment
+      context.
+    metadata:
+      cwe: CWE-918
+      severity: high
+      fix: Allowlist outbound destinations and revalidate redirects.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'axios';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'axios';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('axios');
+                  ...
+          - pattern: $M.get($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM029
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request selects a download file. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-22
+      severity: high
+      fix: Authorize the file and verify containment within an allowed root.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern: $RES.download($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM030
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request data flow reaches sendFile. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-22
+      severity: high
+      fix: Use a fixed root and validated relative paths.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern: $RES.sendFile($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM031
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request data flow selects a rename destination. Review authorization, validation and
+      deployment context.
+    metadata:
+      cwe: CWE-22
+      severity: high
+      fix: Validate the final path and enforce overwrite policy.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'node:fs';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'node:fs';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('node:fs');
+                  ...
+              - pattern-inside: |-
+                  import $M from 'fs';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'fs';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('fs');
+                  ...
+          - pattern: $M.rename($SOURCE, $INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM032
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request data flow controls recursive deletion. Review authorization, validation and
+      deployment context.
+    metadata:
+      cwe: CWE-22
+      severity: high
+      fix: Map identifiers to allowed directories and verify containment.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'node:fs';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'node:fs';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('node:fs');
+                  ...
+              - pattern-inside: |-
+                  import $M from 'fs';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'fs';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('fs');
+                  ...
+          - pattern: '$M.rm($INPUT, {..., recursive: true, ...}, ...)'
+          - focus-metavariable: $INPUT
+  - id: SEM033
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request data flow reaches vm2 execution. Review authorization, validation and deployment
+      context.
+    metadata:
+      cwe: CWE-95
+      severity: high
+      fix: Do not rely on vm2 as a security boundary; isolate the process.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'vm2';
+                  ...
+                  const $DB = new $M.VM(...);
+                  ...
+              - pattern-inside: |-
+                  const $M = require('vm2');
+                  ...
+                  const $DB = new $M.VM(...);
+                  ...
+              - pattern-inside: |-
+                  import {VM as $C} from 'vm2';
+                  ...
+                  const $DB = new $C(...);
+                  ...
+              - pattern-inside: |-
+                  import {VM} from 'vm2';
+                  ...
+                  const $DB = new VM(...);
+                  ...
+              - pattern-inside: |-
+                  const {VM: $C} = require('vm2');
+                  ...
+                  const $DB = new $C(...);
+                  ...
+              - pattern-inside: |-
+                  import $M from 'vm2';
+                  ...
+                  const $DB = new $M.NodeVM(...);
+                  ...
+              - pattern-inside: |-
+                  const $M = require('vm2');
+                  ...
+                  const $DB = new $M.NodeVM(...);
+                  ...
+              - pattern-inside: |-
+                  import {NodeVM as $C} from 'vm2';
+                  ...
+                  const $DB = new $C(...);
+                  ...
+              - pattern-inside: |-
+                  import {NodeVM} from 'vm2';
+                  ...
+                  const $DB = new NodeVM(...);
+                  ...
+              - pattern-inside: |-
+                  const {NodeVM: $C} = require('vm2');
+                  ...
+                  const $DB = new $C(...);
+                  ...
+          - pattern: $DB.run($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM034
+    languages:
+      - javascript
+      - typescript
+    severity: WARNING
+    message:
+      HTML escaping disabled in serialize-javascript. Review authorization, validation and
+      deployment context.
+    metadata:
+      cwe: CWE-79
+      severity: medium
+      fix: Do not use unsafe:true for data embedded in HTML.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'serialize-javascript';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'serialize-javascript';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('serialize-javascript');
+                  ...
+          - pattern: '$M($INPUT, {..., unsafe: true, ...})'
+          - focus-metavariable: $INPUT
+  - id: SEM035
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request controls a compiled serialization schema. Review authorization, validation and
+      deployment context.
+    metadata:
+      cwe: CWE-94
+      severity: high
+      fix: Compile only trusted schemas and validate input as data.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'fast-json-stringify';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'fast-json-stringify';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('fast-json-stringify');
+                  ...
+          - pattern: $M($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM036
+    languages:
+      - javascript
+      - typescript
+    severity: WARNING
+    message:
+      Request controls an AJV compilation schema. Review authorization, validation and deployment
+      context.
+    metadata:
+      cwe: CWE-400
+      severity: medium
+      fix: Keep schemas trusted and bound input complexity.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'ajv';
+                  ...
+                  const $DB = new $M(...);
+                  ...
+              - pattern-inside: |-
+                  const $M = require('ajv');
+                  ...
+                  const $DB = new $M(...);
+                  ...
+          - pattern: $DB.compile($INPUT)
+          - focus-metavariable: $INPUT
+  - id: SEM037
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message: Request data flow controls require. Review authorization, validation and deployment context.
+    metadata:
+      cwe: CWE-829
+      severity: high
+      fix: Map allowed identifiers to fixed modules.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern: require($INPUT)
+          - focus-metavariable: $INPUT
+  - id: SEM038
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request data flow controls dynamic import. Review authorization, validation and deployment
+      context.
+    metadata:
+      cwe: CWE-829
+      severity: high
+      fix: Do not load modules from arbitrary user URLs or paths.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern: import($INPUT)
+          - focus-metavariable: $INPUT
+  - id: SEM039
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request data flow reaches a command shell. Review authorization, validation and deployment
+      context.
+    metadata:
+      cwe: CWE-78
+      severity: high
+      fix: Use a fixed executable and arguments without a shell.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'node:child_process';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'node:child_process';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('node:child_process');
+                  ...
+              - pattern-inside: |-
+                  import $M from 'child_process';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'child_process';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('child_process');
+                  ...
+          - pattern: $M.exec($INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM040
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request controls the JWT verification key. Review authorization, validation and deployment
+      context.
+    metadata:
+      cwe: CWE-347
+      severity: high
+      fix: Select verification keys from trusted storage, not request data.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'jsonwebtoken';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'jsonwebtoken';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('jsonwebtoken');
+                  ...
+          - pattern: $M.verify($TOKEN, $INPUT, ...)
+          - focus-metavariable: $INPUT
+  - id: SEM041
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request controls filesystem permissions. Review authorization, validation and deployment
+      context.
+    metadata:
+      cwe: CWE-732
+      severity: high
+      fix:
+        Choose permissions on the server instead of accepting an arbitrary user-controlled mode.
+        Authorize changes to the target file.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'node:fs/promises';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'node:fs/promises';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('node:fs/promises');
+                  ...
+              - pattern-inside: |-
+                  import $M from 'fs/promises';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'fs/promises';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('fs/promises');
+                  ...
+          - pattern: $M.chmod($PATH, $INPUT)
+          - focus-metavariable: $INPUT
+  - id: SEM042
+    languages:
+      - javascript
+      - typescript
+    severity: ERROR
+    message:
+      Request controls a Chrome debugger connection. Review authorization, validation and
+      deployment context.
+    metadata:
+      cwe: CWE-918
+      severity: high
+      fix:
+        Keep the debugger endpoint in protected configuration. Do not let request input select an
+        internal service or browser; validate origin, host and port.
+    mode: taint
+    pattern-sources: *a2
+    pattern-sinks:
+      - patterns:
+          - pattern-either:
+              - pattern-inside: |-
+                  import $M from 'puppeteer';
+                  ...
+              - pattern-inside: |-
+                  import * as $M from 'puppeteer';
+                  ...
+              - pattern-inside: |-
+                  const $M = require('puppeteer');
+                  ...
+          - pattern: '$M.connect({... , browserWSEndpoint: $INPUT, ...})'
+          - focus-metavariable: $INPUT

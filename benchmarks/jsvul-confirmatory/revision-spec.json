@@ -1,0 +1,27 @@
+{
+  "registeredAt": "2026-12-04T13:13:04.635Z",
+  "change": "Extend existing JS020 with bounded caller-key dependence and guard-sensitive native property writes; no new rule ID.",
+  "development": "Old 100-advisory SecBench set and authored unit cases only.",
+  "confirmation": "Frozen 204-advisory JsVul corpus; detector outputs and scores not reviewed before registering this implementation draft.",
+  "frozenDrafts": {
+    "tmp/prototype-writes.ts": "99e4ddfa9d59ea0450164f54614ccf7a280733f54d0d4ed1b5a8fa235c15085e",
+    "tmp/prototype-writes.test.mjs": "1c795ca86b2d316149bcbd400ea62921747527f0e61edfc2adc0e447ac26c57b"
+  },
+  "ruleCount": 102,
+  "externalToolsUnchanged": true,
+  "limitations": "Local argument dependence and syntactic dominance; no full interprocedural proof. Aggregate confirmatory scores must be reported even if the +20 percentage-point goal is not reached.",
+  "finalFrozenAt": "2026-12-04T13:19:26.977Z",
+  "finalSourceHashes": {
+    "src/security-rules.ts": "a62922ff1fcc5b39ddf1e542adfe39b50ed2e2eea0d04be71c584ec3e0a32b22",
+    "src/ast-helpers.ts": "5f5a852ac2f8395e801538882070b546e5c47527e036bc5f64d73ce07faf25f0",
+    "src/extended-rules.ts": "454c528bca439f89d90c705e6285b136e56817b260d913664037e302798d01f3",
+    "src/expanded-rules.ts": "3c6ce485709a096a65ba9c7b4b952156f3929dd59bd7dc4b97c19e46861f3306",
+    "src/aggregate.ts": "411bdb9e1d54a6082b6387a1c7e8033b6e0935603377e1251a1400c438caa6ca",
+    "apps/web/analyzers/semgrep.yml": "7f3315c7786981b054b94f5cc0e55fafef04385caeffcf2db1f4a65808b5273a",
+    "src/parse-source.ts": "a6d4687cc4e8ed63cb02835fe48f5d59cbf80cfe8259431fa0ff0b3ae815a01e",
+    "src/source-scan.ts": "cb1c608268bd8e8894e9d61f85eb710a6d28bafbb473cff42382f49c7f21a349",
+    "src/prototype-writes.ts": "a2cc6a6becbc64ebe6cc882a5df27ad512389e2fa17a591a48136e6201a576a1",
+    "src/rule-catalog.ts": "8ffa2b50bcab1ab185619a54c89d34d5b51430bc6c138b617ec451d13679c0f6"
+  },
+  "validation": "376 root tests pass, including 15 new JS020 tests; TypeScript build and ESLint pass. Before confirmatory score inspection, nullable Babel paths and adjacent-statement mutation invalidation were corrected, and constructor filtering for recursive/path-walking contexts was covered."
+}

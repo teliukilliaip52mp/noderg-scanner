@@ -1,0 +1,62 @@
+# Dependencies and downloaded analysis runtimes
+node_modules/
+.tools/
+
+# Generated builds, caches, test and report artifacts
+dist/
+coverage/
+tmp/
+.next/
+.turbo/
+.cache/
+.vercel/
+reports/
+output/
+*.tsbuildinfo
+next-env.d.ts
+*.tgz
+*.log
+*.tmp
+*.bak
+
+# Local application state and databases
+.data/
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Credentials and machine configuration (keep the documented template)
+.env
+.env.*
+.envrc
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local assistant/editor state and generated guidance
+AGENTS.md
+.agents/
+.codex/
+.claude/
+.cursor/
+.idea/
+*.code-workspace
+*.stackdump
+next-panic-*.log
+playwright-report/
+test-results/
